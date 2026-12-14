@@ -77,6 +77,7 @@
 \newcommand{\VerbatimStringTok}[1]{\textcolor[rgb]{0.31,0.60,0.02}{#1}}
 \newcommand{\WarningTok}[1]{\textcolor[rgb]{0.56,0.35,0.01}{\textbf{\textit{#1}}}}
 \usepackage{longtable,booktabs,array}
+\newcounter{none} % for unnumbered tables
 \usepackage{calc} % for calculating minipage widths
 % Correct order of tables after \paragraph or \subparagraph
 \usepackage{etoolbox}
@@ -118,6 +119,10 @@
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
+% fallback for those not using the hyperref driver hyperxmp:
+\makeatletter
+\@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
+\makeatother
 \hypersetup{
   pdftitle={Clinical Trials 4H},
   pdfauthor={Rachel Oughton},
@@ -126,7 +131,7 @@
 
 \title{Clinical Trials 4H}
 \author{Rachel Oughton}
-\date{2026-03-16}
+\date{2026-12-14}
 
 \usepackage{amsthm}
 \newtheorem{theorem}{Theorem}[chapter]
@@ -155,7 +160,7 @@
 \chapter*{Welcome to Clinical Trials 4H!}\label{welcome-to-clinical-trials-4h}
 \addcontentsline{toc}{chapter}{Welcome to Clinical Trials 4H!}
 
-This page contains the notes for Clinical Trials IV 2025-26. You can also download the PDF version (see the icon at the top left). If you notice any typos, mistakes or places that are unclear, please do let me know!
+This page contains the notes for Clinical Trials IV 2026-27. You can also download the PDF version (see the icon at the top left). If you notice any typos, mistakes or places that are unclear, please do let me know!
 
 In case you're reading the PDF, the notes are best viewed in HTML (the link is \url{https://racheloughton.github.io/ct4/}). The PDF will be up-to-date, but the formatting is designed for HTML.
 
@@ -165,22 +170,22 @@ In case you're reading the PDF, the notes are best viewed in HTML (the link is \
 \subsection*{Lectures}\label{lectures}
 \addcontentsline{toc}{subsection}{Lectures}
 
-Our lectures are 3 pm on Mondays and 10 am on Wednesdays, both in W414 (this is the Appleby Building, between Physics and the main library).
+Our lectures are 10 am on Wednesdays and 3 pm on Fridays, both in E101 (this is in the Engineering building).
 
 \subsection*{Computer classes}\label{computer-classes}
 \addcontentsline{toc}{subsection}{Computer classes}
 
-We have four computer practicals for this module. They are 12-1 pm on the Fridays of weeks 13, 15, 17 and 19. These classes are in MCS 3097.
+We have four computer practicals for this module. They are 12-1 pm on the Mondays of weeks 13, 15, 17 and 19. These classes are in MCS 2094.
 
 \subsection*{Office Hour}\label{office-hour}
 \addcontentsline{toc}{subsection}{Office Hour}
 
-The office hour will be every Monday, 10-11am, in my office (MCS 3016).
+The office hour will be every Friday, 10-11am, in my office (MCS 3016).
 
 \subsection*{Assessment}\label{assessment}
 \addcontentsline{toc}{subsection}{Assessment}
 
-This module is assessed through two equally weighted pieces of coursework. The first will be assigned on Wednesday 11th February (due 2nd March), the second on Wednesday 18th March (due 4th May). I have given you more time than you need, so that you can plan ahead. If you will need an extension please contact the maths teaching and learning team (\href{mailto:maths.teaching@durham.ac.uk}{\nolinkurl{maths.teaching@durham.ac.uk}}) as soon as possible. \href{https://durhamuniversity.sharepoint.com/teams/extensionsselfcertification/extensions}{This page} explains the university policy on extensions for coursework.
+This module is assessed through two equally weighted pieces of coursework. The first will be assigned on Friday 12th February (due 1st March), the second on Wednesday 17th March (due 3rd May). I have given you more time than you need, so that you can plan ahead. If you will need an extension please contact the maths teaching and learning team (\href{mailto:maths.teaching@durham.ac.uk}{\nolinkurl{maths.teaching@durham.ac.uk}}) as soon as possible. \href{https://durhamuniversity.sharepoint.com/teams/extensionsselfcertification/extensions}{This page} explains the university policy on extensions for coursework.
 
 There will also be two formative assignments during the course. More details on these to follow.
 
@@ -220,8 +225,6 @@ This means that your experience of it might be different from what you're used t
 \addcontentsline{toc}{subsection}{What I expect from you}
 
 Because we will be covering quite a lot of different areas within statistics, there may be some things that you haven't seen before (or can't remember very well). I will try my best to explain them as clearly as I can, but there isn't time to go into the nuts and bolts of everything we come across. Therefore, if you do feel a bit rusty on some area, you may need to read up on that a bit, so that you're happy with it. I am very happy to suggest resources from time to time, and you're welcome to come to the office hour to talk about such things.
-
-This course is in its infancy, and so I would also really appreciate your feedback. I may not be able to address everything (or I may only be able to implement things for following years), but if I can act on it quickly then I will!
 
 \chapter{Introduction to Clinical Trials}\label{rct-intro}
 
@@ -534,7 +537,7 @@ In this case our P-value is \(1 - F_t\left(2, df=31\right)= 0.0272\) (where \(F_
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/t31-onesided-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:t31-onesided}The distribution t\_\{31\}, with the area corresponding to t \textgreater{} 2 shaded.}]{CT4H_notes_files/figure-latex/t31-onesided-1.pdf}}
 \caption{\label{fig:t31-onesided}The distribution \(t_{31}\), with the area corresponding to \(t > 2\) shaded.}
 \end{figure}
 
@@ -551,7 +554,7 @@ In this scenario, Figure \ref{fig:t31-onesided} is replaced by the plot shown in
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/t31-twosided-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:t31-twosided}The distribution t\_\{31\}, with the area corresponding to \textbar t\textbar{} \textgreater{} 2 shaded.}]{CT4H_notes_files/figure-latex/t31-twosided-1.pdf}}
 \caption{\label{fig:t31-twosided}The distribution \(t_{31}\), with the area corresponding to \(|t| > 2\) shaded.}
 \end{figure}
 
@@ -704,7 +707,7 @@ Figure \ref{fig:accepth0} shows the distribution of \(D\) under \(H_0\) and \(H_
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/accepth0-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:accepth0}The distribution of D under both H\_0 and H\_1 for some arbitrary values of effect size, population variance, n and m, with the region in which we fail to reject H\_0 shown by the turquoise bar and the red shading.}]{CT4H_notes_files/figure-latex/accepth0-1.pdf}}
 \caption{\label{fig:accepth0}The distribution of \(D\) under both \(H_0\) and \(H_1\) for some arbitrary values of effect size, population variance, \(n\) and \(m\), with the region in which we fail to reject \(H_0\) shown by the turquoise bar and the red shading.}
 \end{figure}
 
@@ -714,7 +717,7 @@ We can see that if the distributions have better separation, as in Figure \ref{f
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/accepth0-1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:accepth0-1}The distribution of D under both H\_0 and H\_1 for some arbitrary values of effect size, population variance, n and m, with the region in which we fail to reject H\_0 shown by the turquoise bar and the red shading.}]{CT4H_notes_files/figure-latex/accepth0-1-1.pdf}}
 \caption{\label{fig:accepth0-1}The distribution of D under both \(H_0\) and \(H_1\) for some arbitrary values of effect size, population variance, \(n\) and \(m\), with the region in which we fail to reject \(H_0\) shown by the turquoise bar and the red shading.}
 \end{figure}
 
@@ -740,7 +743,7 @@ Notice also that all the curves pass through the point \(\tau=0,\,\beta=0.05\). 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/powercurve-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:powercurve}Power curves for various values of n and m, with effect size in units of standard deviation, given a type I error rate of 0.05.}]{CT4H_notes_files/figure-latex/powercurve-1.pdf}}
 \caption{\label{fig:powercurve}Power curves for various values of \(n\) and \(m\), with effect size in units of standard deviation, given a type I error rate of 0.05.}
 \end{figure}
 
@@ -1043,7 +1046,7 @@ These probabilities are shown in Figure \ref{fig:srs-alloc}. We can see that thi
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/srs-alloc-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:srs-alloc}The probability distribution of largest group size for n=15.}]{CT4H_notes_files/figure-latex/srs-alloc-1.pdf}}
 \caption{\label{fig:srs-alloc}The probability distribution of largest group size for n=15.}
 \end{figure}
 
@@ -1053,7 +1056,7 @@ For larger trials, this imbalance will be less pronounced, for example Figure \r
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/srsalloc200-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:srsalloc200}The probability distribution of largest group size for n=200.}]{CT4H_notes_files/figure-latex/srsalloc200-1.pdf}}
 \caption{\label{fig:srsalloc200}The probability distribution of largest group size for n=200.}
 \end{figure}
 
@@ -1181,7 +1184,7 @@ Figure \ref{fig:biasedcoin-p2thirds} shows four realisations of this random walk
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/biasedcoin-p2thirds-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:biasedcoin-p2thirds}Absolute imbalance for a biased-coin scheme with P=0.667.}]{CT4H_notes_files/figure-latex/biasedcoin-p2thirds-1.pdf}}
 \caption{\label{fig:biasedcoin-p2thirds}Absolute imbalance for a biased-coin scheme with \(P=0.667\).}
 \end{figure}
 
@@ -1189,7 +1192,7 @@ Figure \ref{fig:p-nearlyhalf} shows four realisations of the random walk with \(
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/p-nearlyhalf-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:p-nearlyhalf}Absolute imbalance for a biased-coin scheme with P = 0.55.}]{CT4H_notes_files/figure-latex/p-nearlyhalf-1.pdf}}
 \caption{\label{fig:p-nearlyhalf}Absolute imbalance for a biased-coin scheme with \(P = 0.55\).}
 \end{figure}
 
@@ -1197,7 +1200,7 @@ By contrast, with \(P=0.9\) as in Figure \ref{fig:p-nearlyone}, there is much le
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/p-nearlyone-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:p-nearlyone}Absolute imbalance for a biased-coin scheme with P = 0.9.}]{CT4H_notes_files/figure-latex/p-nearlyone-1.pdf}}
 \caption{\label{fig:p-nearlyone}Absolute imbalance for a biased-coin scheme with \(P = 0.9\).}
 \end{figure}
 
@@ -1268,19 +1271,19 @@ P\big(\lvert D\left(n+1\right) \rvert = j-1 \mid \lvert D\left(n\right)\rvert=j>
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/urn11-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:urn11}Four realisations of absolute imbalance for r=1, s=1, N=50.}]{CT4H_notes_files/figure-latex/urn11-1.pdf}}
 \caption{\label{fig:urn11}Four realisations of absolute imbalance for r=1, s=1, N=50.}
 \end{figure}
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/urn18-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:urn18}Four realisations of absolute imbalance for r=1, s=8, N=50.}]{CT4H_notes_files/figure-latex/urn18-1.pdf}}
 \caption{\label{fig:urn18}Four realisations of absolute imbalance for r=1, s=8, N=50.}
 \end{figure}
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/urn81-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:urn81}Four realisations of absolute imbalance for r=8, s=1, N=50.}]{CT4H_notes_files/figure-latex/urn81-1.pdf}}
 \caption{\label{fig:urn81}Four realisations of absolute imbalance for r=8, s=1, N=50.}
 \end{figure}
 
@@ -1592,7 +1595,7 @@ Under the null hypothesis that the mean systolic blood pressure at the end of th
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/ttestcapt-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:ttestcapt}The distribution t\_\{14\}, with D=1.65 shown by the dashed line and the `more extreme' areas shaded.}]{CT4H_notes_files/figure-latex/ttestcapt-1.pdf}}
 \caption{\label{fig:ttestcapt}The distribution \(t_{14}\), with \(D=1.65\) shown by the dashed line and the `more extreme' areas shaded.}
 \end{figure}
 
@@ -1859,7 +1862,7 @@ However, although this is theoretically true, in real life trials there will be 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/hommel-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:hommel}Baseline measurements from the Captopril trial.}]{CT4H_notes_files/figure-latex/hommel-1.pdf}}
 \caption{\label{fig:hommel}Baseline measurements from the Captopril trial.}
 \end{figure}
 
@@ -1921,7 +1924,7 @@ Y
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/bvnplot-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:bvnplot}A bivariate normal density.}]{CT4H_notes_files/figure-latex/bvnplot-1.pdf}}
 \caption{\label{fig:bvnplot}A bivariate normal density.}
 \end{figure}
 
@@ -2509,7 +2512,7 @@ We can plot the residuals (Figure \ref{fig:lmstressresid1}) to check that the mo
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/lmstressresid1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:lmstressresid1}Residuals from the stress data model with only linear terms.}]{CT4H_notes_files/figure-latex/lmstressresid1-1.pdf}}
 \caption{\label{fig:lmstressresid1}Residuals from the stress data model with only linear terms.}
 \end{figure}
 
@@ -2550,7 +2553,7 @@ This has somewhat improved the homogeneity of our residuals, as shown in Figure 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/lmstressresid2-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:lmstressresid2}Residuals from the stress data model with the interaction between intervention and exercise included.}]{CT4H_notes_files/figure-latex/lmstressresid2-1.pdf}}
 \caption{\label{fig:lmstressresid2}Residuals from the stress data model with the interaction between intervention and exercise included.}
 \end{figure}
 
@@ -2727,6 +2730,7 @@ and the focus of our analysis is on comparing \(\pi_C\) and \(\pi_T\). To do thi
 
 We can tabulate the results of a trial with a binary outcome like this:
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}llll@{}}
 \toprule\noalign{}
 & Successes & Failures & Total \\
@@ -2738,6 +2742,7 @@ We can tabulate the results of a trial with a binary outcome like this:
 \textbf{Control} & \(r_C\) & \(n_C-r_C\) & \(n_C\) \\
 \textbf{Total} & \(r\) & \(n - r\) & \(n\) \\
 \end{longtable}
+}
 
 Note that because this is a table of observed values, they are now all in lower case.
 
@@ -2989,6 +2994,7 @@ In the above section you might have already wondered what happens if the confide
 
 The dataset for our made-up trial is
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}llll@{}}
 \toprule\noalign{}
 & Successes & Failures & Total \\
@@ -3000,6 +3006,7 @@ The dataset for our made-up trial is
 \textbf{Control} & 4 & 8 & 12 \\
 \textbf{Total} & 13 & 13 & 26 \\
 \end{longtable}
+}
 
 The ARD is now
 \[\frac{9}{14} - \frac{4}{12} = \frac{3}{13} \approx 0.310 \]
@@ -3026,7 +3033,7 @@ The plot below shows relationship between ARD and NNT, with the intervals for ou
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-28-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-28}The relationship between the confidence interval for the ARD and the NNT, when the ARD interval contains zero.}]{CT4H_notes_files/figure-latex/unnamed-chunk-28-1.pdf}}
 \caption{\label{fig:unnamed-chunk-28}The relationship between the confidence interval for the ARD and the NNT, when the ARD interval contains zero.}
 \end{figure}
 
@@ -3079,7 +3086,7 @@ Visually, we can represent this as in Figure \ref{fig:newc1} by plotting the LHS
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/newc1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:newc1}LHS of Equation 6.1 (solid black) with RHS of (black dashed) and RHS with estimate p subbed in (black dotted). The limits of the confidence intervals are where the curves cross, shown by red lines: dashed for Wilson, dotted for standard.}]{CT4H_notes_files/figure-latex/newc1-1.pdf}}
 \caption{\label{fig:newc1}LHS of Equation 6.1 (solid black) with RHS of (black dashed) and RHS with estimate \(p\) subbed in (black dotted). The limits of the confidence intervals are where the curves cross, shown by red lines: dashed for Wilson, dotted for standard.}
 \end{figure}
 
@@ -3106,7 +3113,7 @@ We can see this graphically
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-32-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-32}As before, dashed for Wilson, dotted for standard}]{CT4H_notes_files/figure-latex/unnamed-chunk-32-1.pdf}}
 \caption{\label{fig:unnamed-chunk-32}As before, dashed for Wilson, dotted for standard}
 \end{figure}
 
@@ -3128,7 +3135,7 @@ Again, we can see this graphically.
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-35-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-35}As before, dashed for Wilson, dotted for standard}]{CT4H_notes_files/figure-latex/unnamed-chunk-35-1.pdf}}
 \caption{\label{fig:unnamed-chunk-35}As before, dashed for Wilson, dotted for standard}
 \end{figure}
 
@@ -3800,13 +3807,13 @@ The plots below shows the distributions of fitted values for patients with \(X=0
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/rocgood-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:rocgood}ROC example with good separation.}]{CT4H_notes_files/figure-latex/rocgood-1.pdf}}
 \caption{\label{fig:rocgood}ROC example with good separation.}
 \end{figure}
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/rocpoor-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:rocpoor}ROC example with poor separation.}]{CT4H_notes_files/figure-latex/rocpoor-1.pdf}}
 \caption{\label{fig:rocpoor}ROC example with poor separation.}
 \end{figure}
 
@@ -3842,7 +3849,7 @@ With that object we can do various things, such as plot the ROC curve:
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/indoroc1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:indoroc1}ROC curve for our logistic regression model of the indo RCT data (solid line). The line y=x shows the ROC curve we'd expect with random guessing.}]{CT4H_notes_files/figure-latex/indoroc1-1.pdf}}
 \caption{\label{fig:indoroc1}ROC curve for our logistic regression model of the indo RCT data (solid line). The line y=x shows the ROC curve we'd expect with random guessing.}
 \end{figure}
 
@@ -3906,7 +3913,7 @@ The trial has 602 participants and there are many fewer than 602 combinations of
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-44-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-44}Calibration-based plots for indo RCT data for sites 1 (left) and 2 (right).}]{CT4H_notes_files/figure-latex/unnamed-chunk-44-1.pdf}}
 \caption{\label{fig:unnamed-chunk-44}Calibration-based plots for indo RCT data for sites 1 (left) and 2 (right).}
 \end{figure}
 
@@ -3933,7 +3940,7 @@ If a trial monitors a sample of participants for some length of time, many will 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/censor-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:censor}An example of some censored data. The dashed line at time 10 indicates the end of the trial period.}]{CT4H_notes_files/figure-latex/censor-1.pdf}}
 \caption{\label{fig:censor}An example of some censored data. The dashed line at time 10 indicates the end of the trial period.}
 \end{figure}
 
@@ -4132,7 +4139,7 @@ Figure \ref{fig:kmov2} shows the Kaplan-Meier survival curve estimate for the \t
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/kmov2-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:kmov2}Kaplan-Meier estimate of survival curve for ovarian cancer data with a 95\% confidence level.}]{CT4H_notes_files/figure-latex/kmov2-1.pdf}}
 \caption{\label{fig:kmov2}Kaplan-Meier estimate of survival curve for ovarian cancer data with a 95\% confidence level.}
 \end{figure}
 
@@ -4148,7 +4155,7 @@ Figure \ref{fig:ovarian} shows the Kaplan Meier plots for the ovarian cancer dat
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/ovarian-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:ovarian}Kaplan-Meier curves for the ovarian cancer data, split by treatment group.}]{CT4H_notes_files/figure-latex/ovarian-1.pdf}}
 \caption{\label{fig:ovarian}Kaplan-Meier curves for the ovarian cancer data, split by treatment group.}
 \end{figure}
 
@@ -4156,7 +4163,7 @@ The second dataset we will use throughout this chapter has been simulated based 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/myeloid-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:myeloid}Kaplan Meier curves for the Myeloid data, split by treatment.}]{CT4H_notes_files/figure-latex/myeloid-1.pdf}}
 \caption{\label{fig:myeloid}Kaplan Meier curves for the Myeloid data, split by treatment.}
 \end{figure}
 
@@ -4249,12 +4256,12 @@ and
 \end{Highlighting}
 \end{Shaded}
 
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/ovplotlr-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:ovplotlr}Kaplan Meier estimates of survival curves for the ovarian data (solid lines), with the fitted exponential S(t) shown in dashed lines (red = group C, blue = group T).}]{CT4H_notes_files/figure-latex/ovplotlr-1.pdf}}
 We can do the same for the \texttt{myeloid} data. Figure \ref{fig:myplotlr} shows the fitted curves, using \(S\left(t\right)=\exp\left[-\hat{\lambda}_Xt\right]\) for group \(X\).
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/myplotlr-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:myplotlr}Kaplan Meier estimates of survival curves for the Myeloid data (solid lines), with the fitted exponential S(t) shown in dashed lines (red = group C, blue = group T).}]{CT4H_notes_files/figure-latex/myplotlr-1.pdf}}
 \caption{\label{fig:myplotlr}Kaplan Meier estimates of survival curves for the Myeloid data (solid lines), with the fitted exponential S(t) shown in dashed lines (red = group C, blue = group T).}
 \end{figure}
 
@@ -4320,7 +4327,7 @@ We can fit Weibull distributions to our \texttt{myeloid} dataset, as shown in Fi
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/weibmy-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:weibmy}Weibull fit to survival curve of Myeloid data, dashed lines (Kaplan Meier estimate also shown in solid lines). Red for group T, black for group C.}]{CT4H_notes_files/figure-latex/weibmy-1.pdf}}
 \caption{\label{fig:weibmy}Weibull fit to survival curve of Myeloid data, dashed lines (Kaplan Meier estimate also shown in solid lines). Red for group T, black for group C.}
 \end{figure}
 
@@ -4529,6 +4536,7 @@ For notation, we will say that at time \(t_j\),
 
 For groups \(C\) and \(T\) we would therefore have a table representing the state of things at time \(t_j\), with this general form:
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}llll@{}}
 \toprule\noalign{}
 Group & No.~surviving & No.~events & No.~at risk \\
@@ -4540,6 +4548,7 @@ Group & No.~surviving & No.~events & No.~at risk \\
 \textbf{Control} & \(n_{Cj}-d_{Cj}\) & \(d_{Cj}\) & \(n_{Cj}\) \\
 \textbf{Total} & \(n_j-d_j\) & \(d_j\) & \(n_j\) \\
 \end{longtable}
+}
 
 Under \(H_0\), we expect the deaths (or events) to be distributed proportionally between groups \(C\) and \(T\), and so the expected number of events in group \(X\) (\(C\) or \(T\)) at time \(t_j\) is
 
@@ -5055,7 +5064,7 @@ First we'll check the \texttt{ovarian} dataset, split by treatment group (Figure
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/loglogov-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:loglogov}Log-log plot for ovarian data by treatment group.}]{CT4H_notes_files/figure-latex/loglogov-1.pdf}}
 \caption{\label{fig:loglogov}Log-log plot for ovarian data by treatment group.}
 \end{figure}
 
@@ -5065,13 +5074,13 @@ We can do the same for the \texttt{myeloid} data, as in Figures \ref{fig:loglogm
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/loglogmy-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:loglogmy}Log-log plot for myeloid data by treatment group.}]{CT4H_notes_files/figure-latex/loglogmy-1.pdf}}
 \caption{\label{fig:loglogmy}Log-log plot for myeloid data by treatment group.}
 \end{figure}
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/loglogmy2-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:loglogmy2}Log-log plot for myeloid data by treatment group.}]{CT4H_notes_files/figure-latex/loglogmy2-1.pdf}}
 \caption{\label{fig:loglogmy2}Log-log plot for myeloid data by treatment group.}
 \end{figure}
 
@@ -5088,7 +5097,7 @@ Firstly we can check the proportional hazards assumption for the categorical cov
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/loglogvet1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:loglogvet1}Log-log plot for veteran data split by treatment group and cell type}]{CT4H_notes_files/figure-latex/loglogvet1-1.pdf}}
 \caption{\label{fig:loglogvet1}Log-log plot for veteran data split by treatment group and cell type}
 \end{figure}
 
@@ -5140,7 +5149,7 @@ and check the Schoenfeld residuals for \texttt{karno}, as in Figure \ref{fig:vet
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/vetschoen-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:vetschoen}Schoenfeld residuals for Cox regression model fit to veteran data, for covariate `karno'}]{CT4H_notes_files/figure-latex/vetschoen-1.pdf}}
 \caption{\label{fig:vetschoen}Schoenfeld residuals for Cox regression model fit to veteran data, for covariate `karno'}
 \end{figure}
 
@@ -5199,7 +5208,7 @@ We will demonstrate the ICC using a dataset that has nothing to do with clinical
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/cheesedata-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:cheesedata}Price per unit and volume of sales of cheese for 706 Kroger stores.}]{CT4H_notes_files/figure-latex/cheesedata-1.pdf}}
 \caption{\label{fig:cheesedata}Price per unit and volume of sales of cheese for 706 Kroger stores.}
 \end{figure}
 
@@ -5434,7 +5443,7 @@ The data we use will be from an educational trial, contained in \texttt{crtData}
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/crtboxplots-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:crtboxplots}Box plots of the outcome Posttest for each school, coloured by Intervention.}]{CT4H_notes_files/figure-latex/crtboxplots-1.pdf}}
 \caption{\label{fig:crtboxplots}Box plots of the outcome Posttest for each school, coloured by Intervention.}
 \end{figure}
 
@@ -5492,7 +5501,7 @@ We can also visualise the mean differences by group
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/crt1bp-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:crt1bp}Boxplots of the mean differences for each trial arm}]{CT4H_notes_files/figure-latex/crt1bp-1.pdf}}
 \caption{\label{fig:crt1bp}Boxplots of the mean differences for each trial arm}
 \end{figure}
 
@@ -5595,7 +5604,7 @@ We'll now fit a random effects model to the \texttt{crtData} dataset from \textt
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/eefplot2-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:eefplot2}Posttest against Prettest, coloured by Intervention}]{CT4H_notes_files/figure-latex/eefplot2-1.pdf}}
 \caption{\label{fig:eefplot2}Posttest against Prettest, coloured by Intervention}
 \end{figure}
 
@@ -5651,7 +5660,7 @@ The package \texttt{sjPlot} contains functions to work with mixed effect model o
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/lmerplot1-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:lmerplot1}CIs for the model coefficients}]{CT4H_notes_files/figure-latex/lmerplot1-1.pdf}}
 \caption{\label{fig:lmerplot1}CIs for the model coefficients}
 \end{figure}
 
@@ -5698,6 +5707,7 @@ If we gave all patients treatment A first (say for one month) and then treatment
 
 Therefore in a crossover trial with two treatments there are two groups, who receive the treatments in different orders:
 
+{\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}lll@{}}
 \toprule\noalign{}
 Group & Period 1 & Period 2 \\
@@ -5708,6 +5718,7 @@ Group & Period 1 & Period 2 \\
 \textbf{Group 1} & A & B \\
 \textbf{Group 2} & B & A \\
 \end{longtable}
+}
 
 Therefore if there is a temporal effect it won't be ascribed to either of the treatments.
 
@@ -5945,7 +5956,7 @@ To visualise the data, we plot a \textbf{spaghetti plot}, as shown in Figure \re
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/epispag-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:epispag}A spaghetti plot of the epilepsy data.}]{CT4H_notes_files/figure-latex/epispag-1.pdf}}
 \caption{\label{fig:epispag}A spaghetti plot of the epilepsy data.}
 \end{figure}
 
@@ -5953,7 +5964,7 @@ We can also plot the mean seizure rate at each time within each group as in Figu
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/epimeans-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:epimeans}Mean seizure rate for each treatment group over time.}]{CT4H_notes_files/figure-latex/epimeans-1.pdf}}
 \caption{\label{fig:epimeans}Mean seizure rate for each treatment group over time.}
 \end{figure}
 
@@ -5965,7 +5976,7 @@ where \(\bar{x}_t,\,s_t\) are the sample mean and SD at time \(t\). The standard
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/standepi-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:standepi}Standardised spaghetti plot for the epilepsy data.}]{CT4H_notes_files/figure-latex/standepi-1.pdf}}
 \caption{\label{fig:standepi}Standardised spaghetti plot for the epilepsy data.}
 \end{figure}
 
@@ -6084,7 +6095,7 @@ We will explore these models by fitting them to our \texttt{epilepsy} data.
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-74-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-74}Confidence intervals for fixed effects for the two fitted models.}]{CT4H_notes_files/figure-latex/unnamed-chunk-74-1.pdf}}
 \caption{\label{fig:unnamed-chunk-74}Confidence intervals for fixed effects for the two fitted models.}
 \end{figure}
 
@@ -6150,7 +6161,7 @@ Y_{ij} = \beta_0 + \left(\gamma + \eta_i\right) t_j + \mathbf{b}_i^T\boldsymbol\
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-75-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-75-1}Confidence intervals for model with same gradient for all participants (left) and for varying gradient (right).}]{CT4H_notes_files/figure-latex/unnamed-chunk-75-1.pdf}}
 \caption{\label{fig:unnamed-chunk-75-1}Confidence intervals for model with same gradient for all participants (left) and for varying gradient (right).}
 \end{figure}
 
@@ -6162,7 +6173,7 @@ Y_{ij} = \beta_0 + \left(\gamma + \eta_i\right) t_j + \mathbf{b}_i^T\boldsymbol\
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/unnamed-chunk-75-2.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:unnamed-chunk-75-2}Confidence intervals for model with same gradient for all participants (left) and for varying gradient (right).}]{CT4H_notes_files/figure-latex/unnamed-chunk-75-2.pdf}}
 \caption{\label{fig:unnamed-chunk-75-2}Confidence intervals for model with same gradient for all participants (left) and for varying gradient (right).}
 \end{figure}
 
@@ -6438,7 +6449,7 @@ So, we can say that after our observations 0,0,1,0,0,1,0,0,0,1 we have \(n=10,\,
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/betafinal-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:betafinal}The posterior distribution after all 10 observations}]{CT4H_notes_files/figure-latex/betafinal-1.pdf}}
 \caption{\label{fig:betafinal}The posterior distribution after all 10 observations}
 \end{figure}
 
@@ -6446,7 +6457,7 @@ However we aren't limited to this: we can update the posterior after any number 
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/betaplots-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:betaplots}Posterior distribution after each observation in sequence, starting with a uniform prior for pi}]{CT4H_notes_files/figure-latex/betaplots-1.pdf}}
 \caption{\label{fig:betaplots}Posterior distribution after each observation in sequence, starting with a uniform prior for pi}
 \end{figure}
 
@@ -6454,7 +6465,7 @@ If we were to carry on to 100, 500 and 1000 observations, still with a proportio
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/betaplotmega-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:betaplotmega}Posterior distribution after 100, 500 and 1000 observations (mainting the sample estimate p=0.3)}]{CT4H_notes_files/figure-latex/betaplotmega-1.pdf}}
 \caption{\label{fig:betaplotmega}Posterior distribution after 100, 500 and 1000 observations (mainting the sample estimate p=0.3)}
 \end{figure}
 
@@ -6546,7 +6557,7 @@ This means we have three posteriors, one for each prior, given by Equation \eqre
 
 \begin{figure}
 \centering
-\pandocbounded{\includegraphics[keepaspectratio]{CT4H_notes_files/figure-latex/simplebayes-1.pdf}}
+\pandocbounded{\includegraphics[keepaspectratio,alt={\label{fig:simplebayes}Priors (dashed lines) and posteriors (solid lines) for the Captopril data, for three different prior distributions (shown by legend).}]{CT4H_notes_files/figure-latex/simplebayes-1.pdf}}
 \caption{\label{fig:simplebayes}Priors (dashed lines) and posteriors (solid lines) for the Captopril data, for three different prior distributions (shown by legend).}
 \end{figure}
 

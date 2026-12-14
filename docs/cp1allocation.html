@@ -23,14 +23,14 @@
 <meta name="author" content="Rachel Oughton" />
 
 
-<meta name="date" content="2026-03-16" />
+<meta name="date" content="2026-12-14" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
   <meta name="apple-mobile-web-app-status-bar-style" content="black" />
   
   
-<link rel="prev" href="the-bayesian-approach.html"/>
+<link rel="prev" href="cp-missing.html"/>
 <link rel="next" href="cp2analysis.html"/>
 <script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
@@ -136,7 +136,6 @@ code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warni
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging div.csl-entry {
   margin-left:2em;
@@ -374,6 +373,31 @@ div.csl-indent {
 </ul></li>
 <li class="chapter" data-level="11.4" data-path="the-bayesian-approach.html"><a href="the-bayesian-approach.html#more-complex-trials"><i class="fa fa-check"></i><b>11.4</b> More complex trials</a></li>
 </ul></li>
+<li class="chapter" data-level="12" data-path="cp-missing.html"><a href="cp-missing.html"><i class="fa fa-check"></i><b>12</b> Computer Practical 1 - Missing data</a>
+<ul>
+<li class="chapter" data-level="" data-path="cp-missing.html"><a href="cp-missing.html#r-practicalities"><i class="fa fa-check"></i>R practicalities</a></li>
+<li class="chapter" data-level="12.1" data-path="cp-missing.html"><a href="cp-missing.html#missing-data"><i class="fa fa-check"></i><b>12.1</b> Missing data</a>
+<ul>
+<li class="chapter" data-level="12.1.1" data-path="cp-missing.html"><a href="cp-missing.html#datasets"><i class="fa fa-check"></i><b>12.1.1</b> Datasets</a></li>
+</ul></li>
+<li class="chapter" data-level="12.2" data-path="cp-missing.html"><a href="cp-missing.html#understanding-the-patterns-of-missingness"><i class="fa fa-check"></i><b>12.2</b> Understanding the patterns of missingness</a>
+<ul>
+<li class="chapter" data-level="12.2.1" data-path="cp-missing.html"><a href="cp-missing.html#visualising-missingness"><i class="fa fa-check"></i><b>12.2.1</b> Visualising missingness</a></li>
+<li class="chapter" data-level="12.2.2" data-path="cp-missing.html"><a href="cp-missing.html#summary-tables"><i class="fa fa-check"></i><b>12.2.2</b> Summary tables</a></li>
+<li class="chapter" data-level="12.2.3" data-path="cp-missing.html"><a href="cp-missing.html#mechanisms-of-missingness"><i class="fa fa-check"></i><b>12.2.3</b> Mechanisms of missingness</a></li>
+</ul></li>
+<li class="chapter" data-level="12.3" data-path="cp-missing.html"><a href="cp-missing.html#exploring-the-relationship-between-missingness-and-other-variables"><i class="fa fa-check"></i><b>12.3</b> Exploring the relationship between missingness and other variables</a>
+<ul>
+<li class="chapter" data-level="12.3.1" data-path="cp-missing.html"><a href="cp-missing.html#sec-statsum"><i class="fa fa-check"></i><b>12.3.1</b> Statistical summaries of the effect of missingness</a></li>
+<li class="chapter" data-level="12.3.2" data-path="cp-missing.html"><a href="cp-missing.html#modelling-missingness"><i class="fa fa-check"></i><b>12.3.2</b> Modelling missingness</a></li>
+</ul></li>
+<li class="chapter" data-level="12.4" data-path="cp-missing.html"><a href="cp-missing.html#what-to-do-about-missing-data"><i class="fa fa-check"></i><b>12.4</b> What to do about missing data?!</a>
+<ul>
+<li class="chapter" data-level="12.4.1" data-path="cp-missing.html"><a href="cp-missing.html#discarding-some-non-missing-data"><i class="fa fa-check"></i><b>12.4.1</b> Discarding some (non-missing) data</a></li>
+<li class="chapter" data-level="12.4.2" data-path="cp-missing.html"><a href="cp-missing.html#imputing-data"><i class="fa fa-check"></i><b>12.4.2</b> Imputing data</a></li>
+<li class="chapter" data-level="12.4.3" data-path="cp-missing.html"><a href="cp-missing.html#multiple-imputation"><i class="fa fa-check"></i><b>12.4.3</b> Multiple imputation</a></li>
+</ul></li>
+</ul></li>
 <li class="appendix"><span><b>Computer practicals</b></span></li>
 <li class="chapter" data-level="A" data-path="cp1allocation.html"><a href="cp1allocation.html"><i class="fa fa-check"></i><b>A</b> Computer Practical 1 - Allocation</a>
 <ul>
@@ -392,7 +416,7 @@ div.csl-indent {
 <ul>
 <li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#preliminaries"><i class="fa fa-check"></i>Preliminaries</a>
 <ul>
-<li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#r-practicalities"><i class="fa fa-check"></i>R practicalities</a></li>
+<li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#r-practicalities-1"><i class="fa fa-check"></i>R practicalities</a></li>
 </ul></li>
 <li class="chapter" data-level="B.1" data-path="cp2analysis.html"><a href="cp2analysis.html#cp1analysis"><i class="fa fa-check"></i><b>B.1</b> Analysis</a>
 <ul>
@@ -423,31 +447,6 @@ div.csl-indent {
 <li class="chapter" data-level="D.3.2" data-path="computer-practical-4---analysis-for-binary-and-survival-data.html"><a href="computer-practical-4---analysis-for-binary-and-survival-data.html#censoring"><i class="fa fa-check"></i><b>D.3.2</b> Censoring</a></li>
 </ul></li>
 </ul></li>
-<li class="chapter" data-level="E" data-path="cp-missing.html"><a href="cp-missing.html"><i class="fa fa-check"></i><b>E</b> Extra Computer Practical - Missing data</a>
-<ul>
-<li class="chapter" data-level="" data-path="cp-missing.html"><a href="cp-missing.html#r-practicalities-1"><i class="fa fa-check"></i>R practicalities</a></li>
-<li class="chapter" data-level="E.1" data-path="cp-missing.html"><a href="cp-missing.html#missing-data"><i class="fa fa-check"></i><b>E.1</b> Missing data</a>
-<ul>
-<li class="chapter" data-level="E.1.1" data-path="cp-missing.html"><a href="cp-missing.html#datasets"><i class="fa fa-check"></i><b>E.1.1</b> Datasets</a></li>
-</ul></li>
-<li class="chapter" data-level="E.2" data-path="cp-missing.html"><a href="cp-missing.html#understanding-the-patterns-of-missingness"><i class="fa fa-check"></i><b>E.2</b> Understanding the patterns of missingness</a>
-<ul>
-<li class="chapter" data-level="E.2.1" data-path="cp-missing.html"><a href="cp-missing.html#visualising-missingness"><i class="fa fa-check"></i><b>E.2.1</b> Visualising missingness</a></li>
-<li class="chapter" data-level="E.2.2" data-path="cp-missing.html"><a href="cp-missing.html#summary-tables-1"><i class="fa fa-check"></i><b>E.2.2</b> Summary tables</a></li>
-<li class="chapter" data-level="E.2.3" data-path="cp-missing.html"><a href="cp-missing.html#mechanisms-of-missingness"><i class="fa fa-check"></i><b>E.2.3</b> Mechanisms of missingness</a></li>
-</ul></li>
-<li class="chapter" data-level="E.3" data-path="cp-missing.html"><a href="cp-missing.html#exploring-the-relationship-between-missingness-and-other-variables"><i class="fa fa-check"></i><b>E.3</b> Exploring the relationship between missingness and other variables</a>
-<ul>
-<li class="chapter" data-level="E.3.1" data-path="cp-missing.html"><a href="cp-missing.html#sec-statsum"><i class="fa fa-check"></i><b>E.3.1</b> Statistical summaries of the effect of missingness</a></li>
-<li class="chapter" data-level="E.3.2" data-path="cp-missing.html"><a href="cp-missing.html#modelling-missingness"><i class="fa fa-check"></i><b>E.3.2</b> Modelling missingness</a></li>
-</ul></li>
-<li class="chapter" data-level="E.4" data-path="cp-missing.html"><a href="cp-missing.html#what-to-do-about-missing-data"><i class="fa fa-check"></i><b>E.4</b> What to do about missing data?!</a>
-<ul>
-<li class="chapter" data-level="E.4.1" data-path="cp-missing.html"><a href="cp-missing.html#discarding-some-non-missing-data"><i class="fa fa-check"></i><b>E.4.1</b> Discarding some (non-missing) data</a></li>
-<li class="chapter" data-level="E.4.2" data-path="cp-missing.html"><a href="cp-missing.html#imputing-data"><i class="fa fa-check"></i><b>E.4.2</b> Imputing data</a></li>
-<li class="chapter" data-level="E.4.3" data-path="cp-missing.html"><a href="cp-missing.html#multiple-imputation"><i class="fa fa-check"></i><b>E.4.3</b> Multiple imputation</a></li>
-</ul></li>
-</ul></li>
 <li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
 </ul>
 
@@ -466,7 +465,7 @@ div.csl-indent {
           <div class="page-inner">
 
             <section class="normal" id="section-">
-<div id="cp1allocation" class="section level1 hasAnchor" number="12">
+<div id="cp1allocation" class="section level1 hasAnchor" number="13">
 <h1><span class="header-section-number">A</span> Computer Practical 1 - Allocation<a href="cp1allocation.html#cp1allocation" class="anchor-section" aria-label="Anchor link to header"></a></h1>
 <div class="warning">
 <p><strong>WARNING</strong></p>
@@ -475,53 +474,53 @@ div.csl-indent {
 <p>You will need a lot of the techniques covered in this practical for your summative assignments, so consider it a sort of informal formative assignment to finish it if you don’t in class. Or, at the very least, you might need to return to it while working on your summative assignments.</p>
 <p>There will be a mixture of full solutions, examples of possible solutions and example code to adapt. If you’re not sure how to do something, please ask!</p>
 <p><strong>In the example code, I have used the same names for most objects. In order to store your results and avoid confusion, it will be sensible to name things intelligently! For example, suffix each allocation data frame so that you know which allocation method you used. Create an R file with the code you use, so that you can easily replicate your work.</strong></p>
-<div id="cprprac" class="section level2 hasAnchor" number="12.1">
+<div id="cprprac" class="section level2 hasAnchor" number="13.1">
 <h2><span class="header-section-number">A.1</span> R practicalities<a href="cp1allocation.html#cprprac" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>There are many, many packages in R that implement methods for designing and analysing clinical trials (see a list at <a href="https://cran.r-project.org/web/views/ClinicalTrials.html">CRAN task view</a>). We will look at some of these, and will also write our own code for some tasks. Remember that to install a package, you can do</p>
-<div class="sourceCode" id="cb120"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb120-1"><a href="cp1allocation.html#cb120-1" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">&quot;&lt;packagename&gt;&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb239"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb239-1"><a href="cp1allocation.html#cb239-1" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="st">&quot;&lt;packagename&gt;&quot;</span>)</span></code></pre></div>
 <p>If you have problems running R on your laptop, or on the university machines, the most foolproof way might be to use Github codespaces (thanks to Louis Aslett, who developed this for Data Science and Statistical Computing II). You may be familiar with this approach if you did Bayesian Computational Modelling III.</p>
 <p>An advantage of this is that you can open the same codespace (the same instance of R) from any computer, so if you plan to work on things (for example your summative assignment, which will involve some R) from more than one computer, this might be ideal.</p>
 <p>This requires you to have a github account (you can sign up for free <a href="https://github.com/">here</a>) and there is a short guide to creating a github account <a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.louisaslett.com%2FCourses%2FDSSC%2Fnotes%2Fgithub.html&amp;data=05%7C02%7Cr.h.oughton%40durham.ac.uk%7Ccd09b90284364f8558ba08dc1ccf06f8%7C7250d88b4b684529be44d59a2d8a6f94%7C0%7C0%7C638416922691502641%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=f5gJFI3CJPOQ1P16l%2FIdhtIAgQul7s5BhIPwi4GAyLk%3D&amp;reserved=0">here</a>.</p>
 <p><a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fcodespaces.new%2Flouisaslett%2Fdssc%3Fquickstart%3D1&amp;data=05%7C02%7Cr.h.oughton%40durham.ac.uk%7Ccd09b90284364f8558ba08dc1ccf06f8%7C7250d88b4b684529be44d59a2d8a6f94%7C0%7C0%7C638416922691485947%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=Lsw6mz0L5G%2FvZoZN29D2FgOyOkPMNboJgXPJt7BMPk8%3D&amp;reserved=0">Direct link to codespace</a></p>
 <p><a href="https://eur01.safelinks.protection.outlook.com/?url=https%3A%2F%2Fwww.louisaslett.com%2FCourses%2FDSSC%2Fnotes%2Finstallr.html%23codespaces&amp;data=05%7C02%7Cr.h.oughton%40durham.ac.uk%7Ccd09b90284364f8558ba08dc1ccf06f8%7C7250d88b4b684529be44d59a2d8a6f94%7C0%7C0%7C638416922691495230%7CUnknown%7CTWFpbGZsb3d8eyJWIjoiMC4wLjAwMDAiLCJQIjoiV2luMzIiLCJBTiI6Ik1haWwiLCJXVCI6Mn0%3D%7C3000%7C%7C%7C&amp;sdata=hNtp7fT0qZWiQXRwEOUXbMvPWxy1jMtsCd9J7nXlAug%3D&amp;reserved=0">Instructions for how to use codespace</a></p>
 </div>
-<div id="allocation-1" class="section level2 hasAnchor" number="12.2">
+<div id="allocation-1" class="section level2 hasAnchor" number="13.2">
 <h2><span class="header-section-number">A.2</span> Allocation<a href="cp1allocation.html#allocation-1" class="anchor-section" aria-label="Anchor link to header"></a></h2>
 <p>We’ll make use of several packages in this section. Installing them all now should hopefully prevent it from disrupting your flow! We’ll load them as we go along.</p>
 <p><strong>Notice that where there are code snippets like this one that you want to copy directly, you can hover your cursor in the top right of the code box and a ‘copy’ icon will appear.</strong></p>
-<div class="sourceCode" id="cb121"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb121-1"><a href="cp1allocation.html#cb121-1" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">&quot;medicaldata&quot;</span>, <span class="st">&quot;ggplot2&quot;</span>, <span class="st">&quot;gtsummary&quot;</span>, <span class="st">&quot;Minirand&quot;</span>, </span>
-<span id="cb121-2"><a href="cp1allocation.html#cb121-2" tabindex="-1"></a>                   <span class="st">&quot;blockrand&quot;</span>, <span class="st">&quot;dplyr&quot;</span>, <span class="st">&quot;randomizeR&quot;</span>))</span></code></pre></div>
-<div id="licorice-gargle-dataset" class="section level3 hasAnchor" number="12.2.1">
+<div class="sourceCode" id="cb240"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb240-1"><a href="cp1allocation.html#cb240-1" tabindex="-1"></a><span class="fu">install.packages</span>(<span class="fu">c</span>(<span class="st">&quot;medicaldata&quot;</span>, <span class="st">&quot;ggplot2&quot;</span>, <span class="st">&quot;gtsummary&quot;</span>, <span class="st">&quot;Minirand&quot;</span>, </span>
+<span id="cb240-2"><a href="cp1allocation.html#cb240-2" tabindex="-1"></a>                   <span class="st">&quot;blockrand&quot;</span>, <span class="st">&quot;dplyr&quot;</span>, <span class="st">&quot;randomizeR&quot;</span>))</span></code></pre></div>
+<div id="licorice-gargle-dataset" class="section level3 hasAnchor" number="13.2.1">
 <h3><span class="header-section-number">A.2.1</span> Licorice gargle dataset<a href="cp1allocation.html#licorice-gargle-dataset" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>To work with allocation, we will use the <code>licorice_gargle</code> dataset from the package <code>medicaldata</code>, which you can find by</p>
-<div class="sourceCode" id="cb122"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb122-1"><a href="cp1allocation.html#cb122-1" tabindex="-1"></a><span class="fu">library</span>(medicaldata)</span>
-<span id="cb122-2"><a href="cp1allocation.html#cb122-2" tabindex="-1"></a><span class="fu">data</span>(<span class="st">&quot;licorice_gargle&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb241"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb241-1"><a href="cp1allocation.html#cb241-1" tabindex="-1"></a><span class="fu">library</span>(medicaldata)</span>
+<span id="cb241-2"><a href="cp1allocation.html#cb241-2" tabindex="-1"></a><span class="fu">data</span>(<span class="st">&quot;licorice_gargle&quot;</span>)</span></code></pre></div>
 <p>You can find out about the dataset by looking at the help file</p>
-<div class="sourceCode" id="cb123"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb123-1"><a href="cp1allocation.html#cb123-1" tabindex="-1"></a>?licorice_gargle</span></code></pre></div>
+<div class="sourceCode" id="cb242"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb242-1"><a href="cp1allocation.html#cb242-1" tabindex="-1"></a>?licorice_gargle</span></code></pre></div>
 <p>and at <a href="https://www.causeweb.org/tshs/licorice-gargle/">this website</a>, and if you’re feeling really keen you can even read the original paper: <span class="citation">Ruetzler et al. (<a href="#ref-ruetzler2013randomized">2013</a>)</span> (but please don’t do any of that now!).</p>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-58" class="exercise"><strong>Exercise A.1  </strong></span>Of the 19 columns, how many are baseline characteristics that we could use in the allocation?</p>
+<p><span id="exr:unlabeled-div-79" class="exercise"><strong>Exercise A.1  </strong></span>Of the 19 columns, how many are baseline characteristics that we could use in the allocation?</p>
 </div>
 <details>
 <summary>
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-59" class="solution"><em>Solution</em>. </span>In this dataset the baseline characteristics are helpfully prefixed by <code>preOp</code>, so there are seven baseline characteristics.</p>
+<p><span id="unlabeled-div-80" class="solution"><em>Solution</em>. </span>In this dataset the baseline characteristics are helpfully prefixed by <code>preOp</code>, so there are seven baseline characteristics.</p>
 <pre><code>## [1] &quot;preOp_gender&quot;     &quot;preOp_asa&quot;        &quot;preOp_calcBMI&quot;    &quot;preOp_age&quot;        &quot;preOp_mallampati&quot;
 ## [6] &quot;preOp_smoking&quot;    &quot;preOp_pain&quot;</code></pre>
 </div>
 </details>
 <p>In order to be able to work with the dataset, we need to convert several of the columns to factor variables (you can see by looking at the structure <code>str(licorice_gargle)</code> that all columns are numeric to begin with), so run the following code to convert the necessary columns to factors, and to restrict the dataset to only the columns we’re interested in.</p>
-<div class="sourceCode" id="cb125"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb125-1"><a href="cp1allocation.html#cb125-1" tabindex="-1"></a>lic_garg <span class="ot">=</span> licorice_gargle[ ,<span class="dv">1</span><span class="sc">:</span><span class="dv">8</span>]</span>
-<span id="cb125-2"><a href="cp1allocation.html#cb125-2" tabindex="-1"></a><span class="co"># vector of names of columns to be coerced to factor</span></span>
-<span id="cb125-3"><a href="cp1allocation.html#cb125-3" tabindex="-1"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;preOp_asa&quot;</span>,  </span>
-<span id="cb125-4"><a href="cp1allocation.html#cb125-4" tabindex="-1"></a><span class="st">&quot;preOp_mallampati&quot;</span>, <span class="st">&quot;preOp_smoking&quot;</span>, <span class="st">&quot;preOp_pain&quot;</span>, <span class="st">&quot;treat&quot;</span>)</span>
-<span id="cb125-5"><a href="cp1allocation.html#cb125-5" tabindex="-1"></a><span class="co"># convert each of those columns to factors</span></span>
-<span id="cb125-6"><a href="cp1allocation.html#cb125-6" tabindex="-1"></a>lic_garg[cols] <span class="ot">&lt;-</span> <span class="fu">lapply</span>(lic_garg[cols], factor) </span>
-<span id="cb125-7"><a href="cp1allocation.html#cb125-7" tabindex="-1"></a></span>
-<span id="cb125-8"><a href="cp1allocation.html#cb125-8" tabindex="-1"></a><span class="co"># Check the result:</span></span>
-<span id="cb125-9"><a href="cp1allocation.html#cb125-9" tabindex="-1"></a><span class="fu">str</span>(lic_garg)</span></code></pre></div>
+<div class="sourceCode" id="cb244"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb244-1"><a href="cp1allocation.html#cb244-1" tabindex="-1"></a>lic_garg <span class="ot">=</span> licorice_gargle[ ,<span class="dv">1</span><span class="sc">:</span><span class="dv">8</span>]</span>
+<span id="cb244-2"><a href="cp1allocation.html#cb244-2" tabindex="-1"></a><span class="co"># vector of names of columns to be coerced to factor</span></span>
+<span id="cb244-3"><a href="cp1allocation.html#cb244-3" tabindex="-1"></a>cols <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;preOp_asa&quot;</span>,  </span>
+<span id="cb244-4"><a href="cp1allocation.html#cb244-4" tabindex="-1"></a><span class="st">&quot;preOp_mallampati&quot;</span>, <span class="st">&quot;preOp_smoking&quot;</span>, <span class="st">&quot;preOp_pain&quot;</span>, <span class="st">&quot;treat&quot;</span>)</span>
+<span id="cb244-5"><a href="cp1allocation.html#cb244-5" tabindex="-1"></a><span class="co"># convert each of those columns to factors</span></span>
+<span id="cb244-6"><a href="cp1allocation.html#cb244-6" tabindex="-1"></a>lic_garg[cols] <span class="ot">&lt;-</span> <span class="fu">lapply</span>(lic_garg[cols], factor) </span>
+<span id="cb244-7"><a href="cp1allocation.html#cb244-7" tabindex="-1"></a></span>
+<span id="cb244-8"><a href="cp1allocation.html#cb244-8" tabindex="-1"></a><span class="co"># Check the result:</span></span>
+<span id="cb244-9"><a href="cp1allocation.html#cb244-9" tabindex="-1"></a><span class="fu">str</span>(lic_garg)</span></code></pre></div>
 <pre><code>## &#39;data.frame&#39;:    235 obs. of  8 variables:
 ##  $ preOp_gender    : Factor w/ 2 levels &quot;0&quot;,&quot;1&quot;: 1 1 1 1 1 1 1 1 1 1 ...
 ##  $ preOp_asa       : Factor w/ 3 levels &quot;1&quot;,&quot;2&quot;,&quot;3&quot;: 3 2 2 2 1 2 3 2 3 3 ...
@@ -531,28 +530,28 @@ Click for solution
 ##  $ preOp_smoking   : Factor w/ 3 levels &quot;1&quot;,&quot;2&quot;,&quot;3&quot;: 1 2 1 1 2 1 1 1 1 3 ...
 ##  $ preOp_pain      : Factor w/ 2 levels &quot;0&quot;,&quot;1&quot;: 1 1 1 1 1 1 1 1 1 1 ...
 ##  $ treat           : Factor w/ 2 levels &quot;0&quot;,&quot;1&quot;: 2 2 2 2 2 2 2 2 2 2 ...</code></pre>
-<div id="summary-tables" class="section level4 hasAnchor" number="12.2.1.1">
-<h4><span class="header-section-number">A.2.1.1</span> Summary tables<a href="cp1allocation.html#summary-tables" class="anchor-section" aria-label="Anchor link to header"></a></h4>
+<div id="summary-tables-1" class="section level4 hasAnchor" number="13.2.1.1">
+<h4><span class="header-section-number">A.2.1.1</span> Summary tables<a href="cp1allocation.html#summary-tables-1" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>For every allocation, we’ll want to see a summary table of how the patients are distributed between the groups. In this practical we’ll use the function <code>tbl_summary</code> from <code>gtsummary</code>, but there are plenty of other ways to create nice tables around clinical trials (for example the packages <code>table1</code> and <code>atable</code>).</p>
 <p>Notice that the licorice gargle data contains the allocation used in the trial, so we can create a table summarising the participants in each group.</p>
-<div class="sourceCode" id="cb127"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb127-1"><a href="cp1allocation.html#cb127-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lic_garg, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
-<div id="yoxtghywvn" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#yoxtghywvn table {
+<div class="sourceCode" id="cb246"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb246-1"><a href="cp1allocation.html#cb246-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lic_garg, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<div id="oevkvndsmn" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#oevkvndsmn table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#yoxtghywvn thead, #yoxtghywvn tbody, #yoxtghywvn tfoot, #yoxtghywvn tr, #yoxtghywvn td, #yoxtghywvn th {
+#oevkvndsmn thead, #oevkvndsmn tbody, #oevkvndsmn tfoot, #oevkvndsmn tr, #oevkvndsmn td, #oevkvndsmn th {
   border-style: none;
 }
 
-#yoxtghywvn p {
+#oevkvndsmn p {
   margin: 0;
   padding: 0;
 }
 
-#yoxtghywvn .gt_table {
+#oevkvndsmn .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -578,12 +577,12 @@ Click for solution
   border-left-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_caption {
+#oevkvndsmn .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#yoxtghywvn .gt_title {
+#oevkvndsmn .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -595,7 +594,7 @@ Click for solution
   border-bottom-width: 0;
 }
 
-#yoxtghywvn .gt_subtitle {
+#oevkvndsmn .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -607,7 +606,7 @@ Click for solution
   border-top-width: 0;
 }
 
-#yoxtghywvn .gt_heading {
+#oevkvndsmn .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -619,13 +618,13 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_bottom_border {
+#oevkvndsmn .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_col_headings {
+#oevkvndsmn .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -640,7 +639,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_col_heading {
+#oevkvndsmn .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -660,7 +659,7 @@ Click for solution
   overflow-x: hidden;
 }
 
-#yoxtghywvn .gt_column_spanner_outer {
+#oevkvndsmn .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -672,15 +671,15 @@ Click for solution
   padding-right: 4px;
 }
 
-#yoxtghywvn .gt_column_spanner_outer:first-child {
+#oevkvndsmn .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#yoxtghywvn .gt_column_spanner_outer:last-child {
+#oevkvndsmn .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#yoxtghywvn .gt_column_spanner {
+#oevkvndsmn .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -692,11 +691,11 @@ Click for solution
   width: 100%;
 }
 
-#yoxtghywvn .gt_spanner_row {
+#oevkvndsmn .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#yoxtghywvn .gt_group_heading {
+#oevkvndsmn .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -722,7 +721,7 @@ Click for solution
   text-align: left;
 }
 
-#yoxtghywvn .gt_empty_group_heading {
+#oevkvndsmn .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -737,15 +736,15 @@ Click for solution
   vertical-align: middle;
 }
 
-#yoxtghywvn .gt_from_md > :first-child {
+#oevkvndsmn .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#yoxtghywvn .gt_from_md > :last-child {
+#oevkvndsmn .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#yoxtghywvn .gt_row {
+#oevkvndsmn .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -764,7 +763,7 @@ Click for solution
   overflow-x: hidden;
 }
 
-#yoxtghywvn .gt_stub {
+#oevkvndsmn .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -777,7 +776,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#yoxtghywvn .gt_stub_row_group {
+#oevkvndsmn .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -791,15 +790,15 @@ Click for solution
   vertical-align: top;
 }
 
-#yoxtghywvn .gt_row_group_first td {
+#oevkvndsmn .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#yoxtghywvn .gt_row_group_first th {
+#oevkvndsmn .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#yoxtghywvn .gt_summary_row {
+#oevkvndsmn .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -809,16 +808,16 @@ Click for solution
   padding-right: 5px;
 }
 
-#yoxtghywvn .gt_first_summary_row {
+#oevkvndsmn .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_first_summary_row.thick {
+#oevkvndsmn .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#yoxtghywvn .gt_last_summary_row {
+#oevkvndsmn .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -828,7 +827,7 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_grand_summary_row {
+#oevkvndsmn .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -838,7 +837,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#yoxtghywvn .gt_first_grand_summary_row {
+#oevkvndsmn .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -848,7 +847,7 @@ Click for solution
   border-top-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_last_grand_summary_row_top {
+#oevkvndsmn .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -858,11 +857,11 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_striped {
+#oevkvndsmn .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#yoxtghywvn .gt_table_body {
+#oevkvndsmn .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -871,7 +870,7 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_footnotes {
+#oevkvndsmn .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -885,7 +884,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_footnote {
+#oevkvndsmn .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -894,7 +893,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#yoxtghywvn .gt_sourcenotes {
+#oevkvndsmn .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -908,7 +907,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#yoxtghywvn .gt_sourcenote {
+#oevkvndsmn .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -916,72 +915,72 @@ Click for solution
   padding-right: 5px;
 }
 
-#yoxtghywvn .gt_left {
+#oevkvndsmn .gt_left {
   text-align: left;
 }
 
-#yoxtghywvn .gt_center {
+#oevkvndsmn .gt_center {
   text-align: center;
 }
 
-#yoxtghywvn .gt_right {
+#oevkvndsmn .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#yoxtghywvn .gt_font_normal {
+#oevkvndsmn .gt_font_normal {
   font-weight: normal;
 }
 
-#yoxtghywvn .gt_font_bold {
+#oevkvndsmn .gt_font_bold {
   font-weight: bold;
 }
 
-#yoxtghywvn .gt_font_italic {
+#oevkvndsmn .gt_font_italic {
   font-style: italic;
 }
 
-#yoxtghywvn .gt_super {
+#oevkvndsmn .gt_super {
   font-size: 65%;
 }
 
-#yoxtghywvn .gt_footnote_marks {
+#oevkvndsmn .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#yoxtghywvn .gt_asterisk {
+#oevkvndsmn .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#yoxtghywvn .gt_indent_1 {
+#oevkvndsmn .gt_indent_1 {
   text-indent: 5px;
 }
 
-#yoxtghywvn .gt_indent_2 {
+#oevkvndsmn .gt_indent_2 {
   text-indent: 10px;
 }
 
-#yoxtghywvn .gt_indent_3 {
+#oevkvndsmn .gt_indent_3 {
   text-indent: 15px;
 }
 
-#yoxtghywvn .gt_indent_4 {
+#oevkvndsmn .gt_indent_4 {
   text-indent: 20px;
 }
 
-#yoxtghywvn .gt_indent_5 {
+#oevkvndsmn .gt_indent_5 {
   text-indent: 25px;
 }
 
-#yoxtghywvn .katex-display {
+#oevkvndsmn .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#yoxtghywvn div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#oevkvndsmn div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1069,19 +1068,19 @@ N = 118</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 </table>
 </div>
 <p>Notice that we can also save this as an object and access the individual sub-tables, for example</p>
-<div class="sourceCode" id="cb128"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb128-1"><a href="cp1allocation.html#cb128-1" tabindex="-1"></a>rb_tab <span class="ot">=</span> <span class="fu">randbalance</span>(</span>
-<span id="cb128-2"><a href="cp1allocation.html#cb128-2" tabindex="-1"></a>  <span class="at">trt =</span> lic_garg<span class="sc">$</span>treat, </span>
-<span id="cb128-3"><a href="cp1allocation.html#cb128-3" tabindex="-1"></a>  <span class="at">covmat =</span> lic_garg[,<span class="sc">-</span><span class="dv">8</span>], </span>
-<span id="cb128-4"><a href="cp1allocation.html#cb128-4" tabindex="-1"></a>  <span class="at">ntrt=</span><span class="dv">2</span>, </span>
-<span id="cb128-5"><a href="cp1allocation.html#cb128-5" tabindex="-1"></a>  <span class="at">trtseq =</span> <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>))</span>
-<span id="cb128-6"><a href="cp1allocation.html#cb128-6" tabindex="-1"></a>rb_tab<span class="sc">$</span>preOp_gender</span></code></pre></div>
+<div class="sourceCode" id="cb247"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb247-1"><a href="cp1allocation.html#cb247-1" tabindex="-1"></a>rb_tab <span class="ot">=</span> <span class="fu">randbalance</span>(</span>
+<span id="cb247-2"><a href="cp1allocation.html#cb247-2" tabindex="-1"></a>  <span class="at">trt =</span> lic_garg<span class="sc">$</span>treat, </span>
+<span id="cb247-3"><a href="cp1allocation.html#cb247-3" tabindex="-1"></a>  <span class="at">covmat =</span> lic_garg[,<span class="sc">-</span><span class="dv">8</span>], </span>
+<span id="cb247-4"><a href="cp1allocation.html#cb247-4" tabindex="-1"></a>  <span class="at">ntrt=</span><span class="dv">2</span>, </span>
+<span id="cb247-5"><a href="cp1allocation.html#cb247-5" tabindex="-1"></a>  <span class="at">trtseq =</span> <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>))</span>
+<span id="cb247-6"><a href="cp1allocation.html#cb247-6" tabindex="-1"></a>rb_tab<span class="sc">$</span>preOp_gender</span></code></pre></div>
 <pre><code>##    
 ## trt  0  1
 ##   0 73 44
 ##   1 69 49</code></pre>
 <p>There are also packages with functions to output these demographic tables formatted for use in latex documents, for example <a href="https://journal.r-project.org/archive/2019/RJ-2019-001/RJ-2019-001.pdf"><code>atable</code></a>.</p>
 </div>
-<div id="binning-continuous-variables" class="section level4 hasAnchor" number="12.2.1.2">
+<div id="binning-continuous-variables" class="section level4 hasAnchor" number="13.2.1.2">
 <h4><span class="header-section-number">A.2.1.2</span> Binning continuous variables<a href="cp1allocation.html#binning-continuous-variables" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>Before we can use any of our allocation methods, we’re going to need to bin the two numeric variables <code>preOp_age</code> and <code>preOp_calcBMI</code>. In a real trial, we’d have to decide on the bins <strong>before seeing the data</strong>. The sort of information we’d be likely to get pre-trial (the point at which we need to decide on the bins) would be</p>
 <ul>
@@ -1089,7 +1088,7 @@ N = 118</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 <li><code>preOp_BMI</code> was expected to have mean 26 and standard deviation around 4.5.</li>
 </ul>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-60" class="exercise"><strong>Exercise A.2  </strong></span>Using the informationn above, bin the two variables <code>preOp_age</code> and <code>preOp_calcBMI</code> to convert them into factor variables <code>BMI</code> and <code>age</code>.</p>
+<p><span id="exr:unlabeled-div-81" class="exercise"><strong>Exercise A.2  </strong></span>Using the informationn above, bin the two variables <code>preOp_age</code> and <code>preOp_calcBMI</code> to convert them into factor variables <code>BMI</code> and <code>age</code>.</p>
 <p>Investigate how the bins you have chosen split the actual data - are you pleased with your choices?</p>
 <p><em>In the solutions we’ll create a new data frame <code>lg_df</code> with the two new factor variables instead of the original two numeric variables. It might be helpful to you if you make sure your objects and columns are named the same (or else you may need to alter code further into the practical)</em></p>
 </div>
@@ -1098,114 +1097,114 @@ N = 118</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-61" class="solution"><em>Solution</em>. </span>These solutions show you one way to create such factor variables, but if you choose different bins that’s fine!</p>
+<p><span id="unlabeled-div-82" class="solution"><em>Solution</em>. </span>These solutions show you one way to create such factor variables, but if you choose different bins that’s fine!</p>
 <p>Based on the information given, one reasonable split for <code>preOp_age</code> would be <span class="math inline">\(&lt;50,\;50-70\)</span> and <span class="math inline">\(&gt;70\)</span>, in which case we could do</p>
-<div class="sourceCode" id="cb130"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb130-1"><a href="cp1allocation.html#cb130-1" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&lt;</span> <span class="dv">50</span>] <span class="ot">&lt;-</span> <span class="st">&quot;Under 50&quot;</span></span>
-<span id="cb130-2"><a href="cp1allocation.html#cb130-2" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&gt;=</span> <span class="dv">50</span> <span class="sc">&amp;</span> lic_garg<span class="sc">$</span>preOp_age <span class="sc">&lt;</span> <span class="dv">70</span>] <span class="ot">&lt;-</span> <span class="st">&quot;50 to 70&quot;</span></span>
-<span id="cb130-3"><a href="cp1allocation.html#cb130-3" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&gt;=</span> <span class="dv">70</span>] <span class="ot">&lt;-</span> <span class="st">&quot;70 plus&quot;</span></span>
-<span id="cb130-4"><a href="cp1allocation.html#cb130-4" tabindex="-1"></a>lic_garg<span class="sc">$</span>age <span class="ot">=</span> <span class="fu">factor</span>(lic_garg<span class="sc">$</span>age, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;Under 50&quot;</span>, <span class="st">&quot;50 to 70&quot;</span>, <span class="st">&quot;70 plus&quot;</span>))</span></code></pre></div>
+<div class="sourceCode" id="cb249"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb249-1"><a href="cp1allocation.html#cb249-1" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&lt;</span> <span class="dv">50</span>] <span class="ot">&lt;-</span> <span class="st">&quot;Under 50&quot;</span></span>
+<span id="cb249-2"><a href="cp1allocation.html#cb249-2" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&gt;=</span> <span class="dv">50</span> <span class="sc">&amp;</span> lic_garg<span class="sc">$</span>preOp_age <span class="sc">&lt;</span> <span class="dv">70</span>] <span class="ot">&lt;-</span> <span class="st">&quot;50 to 70&quot;</span></span>
+<span id="cb249-3"><a href="cp1allocation.html#cb249-3" tabindex="-1"></a>lic_garg<span class="sc">$</span>age[lic_garg<span class="sc">$</span>preOp_age <span class="sc">&gt;=</span> <span class="dv">70</span>] <span class="ot">&lt;-</span> <span class="st">&quot;70 plus&quot;</span></span>
+<span id="cb249-4"><a href="cp1allocation.html#cb249-4" tabindex="-1"></a>lic_garg<span class="sc">$</span>age <span class="ot">=</span> <span class="fu">factor</span>(lic_garg<span class="sc">$</span>age, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;Under 50&quot;</span>, <span class="st">&quot;50 to 70&quot;</span>, <span class="st">&quot;70 plus&quot;</span>))</span></code></pre></div>
 <p>We can see how the data fall into these categories:</p>
 <pre><code>## 
 ## Under 50 50 to 70  70 plus 
 ##       67      122       46</code></pre>
 <p>These aren’t equal but we have a decent number in each group.</p>
 <p>With the BMI measurement, we know that there are predefined boundaries between categories, so it might be sensible to use those. The boundary between ‘medium’ and ‘high’ is usually given as 25, so since that is near our given mean we could use that as the boundary.</p>
-<div class="sourceCode" id="cb132"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb132-1"><a href="cp1allocation.html#cb132-1" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI[lic_garg<span class="sc">$</span>preOp_calcBMI <span class="sc">&lt;</span> <span class="dv">25</span>] <span class="ot">&lt;-</span> <span class="st">&quot;medium_or_low&quot;</span></span>
-<span id="cb132-2"><a href="cp1allocation.html#cb132-2" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI[lic_garg<span class="sc">$</span>preOp_calcBMI <span class="sc">&gt;=</span> <span class="dv">25</span>] <span class="ot">&lt;-</span> <span class="st">&quot;high&quot;</span></span>
-<span id="cb132-3"><a href="cp1allocation.html#cb132-3" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI <span class="ot">=</span> <span class="fu">factor</span>(lic_garg<span class="sc">$</span>BMI, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;medium_or_low&quot;</span>, <span class="st">&quot;high&quot;</span>))</span></code></pre></div>
+<div class="sourceCode" id="cb251"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb251-1"><a href="cp1allocation.html#cb251-1" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI[lic_garg<span class="sc">$</span>preOp_calcBMI <span class="sc">&lt;</span> <span class="dv">25</span>] <span class="ot">&lt;-</span> <span class="st">&quot;medium_or_low&quot;</span></span>
+<span id="cb251-2"><a href="cp1allocation.html#cb251-2" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI[lic_garg<span class="sc">$</span>preOp_calcBMI <span class="sc">&gt;=</span> <span class="dv">25</span>] <span class="ot">&lt;-</span> <span class="st">&quot;high&quot;</span></span>
+<span id="cb251-3"><a href="cp1allocation.html#cb251-3" tabindex="-1"></a>lic_garg<span class="sc">$</span>BMI <span class="ot">=</span> <span class="fu">factor</span>(lic_garg<span class="sc">$</span>BMI, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;medium_or_low&quot;</span>, <span class="st">&quot;high&quot;</span>))</span></code></pre></div>
 <p>Again, we can see how the participants fall into these bins</p>
 <pre><code>## 
 ## medium_or_low          high 
 ##            99           136</code></pre>
 <p>and the split is fairly even.</p>
 <p>Finally, we can select the columns we want from <code>lic_garg</code> to create <code>lg_df</code></p>
-<div class="sourceCode" id="cb134"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb134-1"><a href="cp1allocation.html#cb134-1" tabindex="-1"></a>lg_df <span class="ot">=</span> lic_garg[,<span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">5</span>,<span class="dv">6</span>,<span class="dv">7</span>,<span class="dv">9</span>,<span class="dv">10</span>,<span class="dv">8</span>)]</span></code></pre></div>
+<div class="sourceCode" id="cb253"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb253-1"><a href="cp1allocation.html#cb253-1" tabindex="-1"></a>lg_df <span class="ot">=</span> lic_garg[,<span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">2</span>,<span class="dv">5</span>,<span class="dv">6</span>,<span class="dv">7</span>,<span class="dv">9</span>,<span class="dv">10</span>,<span class="dv">8</span>)]</span></code></pre></div>
 <p>If you’ve chosen different bins, that’s fine! But it will help you if the column names and data frame names are the same as on this page.</p>
 </div>
 </details>
 </div>
 </div>
-<div id="measures-of-imbalance" class="section level3 hasAnchor" number="12.2.2">
+<div id="measures-of-imbalance" class="section level3 hasAnchor" number="13.2.2">
 <h3><span class="header-section-number">A.2.2</span> Measures of imbalance<a href="cp1allocation.html#measures-of-imbalance" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>It will be useful to have a simple numerical summary of how imbalanced an allocation is. First, we will use the imbalance measure defined in lectures,</p>
 <p><span class="math display">\[D(n) = \lvert N_T\left(n\right) - N_C\left(n\right) \rvert \]</span></p>
 <p>This is pretty simple to code in R:</p>
-<div class="sourceCode" id="cb135"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb135-1"><a href="cp1allocation.html#cb135-1" tabindex="-1"></a>imbalance <span class="ot">=</span> <span class="cf">function</span>(</span>
-<span id="cb135-2"><a href="cp1allocation.html#cb135-2" tabindex="-1"></a>    df,   <span class="co"># participant data frame with allocation column included</span></span>
-<span id="cb135-3"><a href="cp1allocation.html#cb135-3" tabindex="-1"></a>    alloc <span class="co"># name of allocation column</span></span>
-<span id="cb135-4"><a href="cp1allocation.html#cb135-4" tabindex="-1"></a>    ){</span>
-<span id="cb135-5"><a href="cp1allocation.html#cb135-5" tabindex="-1"></a>  alloc_vec <span class="ot">=</span> <span class="fu">as.factor</span>(df[ ,<span class="fu">names</span>(df)<span class="sc">==</span>alloc])</span>
-<span id="cb135-6"><a href="cp1allocation.html#cb135-6" tabindex="-1"></a>  alloc_lev <span class="ot">=</span> <span class="fu">levels</span>(alloc_vec) <span class="co"># how the treatment groups are coded</span></span>
-<span id="cb135-7"><a href="cp1allocation.html#cb135-7" tabindex="-1"></a>  n1 <span class="ot">=</span> <span class="fu">nrow</span>(df[df[alloc]<span class="sc">==</span>alloc_lev[<span class="dv">1</span>],])</span>
-<span id="cb135-8"><a href="cp1allocation.html#cb135-8" tabindex="-1"></a>  n2 <span class="ot">=</span> <span class="fu">nrow</span>(df[df[alloc]<span class="sc">==</span>alloc_lev[<span class="dv">2</span>],])</span>
-<span id="cb135-9"><a href="cp1allocation.html#cb135-9" tabindex="-1"></a>  <span class="fu">abs</span>(n1<span class="sc">-</span>n2)</span>
-<span id="cb135-10"><a href="cp1allocation.html#cb135-10" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb254"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb254-1"><a href="cp1allocation.html#cb254-1" tabindex="-1"></a>imbalance <span class="ot">=</span> <span class="cf">function</span>(</span>
+<span id="cb254-2"><a href="cp1allocation.html#cb254-2" tabindex="-1"></a>    df,   <span class="co"># participant data frame with allocation column included</span></span>
+<span id="cb254-3"><a href="cp1allocation.html#cb254-3" tabindex="-1"></a>    alloc <span class="co"># name of allocation column</span></span>
+<span id="cb254-4"><a href="cp1allocation.html#cb254-4" tabindex="-1"></a>    ){</span>
+<span id="cb254-5"><a href="cp1allocation.html#cb254-5" tabindex="-1"></a>  alloc_vec <span class="ot">=</span> <span class="fu">as.factor</span>(df[ ,<span class="fu">names</span>(df)<span class="sc">==</span>alloc])</span>
+<span id="cb254-6"><a href="cp1allocation.html#cb254-6" tabindex="-1"></a>  alloc_lev <span class="ot">=</span> <span class="fu">levels</span>(alloc_vec) <span class="co"># how the treatment groups are coded</span></span>
+<span id="cb254-7"><a href="cp1allocation.html#cb254-7" tabindex="-1"></a>  n1 <span class="ot">=</span> <span class="fu">nrow</span>(df[df[alloc]<span class="sc">==</span>alloc_lev[<span class="dv">1</span>],])</span>
+<span id="cb254-8"><a href="cp1allocation.html#cb254-8" tabindex="-1"></a>  n2 <span class="ot">=</span> <span class="fu">nrow</span>(df[df[alloc]<span class="sc">==</span>alloc_lev[<span class="dv">2</span>],])</span>
+<span id="cb254-9"><a href="cp1allocation.html#cb254-9" tabindex="-1"></a>  <span class="fu">abs</span>(n1<span class="sc">-</span>n2)</span>
+<span id="cb254-10"><a href="cp1allocation.html#cb254-10" tabindex="-1"></a>}</span></code></pre></div>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-62" class="exercise"><strong>Exercise A.3  </strong></span>Use the <code>imbalance</code> function above to find the imbalance in the allocation recorded in the <code>lic_garg</code> dataset. Do you find this helpful as a summary of the allocation?</p>
+<p><span id="exr:unlabeled-div-83" class="exercise"><strong>Exercise A.3  </strong></span>Use the <code>imbalance</code> function above to find the imbalance in the allocation recorded in the <code>lic_garg</code> dataset. Do you find this helpful as a summary of the allocation?</p>
 </div>
 <details>
 <summary>
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-63" class="solution"><em>Solution</em>. </span></p>
-<div class="sourceCode" id="cb136"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb136-1"><a href="cp1allocation.html#cb136-1" tabindex="-1"></a><span class="fu">imbalance</span>(<span class="at">df =</span> lic_garg, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<p><span id="unlabeled-div-84" class="solution"><em>Solution</em>. </span></p>
+<div class="sourceCode" id="cb255"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb255-1"><a href="cp1allocation.html#cb255-1" tabindex="-1"></a><span class="fu">imbalance</span>(<span class="at">df =</span> lic_garg, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
 <pre><code>## [1] 1</code></pre>
 <p>All this tells us is the difference in overall numbers. This is a tiny bit useful, but it would be nice to have some information about how the allocation balances participants with respect to their characteristics - this would give a better understanding of how similar the two groups are to one another.</p>
 </div>
 </details>
 <p>To see how well balanced our allocations are in terms of each covariate, we will define a function summing the marginal imbalance</p>
-<div class="sourceCode" id="cb138"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb138-1"><a href="cp1allocation.html#cb138-1" tabindex="-1"></a>marg_imbalance <span class="ot">=</span> <span class="cf">function</span>(</span>
-<span id="cb138-2"><a href="cp1allocation.html#cb138-2" tabindex="-1"></a>    df,  <span class="co"># participant data frame, including allocation and all factor variables</span></span>
-<span id="cb138-3"><a href="cp1allocation.html#cb138-3" tabindex="-1"></a>    alloc, <span class="co"># name of allocation column</span></span>
-<span id="cb138-4"><a href="cp1allocation.html#cb138-4" tabindex="-1"></a>    factors <span class="co"># names of prognostic factors to be included</span></span>
-<span id="cb138-5"><a href="cp1allocation.html#cb138-5" tabindex="-1"></a>    ){</span>
-<span id="cb138-6"><a href="cp1allocation.html#cb138-6" tabindex="-1"></a>  df <span class="ot">=</span> <span class="fu">as.data.frame</span>(df) <span class="co"># deals with tibbles</span></span>
-<span id="cb138-7"><a href="cp1allocation.html#cb138-7" tabindex="-1"></a>  n_fact <span class="ot">=</span> <span class="fu">length</span>(factors) <span class="co"># the numbers of factors</span></span>
-<span id="cb138-8"><a href="cp1allocation.html#cb138-8" tabindex="-1"></a>  imb_sum<span class="ot">=</span><span class="dv">0</span>                <span class="co"># a running total of imbalance</span></span>
-<span id="cb138-9"><a href="cp1allocation.html#cb138-9" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n_fact){     <span class="co"># loop through the factors </span></span>
-<span id="cb138-10"><a href="cp1allocation.html#cb138-10" tabindex="-1"></a>    ind_i <span class="ot">=</span> (<span class="dv">1</span><span class="sc">:</span><span class="fu">ncol</span>(df))[<span class="fu">names</span>(df)<span class="sc">==</span>factors[i]]</span>
-<span id="cb138-11"><a href="cp1allocation.html#cb138-11" tabindex="-1"></a>    col_i <span class="ot">=</span> <span class="fu">as.factor</span>(df[ ,ind_i])</span>
-<span id="cb138-12"><a href="cp1allocation.html#cb138-12" tabindex="-1"></a>    levels_i <span class="ot">=</span> <span class="fu">levels</span>(col_i)</span>
-<span id="cb138-13"><a href="cp1allocation.html#cb138-13" tabindex="-1"></a>    nlevels_i <span class="ot">=</span> <span class="fu">length</span>(levels_i)</span>
-<span id="cb138-14"><a href="cp1allocation.html#cb138-14" tabindex="-1"></a>    <span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>nlevels_i){ <span class="co"># loop through the levels of factor i</span></span>
-<span id="cb138-15"><a href="cp1allocation.html#cb138-15" tabindex="-1"></a>      <span class="co"># df_ij contains just those entries with level j of factor i</span></span>
-<span id="cb138-16"><a href="cp1allocation.html#cb138-16" tabindex="-1"></a>      df_ij <span class="ot">=</span> df[df[ ,ind_i]<span class="sc">==</span>levels_i[j] , ] </span>
-<span id="cb138-17"><a href="cp1allocation.html#cb138-17" tabindex="-1"></a>      imb_ij <span class="ot">=</span> <span class="fu">imbalance</span>(<span class="at">df=</span>df_ij, <span class="at">alloc=</span>alloc) <span class="co"># find the imbalance for the sub-data-frame in which factor i has level j</span></span>
-<span id="cb138-18"><a href="cp1allocation.html#cb138-18" tabindex="-1"></a>      imb_sum <span class="ot">=</span> imb_sum <span class="sc">+</span> imb_ij</span>
-<span id="cb138-19"><a href="cp1allocation.html#cb138-19" tabindex="-1"></a>    }</span>
-<span id="cb138-20"><a href="cp1allocation.html#cb138-20" tabindex="-1"></a>  }</span>
-<span id="cb138-21"><a href="cp1allocation.html#cb138-21" tabindex="-1"></a>  imb_sum</span>
-<span id="cb138-22"><a href="cp1allocation.html#cb138-22" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb257"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb257-1"><a href="cp1allocation.html#cb257-1" tabindex="-1"></a>marg_imbalance <span class="ot">=</span> <span class="cf">function</span>(</span>
+<span id="cb257-2"><a href="cp1allocation.html#cb257-2" tabindex="-1"></a>    df,  <span class="co"># participant data frame, including allocation and all factor variables</span></span>
+<span id="cb257-3"><a href="cp1allocation.html#cb257-3" tabindex="-1"></a>    alloc, <span class="co"># name of allocation column</span></span>
+<span id="cb257-4"><a href="cp1allocation.html#cb257-4" tabindex="-1"></a>    factors <span class="co"># names of prognostic factors to be included</span></span>
+<span id="cb257-5"><a href="cp1allocation.html#cb257-5" tabindex="-1"></a>    ){</span>
+<span id="cb257-6"><a href="cp1allocation.html#cb257-6" tabindex="-1"></a>  df <span class="ot">=</span> <span class="fu">as.data.frame</span>(df) <span class="co"># deals with tibbles</span></span>
+<span id="cb257-7"><a href="cp1allocation.html#cb257-7" tabindex="-1"></a>  n_fact <span class="ot">=</span> <span class="fu">length</span>(factors) <span class="co"># the numbers of factors</span></span>
+<span id="cb257-8"><a href="cp1allocation.html#cb257-8" tabindex="-1"></a>  imb_sum<span class="ot">=</span><span class="dv">0</span>                <span class="co"># a running total of imbalance</span></span>
+<span id="cb257-9"><a href="cp1allocation.html#cb257-9" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n_fact){     <span class="co"># loop through the factors </span></span>
+<span id="cb257-10"><a href="cp1allocation.html#cb257-10" tabindex="-1"></a>    ind_i <span class="ot">=</span> (<span class="dv">1</span><span class="sc">:</span><span class="fu">ncol</span>(df))[<span class="fu">names</span>(df)<span class="sc">==</span>factors[i]]</span>
+<span id="cb257-11"><a href="cp1allocation.html#cb257-11" tabindex="-1"></a>    col_i <span class="ot">=</span> <span class="fu">as.factor</span>(df[ ,ind_i])</span>
+<span id="cb257-12"><a href="cp1allocation.html#cb257-12" tabindex="-1"></a>    levels_i <span class="ot">=</span> <span class="fu">levels</span>(col_i)</span>
+<span id="cb257-13"><a href="cp1allocation.html#cb257-13" tabindex="-1"></a>    nlevels_i <span class="ot">=</span> <span class="fu">length</span>(levels_i)</span>
+<span id="cb257-14"><a href="cp1allocation.html#cb257-14" tabindex="-1"></a>    <span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>nlevels_i){ <span class="co"># loop through the levels of factor i</span></span>
+<span id="cb257-15"><a href="cp1allocation.html#cb257-15" tabindex="-1"></a>      <span class="co"># df_ij contains just those entries with level j of factor i</span></span>
+<span id="cb257-16"><a href="cp1allocation.html#cb257-16" tabindex="-1"></a>      df_ij <span class="ot">=</span> df[df[ ,ind_i]<span class="sc">==</span>levels_i[j] , ] </span>
+<span id="cb257-17"><a href="cp1allocation.html#cb257-17" tabindex="-1"></a>      imb_ij <span class="ot">=</span> <span class="fu">imbalance</span>(<span class="at">df=</span>df_ij, <span class="at">alloc=</span>alloc) <span class="co"># find the imbalance for the sub-data-frame in which factor i has level j</span></span>
+<span id="cb257-18"><a href="cp1allocation.html#cb257-18" tabindex="-1"></a>      imb_sum <span class="ot">=</span> imb_sum <span class="sc">+</span> imb_ij</span>
+<span id="cb257-19"><a href="cp1allocation.html#cb257-19" tabindex="-1"></a>    }</span>
+<span id="cb257-20"><a href="cp1allocation.html#cb257-20" tabindex="-1"></a>  }</span>
+<span id="cb257-21"><a href="cp1allocation.html#cb257-21" tabindex="-1"></a>  imb_sum</span>
+<span id="cb257-22"><a href="cp1allocation.html#cb257-22" tabindex="-1"></a>}</span></code></pre></div>
 <p>For example, to find the marginal imbalance over the gender and age factors, use</p>
-<div class="sourceCode" id="cb139"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb139-1"><a href="cp1allocation.html#cb139-1" tabindex="-1"></a><span class="fu">marg_imbalance</span>(<span class="at">df=</span>lg_df, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;age&quot;</span>))</span></code></pre></div>
+<div class="sourceCode" id="cb258"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb258-1"><a href="cp1allocation.html#cb258-1" tabindex="-1"></a><span class="fu">marg_imbalance</span>(<span class="at">df=</span>lg_df, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;age&quot;</span>))</span></code></pre></div>
 <pre><code>## [1] 20</code></pre>
 <p><strong>Note that the larger the total number of factor levels, the larger the marginal imbalance will be, so if you’re comparing between methods, make sure you’re including all the same factors!</strong></p>
 </div>
-<div id="allocmethods" class="section level3 hasAnchor" number="12.2.3">
+<div id="allocmethods" class="section level3 hasAnchor" number="13.2.3">
 <h3><span class="header-section-number">A.2.3</span> Allocation methods<a href="cp1allocation.html#allocmethods" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>To mimic the way that participants are recruited sequentially in a trial (which is generally the case), the code for each type of allocation will work its way through the participant data frame, even though this might not be the most efficient way to produce the end result. For the more complex methods we’ll use packages. Feel free to write your own code for the simpler methods if you want to!</p>
 <p>We’ll start by performing each method once with the whole dataset, and then go on to include baseline variables, and finally we’ll perform a simulation study.</p>
-<div id="simple-random-allocation-1" class="section level4 hasAnchor" number="12.2.3.1">
+<div id="simple-random-allocation-1" class="section level4 hasAnchor" number="13.2.3.1">
 <h4><span class="header-section-number">A.2.3.1</span> Simple random allocation<a href="cp1allocation.html#simple-random-allocation-1" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>In simple random allocation, each participant is allocated to one of the two trial arms with equal probability.</p>
-<div class="sourceCode" id="cb141"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb141-1"><a href="cp1allocation.html#cb141-1" tabindex="-1"></a>srs <span class="ot">=</span> <span class="cf">function</span>(</span>
-<span id="cb141-2"><a href="cp1allocation.html#cb141-2" tabindex="-1"></a>    df, <span class="co"># DF should be the participant data frame. </span></span>
-<span id="cb141-3"><a href="cp1allocation.html#cb141-3" tabindex="-1"></a>        <span class="co"># A column &#39;treat&#39; will be added</span></span>
-<span id="cb141-4"><a href="cp1allocation.html#cb141-4" tabindex="-1"></a>    <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>) <span class="co"># Levels of treat factor</span></span>
-<span id="cb141-5"><a href="cp1allocation.html#cb141-5" tabindex="-1"></a>){</span>
-<span id="cb141-6"><a href="cp1allocation.html#cb141-6" tabindex="-1"></a>  n <span class="ot">=</span> <span class="fu">nrow</span>(df) <span class="co"># number of rows / participants</span></span>
-<span id="cb141-7"><a href="cp1allocation.html#cb141-7" tabindex="-1"></a><span class="co"># Create a new column &#39;treat&#39;</span></span>
-<span id="cb141-8"><a href="cp1allocation.html#cb141-8" tabindex="-1"></a>  df<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, n)</span>
-<span id="cb141-9"><a href="cp1allocation.html#cb141-9" tabindex="-1"></a><span class="co"># work through the rows, randomly allocating patients with probably 1/2</span></span>
-<span id="cb141-10"><a href="cp1allocation.html#cb141-10" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n){</span>
-<span id="cb141-11"><a href="cp1allocation.html#cb141-11" tabindex="-1"></a>    df<span class="sc">$</span>treat[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.5</span>))</span>
-<span id="cb141-12"><a href="cp1allocation.html#cb141-12" tabindex="-1"></a>  }</span>
-<span id="cb141-13"><a href="cp1allocation.html#cb141-13" tabindex="-1"></a>  df<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">as.factor</span>(df<span class="sc">$</span>treat)</span>
-<span id="cb141-14"><a href="cp1allocation.html#cb141-14" tabindex="-1"></a>  df</span>
-<span id="cb141-15"><a href="cp1allocation.html#cb141-15" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb260"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb260-1"><a href="cp1allocation.html#cb260-1" tabindex="-1"></a>srs <span class="ot">=</span> <span class="cf">function</span>(</span>
+<span id="cb260-2"><a href="cp1allocation.html#cb260-2" tabindex="-1"></a>    df, <span class="co"># DF should be the participant data frame. </span></span>
+<span id="cb260-3"><a href="cp1allocation.html#cb260-3" tabindex="-1"></a>        <span class="co"># A column &#39;treat&#39; will be added</span></span>
+<span id="cb260-4"><a href="cp1allocation.html#cb260-4" tabindex="-1"></a>    <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>) <span class="co"># Levels of treat factor</span></span>
+<span id="cb260-5"><a href="cp1allocation.html#cb260-5" tabindex="-1"></a>){</span>
+<span id="cb260-6"><a href="cp1allocation.html#cb260-6" tabindex="-1"></a>  n <span class="ot">=</span> <span class="fu">nrow</span>(df) <span class="co"># number of rows / participants</span></span>
+<span id="cb260-7"><a href="cp1allocation.html#cb260-7" tabindex="-1"></a><span class="co"># Create a new column &#39;treat&#39;</span></span>
+<span id="cb260-8"><a href="cp1allocation.html#cb260-8" tabindex="-1"></a>  df<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, n)</span>
+<span id="cb260-9"><a href="cp1allocation.html#cb260-9" tabindex="-1"></a><span class="co"># work through the rows, randomly allocating patients with probably 1/2</span></span>
+<span id="cb260-10"><a href="cp1allocation.html#cb260-10" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n){</span>
+<span id="cb260-11"><a href="cp1allocation.html#cb260-11" tabindex="-1"></a>    df<span class="sc">$</span>treat[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.5</span>))</span>
+<span id="cb260-12"><a href="cp1allocation.html#cb260-12" tabindex="-1"></a>  }</span>
+<span id="cb260-13"><a href="cp1allocation.html#cb260-13" tabindex="-1"></a>  df<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">as.factor</span>(df<span class="sc">$</span>treat)</span>
+<span id="cb260-14"><a href="cp1allocation.html#cb260-14" tabindex="-1"></a>  df</span>
+<span id="cb260-15"><a href="cp1allocation.html#cb260-15" tabindex="-1"></a>}</span></code></pre></div>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-64" class="exercise"><strong>Exercise A.4  </strong></span>Use the function <code>srs</code> above to allocate the patients in the <code>licorice_gargle</code> dataset to groups T or C.</p>
+<p><span id="exr:unlabeled-div-85" class="exercise"><strong>Exercise A.4  </strong></span>Use the function <code>srs</code> above to allocate the patients in the <code>licorice_gargle</code> dataset to groups T or C.</p>
 <p>Generate the balance table and imbalance and comment on them.</p>
 </div>
 <details>
@@ -1213,30 +1212,30 @@ Click for solution
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-65" class="solution"><em>Solution</em>. </span>To allocate the patients, use</p>
-<div class="sourceCode" id="cb142"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb142-1"><a href="cp1allocation.html#cb142-1" tabindex="-1"></a>lg_srs <span class="ot">=</span> <span class="fu">srs</span>(</span>
-<span id="cb142-2"><a href="cp1allocation.html#cb142-2" tabindex="-1"></a>  <span class="at">df =</span> lg_df[,<span class="sc">-</span><span class="dv">8</span>],</span>
-<span id="cb142-3"><a href="cp1allocation.html#cb142-3" tabindex="-1"></a>  <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>)</span>
-<span id="cb142-4"><a href="cp1allocation.html#cb142-4" tabindex="-1"></a>)</span></code></pre></div>
+<p><span id="unlabeled-div-86" class="solution"><em>Solution</em>. </span>To allocate the patients, use</p>
+<div class="sourceCode" id="cb261"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb261-1"><a href="cp1allocation.html#cb261-1" tabindex="-1"></a>lg_srs <span class="ot">=</span> <span class="fu">srs</span>(</span>
+<span id="cb261-2"><a href="cp1allocation.html#cb261-2" tabindex="-1"></a>  <span class="at">df =</span> lg_df[,<span class="sc">-</span><span class="dv">8</span>],</span>
+<span id="cb261-3"><a href="cp1allocation.html#cb261-3" tabindex="-1"></a>  <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>)</span>
+<span id="cb261-4"><a href="cp1allocation.html#cb261-4" tabindex="-1"></a>)</span></code></pre></div>
 <p>And to display the balance table</p>
-<div class="sourceCode" id="cb143"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb143-1"><a href="cp1allocation.html#cb143-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_srs, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
-<div id="lpsqmhgtfc" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
-<style>#lpsqmhgtfc table {
+<div class="sourceCode" id="cb262"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb262-1"><a href="cp1allocation.html#cb262-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_srs, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<div id="xyeyqegfyo" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
+<style>#xyeyqegfyo table {
   font-family: system-ui, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-#lpsqmhgtfc thead, #lpsqmhgtfc tbody, #lpsqmhgtfc tfoot, #lpsqmhgtfc tr, #lpsqmhgtfc td, #lpsqmhgtfc th {
+#xyeyqegfyo thead, #xyeyqegfyo tbody, #xyeyqegfyo tfoot, #xyeyqegfyo tr, #xyeyqegfyo td, #xyeyqegfyo th {
   border-style: none;
 }
 
-#lpsqmhgtfc p {
+#xyeyqegfyo p {
   margin: 0;
   padding: 0;
 }
 
-#lpsqmhgtfc .gt_table {
+#xyeyqegfyo .gt_table {
   display: table;
   border-collapse: collapse;
   line-height: normal;
@@ -1262,12 +1261,12 @@ Click for solution
   border-left-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_caption {
+#xyeyqegfyo .gt_caption {
   padding-top: 4px;
   padding-bottom: 4px;
 }
 
-#lpsqmhgtfc .gt_title {
+#xyeyqegfyo .gt_title {
   color: #333333;
   font-size: 125%;
   font-weight: initial;
@@ -1279,7 +1278,7 @@ Click for solution
   border-bottom-width: 0;
 }
 
-#lpsqmhgtfc .gt_subtitle {
+#xyeyqegfyo .gt_subtitle {
   color: #333333;
   font-size: 85%;
   font-weight: initial;
@@ -1291,7 +1290,7 @@ Click for solution
   border-top-width: 0;
 }
 
-#lpsqmhgtfc .gt_heading {
+#xyeyqegfyo .gt_heading {
   background-color: #FFFFFF;
   text-align: center;
   border-bottom-color: #FFFFFF;
@@ -1303,13 +1302,13 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_bottom_border {
+#xyeyqegfyo .gt_bottom_border {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_col_headings {
+#xyeyqegfyo .gt_col_headings {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1324,7 +1323,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_col_heading {
+#xyeyqegfyo .gt_col_heading {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1344,7 +1343,7 @@ Click for solution
   overflow-x: hidden;
 }
 
-#lpsqmhgtfc .gt_column_spanner_outer {
+#xyeyqegfyo .gt_column_spanner_outer {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1356,15 +1355,15 @@ Click for solution
   padding-right: 4px;
 }
 
-#lpsqmhgtfc .gt_column_spanner_outer:first-child {
+#xyeyqegfyo .gt_column_spanner_outer:first-child {
   padding-left: 0;
 }
 
-#lpsqmhgtfc .gt_column_spanner_outer:last-child {
+#xyeyqegfyo .gt_column_spanner_outer:last-child {
   padding-right: 0;
 }
 
-#lpsqmhgtfc .gt_column_spanner {
+#xyeyqegfyo .gt_column_spanner {
   border-bottom-style: solid;
   border-bottom-width: 2px;
   border-bottom-color: #D3D3D3;
@@ -1376,11 +1375,11 @@ Click for solution
   width: 100%;
 }
 
-#lpsqmhgtfc .gt_spanner_row {
+#xyeyqegfyo .gt_spanner_row {
   border-bottom-style: hidden;
 }
 
-#lpsqmhgtfc .gt_group_heading {
+#xyeyqegfyo .gt_group_heading {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1406,7 +1405,7 @@ Click for solution
   text-align: left;
 }
 
-#lpsqmhgtfc .gt_empty_group_heading {
+#xyeyqegfyo .gt_empty_group_heading {
   padding: 0.5px;
   color: #333333;
   background-color: #FFFFFF;
@@ -1421,15 +1420,15 @@ Click for solution
   vertical-align: middle;
 }
 
-#lpsqmhgtfc .gt_from_md > :first-child {
+#xyeyqegfyo .gt_from_md > :first-child {
   margin-top: 0;
 }
 
-#lpsqmhgtfc .gt_from_md > :last-child {
+#xyeyqegfyo .gt_from_md > :last-child {
   margin-bottom: 0;
 }
 
-#lpsqmhgtfc .gt_row {
+#xyeyqegfyo .gt_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1448,7 +1447,7 @@ Click for solution
   overflow-x: hidden;
 }
 
-#lpsqmhgtfc .gt_stub {
+#xyeyqegfyo .gt_stub {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1461,7 +1460,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#lpsqmhgtfc .gt_stub_row_group {
+#xyeyqegfyo .gt_stub_row_group {
   color: #333333;
   background-color: #FFFFFF;
   font-size: 100%;
@@ -1475,15 +1474,15 @@ Click for solution
   vertical-align: top;
 }
 
-#lpsqmhgtfc .gt_row_group_first td {
+#xyeyqegfyo .gt_row_group_first td {
   border-top-width: 2px;
 }
 
-#lpsqmhgtfc .gt_row_group_first th {
+#xyeyqegfyo .gt_row_group_first th {
   border-top-width: 2px;
 }
 
-#lpsqmhgtfc .gt_summary_row {
+#xyeyqegfyo .gt_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1493,16 +1492,16 @@ Click for solution
   padding-right: 5px;
 }
 
-#lpsqmhgtfc .gt_first_summary_row {
+#xyeyqegfyo .gt_first_summary_row {
   border-top-style: solid;
   border-top-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_first_summary_row.thick {
+#xyeyqegfyo .gt_first_summary_row.thick {
   border-top-width: 2px;
 }
 
-#lpsqmhgtfc .gt_last_summary_row {
+#xyeyqegfyo .gt_last_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1512,7 +1511,7 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_grand_summary_row {
+#xyeyqegfyo .gt_grand_summary_row {
   color: #333333;
   background-color: #FFFFFF;
   text-transform: inherit;
@@ -1522,7 +1521,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#lpsqmhgtfc .gt_first_grand_summary_row {
+#xyeyqegfyo .gt_first_grand_summary_row {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1532,7 +1531,7 @@ Click for solution
   border-top-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_last_grand_summary_row_top {
+#xyeyqegfyo .gt_last_grand_summary_row_top {
   padding-top: 8px;
   padding-bottom: 8px;
   padding-left: 5px;
@@ -1542,11 +1541,11 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_striped {
+#xyeyqegfyo .gt_striped {
   background-color: rgba(128, 128, 128, 0.05);
 }
 
-#lpsqmhgtfc .gt_table_body {
+#xyeyqegfyo .gt_table_body {
   border-top-style: solid;
   border-top-width: 2px;
   border-top-color: #D3D3D3;
@@ -1555,7 +1554,7 @@ Click for solution
   border-bottom-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_footnotes {
+#xyeyqegfyo .gt_footnotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1569,7 +1568,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_footnote {
+#xyeyqegfyo .gt_footnote {
   margin: 0px;
   font-size: 90%;
   padding-top: 4px;
@@ -1578,7 +1577,7 @@ Click for solution
   padding-right: 5px;
 }
 
-#lpsqmhgtfc .gt_sourcenotes {
+#xyeyqegfyo .gt_sourcenotes {
   color: #333333;
   background-color: #FFFFFF;
   border-bottom-style: none;
@@ -1592,7 +1591,7 @@ Click for solution
   border-right-color: #D3D3D3;
 }
 
-#lpsqmhgtfc .gt_sourcenote {
+#xyeyqegfyo .gt_sourcenote {
   font-size: 90%;
   padding-top: 4px;
   padding-bottom: 4px;
@@ -1600,72 +1599,72 @@ Click for solution
   padding-right: 5px;
 }
 
-#lpsqmhgtfc .gt_left {
+#xyeyqegfyo .gt_left {
   text-align: left;
 }
 
-#lpsqmhgtfc .gt_center {
+#xyeyqegfyo .gt_center {
   text-align: center;
 }
 
-#lpsqmhgtfc .gt_right {
+#xyeyqegfyo .gt_right {
   text-align: right;
   font-variant-numeric: tabular-nums;
 }
 
-#lpsqmhgtfc .gt_font_normal {
+#xyeyqegfyo .gt_font_normal {
   font-weight: normal;
 }
 
-#lpsqmhgtfc .gt_font_bold {
+#xyeyqegfyo .gt_font_bold {
   font-weight: bold;
 }
 
-#lpsqmhgtfc .gt_font_italic {
+#xyeyqegfyo .gt_font_italic {
   font-style: italic;
 }
 
-#lpsqmhgtfc .gt_super {
+#xyeyqegfyo .gt_super {
   font-size: 65%;
 }
 
-#lpsqmhgtfc .gt_footnote_marks {
+#xyeyqegfyo .gt_footnote_marks {
   font-size: 75%;
   vertical-align: 0.4em;
   position: initial;
 }
 
-#lpsqmhgtfc .gt_asterisk {
+#xyeyqegfyo .gt_asterisk {
   font-size: 100%;
   vertical-align: 0;
 }
 
-#lpsqmhgtfc .gt_indent_1 {
+#xyeyqegfyo .gt_indent_1 {
   text-indent: 5px;
 }
 
-#lpsqmhgtfc .gt_indent_2 {
+#xyeyqegfyo .gt_indent_2 {
   text-indent: 10px;
 }
 
-#lpsqmhgtfc .gt_indent_3 {
+#xyeyqegfyo .gt_indent_3 {
   text-indent: 15px;
 }
 
-#lpsqmhgtfc .gt_indent_4 {
+#xyeyqegfyo .gt_indent_4 {
   text-indent: 20px;
 }
 
-#lpsqmhgtfc .gt_indent_5 {
+#xyeyqegfyo .gt_indent_5 {
   text-indent: 25px;
 }
 
-#lpsqmhgtfc .katex-display {
+#xyeyqegfyo .katex-display {
   display: inline-flex !important;
   margin-bottom: 0.75em !important;
 }
 
-#lpsqmhgtfc div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
+#xyeyqegfyo div.Reactable > div.rt-table > div.rt-thead > div.rt-tr.rt-tr-group-header > div.rt-th-group:after {
   height: 0px !important;
 }
 </style>
@@ -1674,9 +1673,9 @@ Click for solution
     <tr class="gt_col_headings">
       <th class="gt_col_heading gt_columns_bottom_border gt_left" rowspan="1" colspan="1" scope="col" id="label"><span class='gt_from_md'><strong>Characteristic</strong></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_1"><span class='gt_from_md'><strong>C</strong><br />
-N = 111</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+N = 105</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
       <th class="gt_col_heading gt_columns_bottom_border gt_center" rowspan="1" colspan="1" scope="col" id="stat_2"><span class='gt_from_md'><strong>T</strong><br />
-N = 124</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
+N = 130</span><span class="gt_footnote_marks" style="white-space:nowrap;font-style:italic;font-weight:normal;line-height:0;"><sup>1</sup></span></th>
     </tr>
   </thead>
   <tbody class="gt_table_body">
@@ -1684,80 +1683,80 @@ N = 124</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    0</td>
-<td headers="stat_1" class="gt_row gt_center">65 (59%)</td>
-<td headers="stat_2" class="gt_row gt_center">77 (62%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">60 (57%)</td>
+<td headers="stat_2" class="gt_row gt_center">82 (63%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    1</td>
-<td headers="stat_1" class="gt_row gt_center">46 (41%)</td>
-<td headers="stat_2" class="gt_row gt_center">47 (38%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">45 (43%)</td>
+<td headers="stat_2" class="gt_row gt_center">48 (37%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">preOp_asa</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    1</td>
-<td headers="stat_1" class="gt_row gt_center">19 (17%)</td>
-<td headers="stat_2" class="gt_row gt_center">22 (18%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">22 (21%)</td>
+<td headers="stat_2" class="gt_row gt_center">19 (15%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    2</td>
-<td headers="stat_1" class="gt_row gt_center">68 (61%)</td>
-<td headers="stat_2" class="gt_row gt_center">66 (53%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">59 (56%)</td>
+<td headers="stat_2" class="gt_row gt_center">75 (58%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    3</td>
-<td headers="stat_1" class="gt_row gt_center">24 (22%)</td>
-<td headers="stat_2" class="gt_row gt_center">36 (29%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">24 (23%)</td>
+<td headers="stat_2" class="gt_row gt_center">36 (28%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">preOp_mallampati</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    1</td>
-<td headers="stat_1" class="gt_row gt_center">32 (29%)</td>
-<td headers="stat_2" class="gt_row gt_center">38 (31%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">31 (30%)</td>
+<td headers="stat_2" class="gt_row gt_center">39 (30%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    2</td>
-<td headers="stat_1" class="gt_row gt_center">67 (60%)</td>
-<td headers="stat_2" class="gt_row gt_center">68 (55%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">59 (56%)</td>
+<td headers="stat_2" class="gt_row gt_center">76 (58%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    3</td>
-<td headers="stat_1" class="gt_row gt_center">11 (9.9%)</td>
-<td headers="stat_2" class="gt_row gt_center">18 (15%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">15 (14%)</td>
+<td headers="stat_2" class="gt_row gt_center">14 (11%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    4</td>
-<td headers="stat_1" class="gt_row gt_center">1 (0.9%)</td>
-<td headers="stat_2" class="gt_row gt_center">0 (0%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">0 (0%)</td>
+<td headers="stat_2" class="gt_row gt_center">1 (0.8%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">preOp_smoking</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    1</td>
-<td headers="stat_1" class="gt_row gt_center">45 (41%)</td>
-<td headers="stat_2" class="gt_row gt_center">45 (36%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">42 (40%)</td>
+<td headers="stat_2" class="gt_row gt_center">48 (37%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    2</td>
-<td headers="stat_1" class="gt_row gt_center">32 (29%)</td>
-<td headers="stat_2" class="gt_row gt_center">40 (32%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">27 (26%)</td>
+<td headers="stat_2" class="gt_row gt_center">45 (35%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    3</td>
-<td headers="stat_1" class="gt_row gt_center">34 (31%)</td>
-<td headers="stat_2" class="gt_row gt_center">39 (31%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">36 (34%)</td>
+<td headers="stat_2" class="gt_row gt_center">37 (28%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">preOp_pain</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    0</td>
-<td headers="stat_1" class="gt_row gt_center">110 (99%)</td>
-<td headers="stat_2" class="gt_row gt_center">123 (99%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">105 (100%)</td>
+<td headers="stat_2" class="gt_row gt_center">128 (98%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    1</td>
-<td headers="stat_1" class="gt_row gt_center">1 (0.9%)</td>
-<td headers="stat_2" class="gt_row gt_center">1 (0.8%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">0 (0%)</td>
+<td headers="stat_2" class="gt_row gt_center">2 (1.5%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">age</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    Under 50</td>
-<td headers="stat_1" class="gt_row gt_center">23 (21%)</td>
-<td headers="stat_2" class="gt_row gt_center">44 (35%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">33 (31%)</td>
+<td headers="stat_2" class="gt_row gt_center">34 (26%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    50 to 70</td>
-<td headers="stat_1" class="gt_row gt_center">69 (62%)</td>
-<td headers="stat_2" class="gt_row gt_center">53 (43%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">54 (51%)</td>
+<td headers="stat_2" class="gt_row gt_center">68 (52%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    70 plus</td>
-<td headers="stat_1" class="gt_row gt_center">19 (17%)</td>
-<td headers="stat_2" class="gt_row gt_center">27 (22%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">18 (17%)</td>
+<td headers="stat_2" class="gt_row gt_center">28 (22%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">BMI</td>
 <td headers="stat_1" class="gt_row gt_center"><br /></td>
 <td headers="stat_2" class="gt_row gt_center"><br /></td></tr>
     <tr><td headers="label" class="gt_row gt_left">    medium_or_low</td>
-<td headers="stat_1" class="gt_row gt_center">46 (41%)</td>
-<td headers="stat_2" class="gt_row gt_center">53 (43%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">47 (45%)</td>
+<td headers="stat_2" class="gt_row gt_center">52 (40%)</td></tr>
     <tr><td headers="label" class="gt_row gt_left">    high</td>
-<td headers="stat_1" class="gt_row gt_center">65 (59%)</td>
-<td headers="stat_2" class="gt_row gt_center">71 (57%)</td></tr>
+<td headers="stat_1" class="gt_row gt_center">58 (55%)</td>
+<td headers="stat_2" class="gt_row gt_center">78 (60%)</td></tr>
   </tbody>
   
   <tfoot class="gt_footnotes">
@@ -1768,26 +1767,26 @@ N = 124</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 </table>
 </div>
 <p>To find the total imbalance, the command is</p>
-<div class="sourceCode" id="cb144"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb144-1"><a href="cp1allocation.html#cb144-1" tabindex="-1"></a><span class="fu">imbalance</span>(lg_srs, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] 13</code></pre>
+<div class="sourceCode" id="cb263"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb263-1"><a href="cp1allocation.html#cb263-1" tabindex="-1"></a><span class="fu">imbalance</span>(lg_srs, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<pre><code>## [1] 25</code></pre>
 <p>and we can find the marginal imbalance using</p>
-<div class="sourceCode" id="cb146"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb146-1"><a href="cp1allocation.html#cb146-1" tabindex="-1"></a>lg_factors_all <span class="ot">=</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;preOp_asa&quot;</span>, <span class="st">&quot;preOp_mallampati&quot;</span>, <span class="st">&quot;preOp_smoking&quot;</span>, </span>
-<span id="cb146-2"><a href="cp1allocation.html#cb146-2" tabindex="-1"></a><span class="st">&quot;preOp_pain&quot;</span>, <span class="st">&quot;age&quot;</span>, <span class="st">&quot;BMI&quot;</span>)</span>
-<span id="cb146-3"><a href="cp1allocation.html#cb146-3" tabindex="-1"></a><span class="fu">marg_imbalance</span>(lg_srs, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> lg_factors_all)</span></code></pre></div>
-<pre><code>## [1] 129</code></pre>
+<div class="sourceCode" id="cb265"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb265-1"><a href="cp1allocation.html#cb265-1" tabindex="-1"></a>lg_factors_all <span class="ot">=</span> <span class="fu">c</span>(<span class="st">&quot;preOp_gender&quot;</span>, <span class="st">&quot;preOp_asa&quot;</span>, <span class="st">&quot;preOp_mallampati&quot;</span>, <span class="st">&quot;preOp_smoking&quot;</span>, </span>
+<span id="cb265-2"><a href="cp1allocation.html#cb265-2" tabindex="-1"></a><span class="st">&quot;preOp_pain&quot;</span>, <span class="st">&quot;age&quot;</span>, <span class="st">&quot;BMI&quot;</span>)</span>
+<span id="cb265-3"><a href="cp1allocation.html#cb265-3" tabindex="-1"></a><span class="fu">marg_imbalance</span>(lg_srs, <span class="at">alloc =</span> <span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> lg_factors_all)</span></code></pre></div>
+<pre><code>## [1] 183</code></pre>
 <p>Notice that we’ve collected the names of the factors into the vector <code>lg_factors_all</code>. This saves time, and makes it easier to compare the same factors each time.</p>
 <p>Since <code>srs</code> uses the <code>sample</code> function, and we didn’t set a seed, you may well have got a different allocation (and therefore imbalance).</p>
 </div>
 </details>
 </div>
-<div id="randomly-permuted-blocks" class="section level4 hasAnchor" number="12.2.3.2">
+<div id="randomly-permuted-blocks" class="section level4 hasAnchor" number="13.2.3.2">
 <h4><span class="header-section-number">A.2.3.2</span> Randomly permuted blocks<a href="cp1allocation.html#randomly-permuted-blocks" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>We will do this with the package <code>blockrand</code>.</p>
-<div class="sourceCode" id="cb148"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb148-1"><a href="cp1allocation.html#cb148-1" tabindex="-1"></a><span class="fu">library</span>(blockrand)</span></code></pre></div>
+<div class="sourceCode" id="cb267"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb267-1"><a href="cp1allocation.html#cb267-1" tabindex="-1"></a><span class="fu">library</span>(blockrand)</span></code></pre></div>
 <p>The function for generating RPB designs is also called <code>blockrand</code>. The default for the function <code>blockrand</code> is that it will randomly vary block length within <span class="math inline">\(\left\lbrace 2,\,4,\,6,\,8 \right\rbrace\)</span>.</p>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-66" class="exercise"><strong>Exercise A.5  </strong></span>Try playing around with the function <code>blockrand</code>, for example starting with</p>
-<div class="sourceCode" id="cb149"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb149-1"><a href="cp1allocation.html#cb149-1" tabindex="-1"></a><span class="fu">blockrand</span>(<span class="at">n=</span><span class="dv">100</span>)</span></code></pre></div>
+<p><span id="exr:unlabeled-div-87" class="exercise"><strong>Exercise A.5  </strong></span>Try playing around with the function <code>blockrand</code>, for example starting with</p>
+<div class="sourceCode" id="cb268"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb268-1"><a href="cp1allocation.html#cb268-1" tabindex="-1"></a><span class="fu">blockrand</span>(<span class="at">n=</span><span class="dv">100</span>)</span></code></pre></div>
 <p>Can you generate an allocation for the <code>licorice_gargle</code> data (remember our data frame is now <code>lg_df</code>) and examine the balance?</p>
 </div>
 <details>
@@ -1795,78 +1794,78 @@ N = 124</span><span class="gt_footnote_marks" style="white-space:nowrap;font-sty
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-67" class="solution"><em>Solution</em>. </span>There are 235 rows/participants in <code>lg_df</code>, and to keep consistency we would like the levels of our treatment to be <code>"T"</code> and <code>"C"</code>. Therefore we can do</p>
-<div class="sourceCode" id="cb150"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb150-1"><a href="cp1allocation.html#cb150-1" tabindex="-1"></a>rpb_lg <span class="ot">=</span> <span class="fu">blockrand</span>(<span class="at">n=</span><span class="dv">235</span>, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>))</span></code></pre></div>
+<p><span id="unlabeled-div-88" class="solution"><em>Solution</em>. </span>There are 235 rows/participants in <code>lg_df</code>, and to keep consistency we would like the levels of our treatment to be <code>"T"</code> and <code>"C"</code>. Therefore we can do</p>
+<div class="sourceCode" id="cb269"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb269-1"><a href="cp1allocation.html#cb269-1" tabindex="-1"></a>rpb_lg <span class="ot">=</span> <span class="fu">blockrand</span>(<span class="at">n=</span><span class="dv">235</span>, <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>))</span></code></pre></div>
 <p>Notice that this doesn’t have 235 rows: the <code>blockrand</code> function will always finish after a whole block.</p>
 <p>Let’s add this to our participant data to create a new data frame <code>lg_rpb</code>:</p>
-<div class="sourceCode" id="cb151"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb151-1"><a href="cp1allocation.html#cb151-1" tabindex="-1"></a><span class="co"># create the new data frame, a copy of lg_df</span></span>
-<span id="cb151-2"><a href="cp1allocation.html#cb151-2" tabindex="-1"></a>lg_rpb <span class="ot">=</span> lg_df  </span>
-<span id="cb151-3"><a href="cp1allocation.html#cb151-3" tabindex="-1"></a></span>
-<span id="cb151-4"><a href="cp1allocation.html#cb151-4" tabindex="-1"></a><span class="co"># Replace the original treat column with the RPB treatment column</span></span>
-<span id="cb151-5"><a href="cp1allocation.html#cb151-5" tabindex="-1"></a><span class="co"># Using only the first 235 allocations</span></span>
-<span id="cb151-6"><a href="cp1allocation.html#cb151-6" tabindex="-1"></a>lg_rpb<span class="sc">$</span>treat <span class="ot">=</span> rpb_lg<span class="sc">$</span>treatment[<span class="dv">1</span><span class="sc">:</span><span class="dv">235</span>]</span></code></pre></div>
+<div class="sourceCode" id="cb270"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb270-1"><a href="cp1allocation.html#cb270-1" tabindex="-1"></a><span class="co"># create the new data frame, a copy of lg_df</span></span>
+<span id="cb270-2"><a href="cp1allocation.html#cb270-2" tabindex="-1"></a>lg_rpb <span class="ot">=</span> lg_df  </span>
+<span id="cb270-3"><a href="cp1allocation.html#cb270-3" tabindex="-1"></a></span>
+<span id="cb270-4"><a href="cp1allocation.html#cb270-4" tabindex="-1"></a><span class="co"># Replace the original treat column with the RPB treatment column</span></span>
+<span id="cb270-5"><a href="cp1allocation.html#cb270-5" tabindex="-1"></a><span class="co"># Using only the first 235 allocations</span></span>
+<span id="cb270-6"><a href="cp1allocation.html#cb270-6" tabindex="-1"></a>lg_rpb<span class="sc">$</span>treat <span class="ot">=</span> rpb_lg<span class="sc">$</span>treatment[<span class="dv">1</span><span class="sc">:</span><span class="dv">235</span>]</span></code></pre></div>
 <p>Then we can generate the demographic table as before:</p>
-<div class="sourceCode" id="cb152"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb152-1"><a href="cp1allocation.html#cb152-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_rpb, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb271"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb271-1"><a href="cp1allocation.html#cb271-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_rpb, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
 <p>and calculate the imbalance</p>
 <pre><code>## [1] 1</code></pre>
 <p>and marginal imbalance</p>
-<pre><code>## [1] 113</code></pre>
+<pre><code>## [1] 91</code></pre>
 </div>
 </details>
 <p>The package <code>blockrand</code> contains a function <code>plotblockrand</code>, which outputs PDFs of randomization cards, ready to be printed and put into envelopes!</p>
 </div>
-<div id="biased-coin-designs-1" class="section level4 hasAnchor" number="12.2.3.3">
+<div id="biased-coin-designs-1" class="section level4 hasAnchor" number="13.2.3.3">
 <h4><span class="header-section-number">A.2.3.3</span> Biased coin designs<a href="cp1allocation.html#biased-coin-designs-1" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>We can write code for a biased coin design by adapting the <code>srs</code> function above, setting <span class="math inline">\(p=\frac{2}{3}\)</span> by default as per <span class="citation">Efron (<a href="#ref-efron1971forcing">1971</a>)</span>.</p>
-<div class="sourceCode" id="cb155"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb155-1"><a href="cp1allocation.html#cb155-1" tabindex="-1"></a>biased_coin <span class="ot">=</span> <span class="cf">function</span>(</span>
-<span id="cb155-2"><a href="cp1allocation.html#cb155-2" tabindex="-1"></a>    data,</span>
-<span id="cb155-3"><a href="cp1allocation.html#cb155-3" tabindex="-1"></a>    <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>),</span>
-<span id="cb155-4"><a href="cp1allocation.html#cb155-4" tabindex="-1"></a>    <span class="at">p=</span><span class="dv">2</span><span class="sc">/</span><span class="dv">3</span></span>
-<span id="cb155-5"><a href="cp1allocation.html#cb155-5" tabindex="-1"></a>){</span>
-<span id="cb155-6"><a href="cp1allocation.html#cb155-6" tabindex="-1"></a>  Dn <span class="ot">=</span> <span class="dv">0</span> <span class="co"># starting value of imbalance</span></span>
-<span id="cb155-7"><a href="cp1allocation.html#cb155-7" tabindex="-1"></a>  n <span class="ot">=</span> <span class="fu">nrow</span>(data)</span>
-<span id="cb155-8"><a href="cp1allocation.html#cb155-8" tabindex="-1"></a>  alloc <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, n)</span>
-<span id="cb155-9"><a href="cp1allocation.html#cb155-9" tabindex="-1"></a>  </span>
-<span id="cb155-10"><a href="cp1allocation.html#cb155-10" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n){</span>
-<span id="cb155-11"><a href="cp1allocation.html#cb155-11" tabindex="-1"></a>    <span class="cf">if</span> (Dn<span class="sc">==</span><span class="dv">0</span>){ <span class="co"># equally balanced</span></span>
-<span id="cb155-12"><a href="cp1allocation.html#cb155-12" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.5</span>) )</span>
-<span id="cb155-13"><a href="cp1allocation.html#cb155-13" tabindex="-1"></a>    } <span class="cf">else</span> <span class="cf">if</span>(Dn<span class="sc">&lt;</span><span class="dv">0</span>){ <span class="co"># More allocations to levels[2] up to this point</span></span>
-<span id="cb155-14"><a href="cp1allocation.html#cb155-14" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(p, <span class="dv">1</span><span class="sc">-</span>p) )</span>
-<span id="cb155-15"><a href="cp1allocation.html#cb155-15" tabindex="-1"></a>    } <span class="cf">else</span> <span class="cf">if</span>(Dn<span class="sc">&gt;</span><span class="dv">0</span>){ <span class="co"># More allocations to levels[1] up to this point</span></span>
-<span id="cb155-16"><a href="cp1allocation.html#cb155-16" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(<span class="dv">1</span><span class="sc">-</span>p, p) )</span>
-<span id="cb155-17"><a href="cp1allocation.html#cb155-17" tabindex="-1"></a>    }</span>
-<span id="cb155-18"><a href="cp1allocation.html#cb155-18" tabindex="-1"></a>    <span class="co"># Compute imbalance at this stage</span></span>
-<span id="cb155-19"><a href="cp1allocation.html#cb155-19" tabindex="-1"></a>    alloc_to_n <span class="ot">=</span> alloc[<span class="dv">1</span><span class="sc">:</span>i]</span>
-<span id="cb155-20"><a href="cp1allocation.html#cb155-20" tabindex="-1"></a>    Dn <span class="ot">=</span> <span class="fu">sum</span>(alloc_to_n<span class="sc">==</span>levels[<span class="dv">1</span>]) <span class="sc">-</span> <span class="fu">sum</span>(alloc_to_n <span class="sc">==</span> levels[<span class="dv">2</span>])</span>
-<span id="cb155-21"><a href="cp1allocation.html#cb155-21" tabindex="-1"></a>  }</span>
-<span id="cb155-22"><a href="cp1allocation.html#cb155-22" tabindex="-1"></a>  data<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">as.factor</span>(alloc)</span>
-<span id="cb155-23"><a href="cp1allocation.html#cb155-23" tabindex="-1"></a>  data</span>
-<span id="cb155-24"><a href="cp1allocation.html#cb155-24" tabindex="-1"></a>}</span></code></pre></div>
+<div class="sourceCode" id="cb274"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb274-1"><a href="cp1allocation.html#cb274-1" tabindex="-1"></a>biased_coin <span class="ot">=</span> <span class="cf">function</span>(</span>
+<span id="cb274-2"><a href="cp1allocation.html#cb274-2" tabindex="-1"></a>    data,</span>
+<span id="cb274-3"><a href="cp1allocation.html#cb274-3" tabindex="-1"></a>    <span class="at">levels =</span> <span class="fu">c</span>(<span class="st">&quot;T&quot;</span>, <span class="st">&quot;C&quot;</span>),</span>
+<span id="cb274-4"><a href="cp1allocation.html#cb274-4" tabindex="-1"></a>    <span class="at">p=</span><span class="dv">2</span><span class="sc">/</span><span class="dv">3</span></span>
+<span id="cb274-5"><a href="cp1allocation.html#cb274-5" tabindex="-1"></a>){</span>
+<span id="cb274-6"><a href="cp1allocation.html#cb274-6" tabindex="-1"></a>  Dn <span class="ot">=</span> <span class="dv">0</span> <span class="co"># starting value of imbalance</span></span>
+<span id="cb274-7"><a href="cp1allocation.html#cb274-7" tabindex="-1"></a>  n <span class="ot">=</span> <span class="fu">nrow</span>(data)</span>
+<span id="cb274-8"><a href="cp1allocation.html#cb274-8" tabindex="-1"></a>  alloc <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, n)</span>
+<span id="cb274-9"><a href="cp1allocation.html#cb274-9" tabindex="-1"></a>  </span>
+<span id="cb274-10"><a href="cp1allocation.html#cb274-10" tabindex="-1"></a>  <span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span>n){</span>
+<span id="cb274-11"><a href="cp1allocation.html#cb274-11" tabindex="-1"></a>    <span class="cf">if</span> (Dn<span class="sc">==</span><span class="dv">0</span>){ <span class="co"># equally balanced</span></span>
+<span id="cb274-12"><a href="cp1allocation.html#cb274-12" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(<span class="fl">0.5</span>, <span class="fl">0.5</span>) )</span>
+<span id="cb274-13"><a href="cp1allocation.html#cb274-13" tabindex="-1"></a>    } <span class="cf">else</span> <span class="cf">if</span>(Dn<span class="sc">&lt;</span><span class="dv">0</span>){ <span class="co"># More allocations to levels[2] up to this point</span></span>
+<span id="cb274-14"><a href="cp1allocation.html#cb274-14" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(p, <span class="dv">1</span><span class="sc">-</span>p) )</span>
+<span id="cb274-15"><a href="cp1allocation.html#cb274-15" tabindex="-1"></a>    } <span class="cf">else</span> <span class="cf">if</span>(Dn<span class="sc">&gt;</span><span class="dv">0</span>){ <span class="co"># More allocations to levels[1] up to this point</span></span>
+<span id="cb274-16"><a href="cp1allocation.html#cb274-16" tabindex="-1"></a>      alloc[i] <span class="ot">=</span> <span class="fu">sample</span>(levels, <span class="at">size=</span><span class="dv">1</span>, <span class="at">prob=</span><span class="fu">c</span>(<span class="dv">1</span><span class="sc">-</span>p, p) )</span>
+<span id="cb274-17"><a href="cp1allocation.html#cb274-17" tabindex="-1"></a>    }</span>
+<span id="cb274-18"><a href="cp1allocation.html#cb274-18" tabindex="-1"></a>    <span class="co"># Compute imbalance at this stage</span></span>
+<span id="cb274-19"><a href="cp1allocation.html#cb274-19" tabindex="-1"></a>    alloc_to_n <span class="ot">=</span> alloc[<span class="dv">1</span><span class="sc">:</span>i]</span>
+<span id="cb274-20"><a href="cp1allocation.html#cb274-20" tabindex="-1"></a>    Dn <span class="ot">=</span> <span class="fu">sum</span>(alloc_to_n<span class="sc">==</span>levels[<span class="dv">1</span>]) <span class="sc">-</span> <span class="fu">sum</span>(alloc_to_n <span class="sc">==</span> levels[<span class="dv">2</span>])</span>
+<span id="cb274-21"><a href="cp1allocation.html#cb274-21" tabindex="-1"></a>  }</span>
+<span id="cb274-22"><a href="cp1allocation.html#cb274-22" tabindex="-1"></a>  data<span class="sc">$</span>treat <span class="ot">=</span> <span class="fu">as.factor</span>(alloc)</span>
+<span id="cb274-23"><a href="cp1allocation.html#cb274-23" tabindex="-1"></a>  data</span>
+<span id="cb274-24"><a href="cp1allocation.html#cb274-24" tabindex="-1"></a>}</span></code></pre></div>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-68" class="exercise"><strong>Exercise A.6  </strong></span>Use the function <code>biased_coin</code> above to allocate patients to the two groups. Produce the demographic table and calculate the imbalance. Try this for some different values of <code>p</code>.</p>
+<p><span id="exr:unlabeled-div-89" class="exercise"><strong>Exercise A.6  </strong></span>Use the function <code>biased_coin</code> above to allocate patients to the two groups. Produce the demographic table and calculate the imbalance. Try this for some different values of <code>p</code>.</p>
 </div>
 <details>
 <summary>
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-69" class="solution"><em>Solution</em>. </span>To create a biased coin design with <span class="math inline">\(p=0.9\)</span> (for example), we enter</p>
-<div class="sourceCode" id="cb156"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb156-1"><a href="cp1allocation.html#cb156-1" tabindex="-1"></a>lg_bc1 <span class="ot">=</span> <span class="fu">biased_coin</span>(</span>
-<span id="cb156-2"><a href="cp1allocation.html#cb156-2" tabindex="-1"></a>  <span class="at">data=</span>lg_df[,<span class="sc">-</span><span class="dv">8</span>],</span>
-<span id="cb156-3"><a href="cp1allocation.html#cb156-3" tabindex="-1"></a>  <span class="at">p=</span><span class="fl">0.9</span></span>
-<span id="cb156-4"><a href="cp1allocation.html#cb156-4" tabindex="-1"></a>)</span></code></pre></div>
+<p><span id="unlabeled-div-90" class="solution"><em>Solution</em>. </span>To create a biased coin design with <span class="math inline">\(p=0.9\)</span> (for example), we enter</p>
+<div class="sourceCode" id="cb275"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb275-1"><a href="cp1allocation.html#cb275-1" tabindex="-1"></a>lg_bc1 <span class="ot">=</span> <span class="fu">biased_coin</span>(</span>
+<span id="cb275-2"><a href="cp1allocation.html#cb275-2" tabindex="-1"></a>  <span class="at">data=</span>lg_df[,<span class="sc">-</span><span class="dv">8</span>],</span>
+<span id="cb275-3"><a href="cp1allocation.html#cb275-3" tabindex="-1"></a>  <span class="at">p=</span><span class="fl">0.9</span></span>
+<span id="cb275-4"><a href="cp1allocation.html#cb275-4" tabindex="-1"></a>)</span></code></pre></div>
 <p>and to produce a balance table:</p>
-<div class="sourceCode" id="cb157"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb157-1"><a href="cp1allocation.html#cb157-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_bc1, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb276"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb276-1"><a href="cp1allocation.html#cb276-1" tabindex="-1"></a><span class="fu">tbl_summary</span>(lg_bc1, <span class="at">by =</span> <span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
 <p>Finally we can find the imbalance:</p>
-<div class="sourceCode" id="cb158"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb158-1"><a href="cp1allocation.html#cb158-1" tabindex="-1"></a><span class="fu">imbalance</span>(lg_bc1, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
+<div class="sourceCode" id="cb277"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb277-1"><a href="cp1allocation.html#cb277-1" tabindex="-1"></a><span class="fu">imbalance</span>(lg_bc1, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>)</span></code></pre></div>
 <pre><code>## [1] 1</code></pre>
 <p>and marginal imbalance</p>
-<div class="sourceCode" id="cb160"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb160-1"><a href="cp1allocation.html#cb160-1" tabindex="-1"></a><span class="fu">marg_imbalance</span>(lg_bc1, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> lg_factors_all)</span></code></pre></div>
-<pre><code>## [1] 93</code></pre>
+<div class="sourceCode" id="cb279"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb279-1"><a href="cp1allocation.html#cb279-1" tabindex="-1"></a><span class="fu">marg_imbalance</span>(lg_bc1, <span class="at">alloc=</span><span class="st">&quot;treat&quot;</span>, <span class="at">factors =</span> lg_factors_all)</span></code></pre></div>
+<pre><code>## [1] 81</code></pre>
 </div>
 </details>
 </div>
-<div id="urn-designs" class="section level4 hasAnchor" number="12.2.3.4">
+<div id="urn-designs" class="section level4 hasAnchor" number="13.2.3.4">
 <h4><span class="header-section-number">A.2.3.4</span> Urn designs<a href="cp1allocation.html#urn-designs" class="anchor-section" aria-label="Anchor link to header"></a></h4>
 <p>For the urn design, we will use the function <code>udPar</code> from the package <code>randomizeR</code>. We wrote this in lectures as <span class="math inline">\(UD\left(r,s\right)\)</span>, where</p>
 <ul>
@@ -1874,11 +1873,11 @@ Click for solution
 <li><span class="math inline">\(s\)</span> is the number of balls added per treatment after each allocation</li>
 </ul>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-70" class="exercise"><strong>Exercise A.7  </strong></span>Look at the help file for <code>udPar</code>. Which arguments correspond to <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span> (as we called them in Section <a href="alloc.html#bcurn">3.2.3</a>?</p>
+<p><span id="exr:unlabeled-div-91" class="exercise"><strong>Exercise A.7  </strong></span>Look at the help file for <code>udPar</code>. Which arguments correspond to <span class="math inline">\(r\)</span> and <span class="math inline">\(s\)</span> (as we called them in Section <a href="alloc.html#bcurn">3.2.3</a>?</p>
 </div>
 <p>The function <code>udPar</code> creates a model object, storing the parameters for the particular Urn design. To generate sequences of allocations, we use the function <code>genSeq</code></p>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-71" class="exercise"><strong>Exercise A.8  </strong></span>Create an urn design object using <code>udPar</code> with <span class="math inline">\(r=3,\;s=1\)</span>, set to create enough allocations for the licorice gargle data.</p>
+<p><span id="exr:unlabeled-div-92" class="exercise"><strong>Exercise A.8  </strong></span>Create an urn design object using <code>udPar</code> with <span class="math inline">\(r=3,\;s=1\)</span>, set to create enough allocations for the licorice gargle data.</p>
 <p>Use the function <code>genSeq</code> to generate a sequence of allocations.</p>
 </div>
 <details>
@@ -1886,23 +1885,23 @@ Click for solution
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-72" class="solution"><em>Solution</em>. </span></p>
-<div class="sourceCode" id="cb162"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb162-1"><a href="cp1allocation.html#cb162-1" tabindex="-1"></a><span class="fu">library</span>(randomizeR)</span>
-<span id="cb162-2"><a href="cp1allocation.html#cb162-2" tabindex="-1"></a>ud_31 <span class="ot">=</span> <span class="fu">udPar</span>(<span class="dv">235</span>, <span class="dv">3</span>, <span class="dv">1</span>, <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>))</span>
-<span id="cb162-3"><a href="cp1allocation.html#cb162-3" tabindex="-1"></a>seq_ud31 <span class="ot">=</span> <span class="fu">genSeq</span>(ud_31)</span></code></pre></div>
+<p><span id="unlabeled-div-93" class="solution"><em>Solution</em>. </span></p>
+<div class="sourceCode" id="cb281"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb281-1"><a href="cp1allocation.html#cb281-1" tabindex="-1"></a><span class="fu">library</span>(randomizeR)</span>
+<span id="cb281-2"><a href="cp1allocation.html#cb281-2" tabindex="-1"></a>ud_31 <span class="ot">=</span> <span class="fu">udPar</span>(<span class="dv">235</span>, <span class="dv">3</span>, <span class="dv">1</span>, <span class="fu">c</span>(<span class="st">&quot;0&quot;</span>, <span class="st">&quot;1&quot;</span>))</span>
+<span id="cb281-3"><a href="cp1allocation.html#cb281-3" tabindex="-1"></a>seq_ud31 <span class="ot">=</span> <span class="fu">genSeq</span>(ud_31)</span></code></pre></div>
 <p>The allocation vector is stored as a row in the matrix <code>M</code> which is a slot in the <code>genSeq</code> object (part of the object). You can access it by</p>
-<div class="sourceCode" id="cb163"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb163-1"><a href="cp1allocation.html#cb163-1" tabindex="-1"></a>seq_ud31<span class="sc">$</span>M[<span class="dv">1</span>,]</span></code></pre></div>
-<pre><code>##   [1] 0 0 0 1 1 1 0 0 1 0 1 1 0 1 0 1 1 1 1 0 0 1 0 1 1 0 0 1 0 1 1 1 0 1 1 1 0 0 0 1 0 0 0 1 0 0 0 1
-##  [49] 0 0 0 1 0 1 0 1 1 0 1 0 0 0 0 1 0 1 0 1 1 0 1 1 1 1 0 0 1 0 1 0 0 0 0 0 0 1 1 1 1 0 1 0 1 0 0 0
-##  [97] 1 1 0 1 1 1 0 0 1 0 0 1 1 1 1 0 1 0 0 0 0 0 1 1 0 0 1 1 1 1 1 1 0 1 0 0 1 1 1 0 1 0 0 1 0 0 0 1
-## [145] 1 1 1 1 1 0 1 0 0 1 1 1 1 1 0 0 1 1 0 1 0 1 0 0 1 1 1 1 0 1 1 0 1 1 0 1 1 0 0 1 0 0 0 1 1 1 0 1
-## [193] 1 1 1 0 0 1 0 1 0 1 1 0 1 0 0 1 0 0 1 0 0 0 0 0 1 1 0 0 0 1 1 1 1 1 0 1 1 0 0 0 1 1 1</code></pre>
+<div class="sourceCode" id="cb282"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb282-1"><a href="cp1allocation.html#cb282-1" tabindex="-1"></a>seq_ud31<span class="sc">$</span>M[<span class="dv">1</span>,]</span></code></pre></div>
+<pre><code>##   [1] 1 0 1 0 0 0 1 1 0 0 0 1 0 1 1 1 1 1 0 0 1 0 0 1 1 0 1 0 0 1 0 0 1 0 1 1 0 1 0 1 1 0 0 0 1 0 1 0
+##  [49] 1 1 1 1 1 1 0 0 0 1 0 0 1 1 0 0 0 1 1 0 0 1 1 0 1 1 1 1 1 0 1 1 0 1 0 1 0 1 1 0 1 0 0 0 0 1 0 1
+##  [97] 1 0 1 0 0 1 0 1 1 1 0 1 1 0 0 1 1 1 1 0 0 0 1 0 0 1 0 0 0 0 1 1 0 0 0 1 1 0 0 1 0 1 0 0 1 1 1 0
+## [145] 1 0 0 0 1 0 1 0 1 1 0 1 1 0 0 1 1 1 1 0 1 1 1 0 0 1 1 0 1 1 0 1 0 1 0 0 1 0 1 0 0 0 1 0 0 0 0 1
+## [193] 1 0 0 1 0 0 0 0 1 1 1 1 0 1 1 0 0 1 1 0 0 0 1 1 0 0 1 0 1 1 1 1 0 0 1 0 0 1 0 0 0 1 1</code></pre>
 <p>The argument <code>r</code> allows you to generate <code>r</code> sequences, in which case the matrix <code>M</code> has <code>r</code> rows.</p>
 </div>
 </details>
 </div>
 </div>
-<div id="stratifying-the-dataset" class="section level3 hasAnchor" number="12.2.4">
+<div id="stratifying-the-dataset" class="section level3 hasAnchor" number="13.2.4">
 <h3><span class="header-section-number">A.2.4</span> Stratifying the dataset<a href="cp1allocation.html#stratifying-the-dataset" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>The first way we thought about to account for baseline measurements was to use stratified sampling. For this, we split the dataset into a number of strata, within each of which the participants have the same levels of the stratifying factors. For example, in some hypothetical dataset one stratum might contain only women, aged 50-65, with a history of smoking.</p>
 <p>Once we have stratified the dataset, we can apply any of the methods above by simply treating the different strata as separate ‘mini-trials’.</p>
@@ -1914,34 +1913,34 @@ Click for solution
 <p>An obvious problem with applying stratification to this dataset is the number of strata. We have (if you have the same numbers of levels for <code>age</code> and <code>BMI</code> as I do)</p>
 <p><span class="math display">\[2\times{3}\times{4}\times{3}\times{2}\times{3}\times{2} = 864 \]</span>
 strata. Even by collecting levels together and so on, we are not going to get down to a sufficiently small number of strata. Therefore we will choose just a couple of covariates to stratify by. For example, gender and smoking status:</p>
-<div class="sourceCode" id="cb165"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb165-1"><a href="cp1allocation.html#cb165-1" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
-<span id="cb165-2"><a href="cp1allocation.html#cb165-2" tabindex="-1"></a><span class="co"># Add an ID variable so that we can keep track of the order of participants</span></span>
-<span id="cb165-3"><a href="cp1allocation.html#cb165-3" tabindex="-1"></a>lg_df<span class="sc">$</span>ID <span class="ot">=</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(lg_df)</span>
-<span id="cb165-4"><a href="cp1allocation.html#cb165-4" tabindex="-1"></a><span class="co"># split the data frame according to levels of factors</span></span>
-<span id="cb165-5"><a href="cp1allocation.html#cb165-5" tabindex="-1"></a>strat_gen_sm <span class="ot">&lt;-</span> lg_df <span class="sc">%&gt;%</span></span>
-<span id="cb165-6"><a href="cp1allocation.html#cb165-6" tabindex="-1"></a>  <span class="fu">group_split</span>(preOp_gender, preOp_smoking) </span></code></pre></div>
+<div class="sourceCode" id="cb284"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb284-1"><a href="cp1allocation.html#cb284-1" tabindex="-1"></a><span class="fu">library</span>(dplyr)</span>
+<span id="cb284-2"><a href="cp1allocation.html#cb284-2" tabindex="-1"></a><span class="co"># Add an ID variable so that we can keep track of the order of participants</span></span>
+<span id="cb284-3"><a href="cp1allocation.html#cb284-3" tabindex="-1"></a>lg_df<span class="sc">$</span>ID <span class="ot">=</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">nrow</span>(lg_df)</span>
+<span id="cb284-4"><a href="cp1allocation.html#cb284-4" tabindex="-1"></a><span class="co"># split the data frame according to levels of factors</span></span>
+<span id="cb284-5"><a href="cp1allocation.html#cb284-5" tabindex="-1"></a>strat_gen_sm <span class="ot">&lt;-</span> lg_df <span class="sc">%&gt;%</span></span>
+<span id="cb284-6"><a href="cp1allocation.html#cb284-6" tabindex="-1"></a>  <span class="fu">group_split</span>(preOp_gender, preOp_smoking) </span></code></pre></div>
 <p>will create a list of data frames, one for each combination of <code>preOp_gender</code> and <code>preOp_smoking</code>. In this case there are six data frames, and for example the first (accessed by <code>strat_gen_sm[[1]]</code> contains all participants with <code>preOp_gender</code>=0 and <code>preOp_smoking</code>=1. You can choose different factors to stratify by if you want to!</p>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-73" class="exercise"><strong>Exercise A.9  </strong></span>Split your group using the code above, choosing two factors to stratify by. How many participants are in each stratum?</p>
+<p><span id="exr:unlabeled-div-94" class="exercise"><strong>Exercise A.9  </strong></span>Split your group using the code above, choosing two factors to stratify by. How many participants are in each stratum?</p>
 </div>
 <details>
 <summary>
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-74" class="solution"><em>Solution</em>. </span>We’ll stick with the group as above. To find the numbers of participants in each group we do</p>
-<div class="sourceCode" id="cb166"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb166-1"><a href="cp1allocation.html#cb166-1" tabindex="-1"></a>group_sizes <span class="ot">=</span> <span class="fu">sapply</span>(</span>
-<span id="cb166-2"><a href="cp1allocation.html#cb166-2" tabindex="-1"></a>  <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(strat_gen_sm),</span>
-<span id="cb166-3"><a href="cp1allocation.html#cb166-3" tabindex="-1"></a>  <span class="cf">function</span>(i){</span>
-<span id="cb166-4"><a href="cp1allocation.html#cb166-4" tabindex="-1"></a>    <span class="fu">nrow</span>(strat_gen_sm[[i]])</span>
-<span id="cb166-5"><a href="cp1allocation.html#cb166-5" tabindex="-1"></a>  }</span>
-<span id="cb166-6"><a href="cp1allocation.html#cb166-6" tabindex="-1"></a>)</span>
-<span id="cb166-7"><a href="cp1allocation.html#cb166-7" tabindex="-1"></a>group_sizes</span></code></pre></div>
+<p><span id="unlabeled-div-95" class="solution"><em>Solution</em>. </span>We’ll stick with the group as above. To find the numbers of participants in each group we do</p>
+<div class="sourceCode" id="cb285"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb285-1"><a href="cp1allocation.html#cb285-1" tabindex="-1"></a>group_sizes <span class="ot">=</span> <span class="fu">sapply</span>(</span>
+<span id="cb285-2"><a href="cp1allocation.html#cb285-2" tabindex="-1"></a>  <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(strat_gen_sm),</span>
+<span id="cb285-3"><a href="cp1allocation.html#cb285-3" tabindex="-1"></a>  <span class="cf">function</span>(i){</span>
+<span id="cb285-4"><a href="cp1allocation.html#cb285-4" tabindex="-1"></a>    <span class="fu">nrow</span>(strat_gen_sm[[i]])</span>
+<span id="cb285-5"><a href="cp1allocation.html#cb285-5" tabindex="-1"></a>  }</span>
+<span id="cb285-6"><a href="cp1allocation.html#cb285-6" tabindex="-1"></a>)</span>
+<span id="cb285-7"><a href="cp1allocation.html#cb285-7" tabindex="-1"></a>group_sizes</span></code></pre></div>
 <pre><code>## [1] 63 47 32 27 25 41</code></pre>
 <p>or if you prefer <code>dplyr</code></p>
-<div class="sourceCode" id="cb168"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb168-1"><a href="cp1allocation.html#cb168-1" tabindex="-1"></a>lg_df <span class="sc">|&gt;</span></span>
-<span id="cb168-2"><a href="cp1allocation.html#cb168-2" tabindex="-1"></a>  <span class="fu">group_by</span>(preOp_gender, preOp_smoking) <span class="sc">|&gt;</span></span>
-<span id="cb168-3"><a href="cp1allocation.html#cb168-3" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">count =</span> <span class="fu">n</span>())</span></code></pre></div>
+<div class="sourceCode" id="cb287"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb287-1"><a href="cp1allocation.html#cb287-1" tabindex="-1"></a>lg_df <span class="sc">|&gt;</span></span>
+<span id="cb287-2"><a href="cp1allocation.html#cb287-2" tabindex="-1"></a>  <span class="fu">group_by</span>(preOp_gender, preOp_smoking) <span class="sc">|&gt;</span></span>
+<span id="cb287-3"><a href="cp1allocation.html#cb287-3" tabindex="-1"></a>  <span class="fu">summarise</span>(<span class="at">count =</span> <span class="fu">n</span>())</span></code></pre></div>
 <pre><code>## # A tibble: 6 × 3
 ## # Groups:   preOp_gender [2]
 ##   preOp_gender preOp_smoking count
@@ -1955,7 +1954,7 @@ Click for solution
 </div>
 </details>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-75" class="exercise"><strong>Exercise A.10  </strong></span>Choose a couple of methods from Section <a href="cp1allocation.html#allocmethods">A.2.3</a>, and use them with your stratified dataset.
+<p><span id="exr:unlabeled-div-96" class="exercise"><strong>Exercise A.10  </strong></span>Choose a couple of methods from Section <a href="cp1allocation.html#allocmethods">A.2.3</a>, and use them with your stratified dataset.
 Use the <code>marg_imbalance</code> function to find the marginal imbalance. Try this for just the factors you stratified by, and for other collections of factors. What do you expect to see?</p>
 </div>
 <details>
@@ -1963,139 +1962,139 @@ Use the <code>marg_imbalance</code> function to find the marginal imbalance. Try
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-76" class="solution"><em>Solution</em>. </span>The code for this will vary, but the basic idea is to work through the individual data sets individually, and apply the functions from Section <a href="cp1allocation.html#allocmethods">A.2.3</a>. One way to do this is by creating a for loop. The code below shows how this would work for simple random sampling, but you can change the function to use whichever method you prefer.</p>
-<div class="sourceCode" id="cb170"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb170-1"><a href="cp1allocation.html#cb170-1" tabindex="-1"></a><span class="co"># This command creates an empty list, which we will fill with allocation data frames as we go through</span></span>
-<span id="cb170-2"><a href="cp1allocation.html#cb170-2" tabindex="-1"></a>alloc_list <span class="ot">=</span> <span class="fu">list</span>()</span>
-<span id="cb170-3"><a href="cp1allocation.html#cb170-3" tabindex="-1"></a><span class="co"># The loop works through the stratified data frames, applies SRS to allocate patients</span></span>
-<span id="cb170-4"><a href="cp1allocation.html#cb170-4" tabindex="-1"></a><span class="co"># and stores them in alloc_list</span></span>
-<span id="cb170-5"><a href="cp1allocation.html#cb170-5" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(strat_gen_sm)){</span>
-<span id="cb170-6"><a href="cp1allocation.html#cb170-6" tabindex="-1"></a>  alloc_list[[i]] <span class="ot">=</span> <span class="fu">srs</span>(strat_gen_sm[[i]])</span>
-<span id="cb170-7"><a href="cp1allocation.html#cb170-7" tabindex="-1"></a>}</span>
-<span id="cb170-8"><a href="cp1allocation.html#cb170-8" tabindex="-1"></a><span class="co"># bind all the data frames back together again</span></span>
-<span id="cb170-9"><a href="cp1allocation.html#cb170-9" tabindex="-1"></a>alloc_full<span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">bind_rows</span>(alloc_list)</span>
-<span id="cb170-10"><a href="cp1allocation.html#cb170-10" tabindex="-1"></a><span class="co"># re-order according to ID variable</span></span>
-<span id="cb170-11"><a href="cp1allocation.html#cb170-11" tabindex="-1"></a>alloc_full[<span class="fu">order</span>(alloc_full<span class="sc">$</span>ID),]</span></code></pre></div>
+<p><span id="unlabeled-div-97" class="solution"><em>Solution</em>. </span>The code for this will vary, but the basic idea is to work through the individual data sets individually, and apply the functions from Section <a href="cp1allocation.html#allocmethods">A.2.3</a>. One way to do this is by creating a for loop. The code below shows how this would work for simple random sampling, but you can change the function to use whichever method you prefer.</p>
+<div class="sourceCode" id="cb289"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb289-1"><a href="cp1allocation.html#cb289-1" tabindex="-1"></a><span class="co"># This command creates an empty list, which we will fill with allocation data frames as we go through</span></span>
+<span id="cb289-2"><a href="cp1allocation.html#cb289-2" tabindex="-1"></a>alloc_list <span class="ot">=</span> <span class="fu">list</span>()</span>
+<span id="cb289-3"><a href="cp1allocation.html#cb289-3" tabindex="-1"></a><span class="co"># The loop works through the stratified data frames, applies SRS to allocate patients</span></span>
+<span id="cb289-4"><a href="cp1allocation.html#cb289-4" tabindex="-1"></a><span class="co"># and stores them in alloc_list</span></span>
+<span id="cb289-5"><a href="cp1allocation.html#cb289-5" tabindex="-1"></a><span class="cf">for</span> (i <span class="cf">in</span> <span class="dv">1</span><span class="sc">:</span><span class="fu">length</span>(strat_gen_sm)){</span>
+<span id="cb289-6"><a href="cp1allocation.html#cb289-6" tabindex="-1"></a>  alloc_list[[i]] <span class="ot">=</span> <span class="fu">srs</span>(strat_gen_sm[[i]])</span>
+<span id="cb289-7"><a href="cp1allocation.html#cb289-7" tabindex="-1"></a>}</span>
+<span id="cb289-8"><a href="cp1allocation.html#cb289-8" tabindex="-1"></a><span class="co"># bind all the data frames back together again</span></span>
+<span id="cb289-9"><a href="cp1allocation.html#cb289-9" tabindex="-1"></a>alloc_full<span class="ot">=</span> dplyr<span class="sc">::</span><span class="fu">bind_rows</span>(alloc_list)</span>
+<span id="cb289-10"><a href="cp1allocation.html#cb289-10" tabindex="-1"></a><span class="co"># re-order according to ID variable</span></span>
+<span id="cb289-11"><a href="cp1allocation.html#cb289-11" tabindex="-1"></a>alloc_full[<span class="fu">order</span>(alloc_full<span class="sc">$</span>ID),]</span></code></pre></div>
 <pre><code>## # A tibble: 235 × 9
-##    preOp_gender preOp_asa preOp_mallampati preOp_smoking preOp_pain age      BMI           treat    ID
-##    &lt;fct&gt;        &lt;fct&gt;     &lt;fct&gt;            &lt;fct&gt;         &lt;fct&gt;      &lt;fct&gt;    &lt;fct&gt;         &lt;fct&gt; &lt;int&gt;
-##  1 0            3         2                1             0          50 to 70 high          0         1
-##  2 0            2         2                2             0          70 plus  medium_or_low 0         2
-##  3 0            2         2                1             0          50 to 70 high          0         3
-##  4 0            2         2                1             0          50 to 70 high          1         4
-##  5 0            1         1                2             0          70 plus  high          0         5
-##  6 0            2         3                1             0          50 to 70 high          1         6
-##  7 0            3         1                1             0          50 to 70 high          0         7
-##  8 0            2         2                1             0          50 to 70 high          1         8
-##  9 0            3         1                1             0          70 plus  medium_or_low 0         9
-## 10 0            3         2                3             0          50 to 70 high          1        10
+##    preOp_gender preOp_asa preOp_mallampati preOp_smoking preOp_pain age      BMI          treat    ID
+##    &lt;fct&gt;        &lt;fct&gt;     &lt;fct&gt;            &lt;fct&gt;         &lt;fct&gt;      &lt;fct&gt;    &lt;fct&gt;        &lt;fct&gt; &lt;int&gt;
+##  1 0            3         2                1             0          50 to 70 high         0         1
+##  2 0            2         2                2             0          70 plus  medium_or_l… 0         2
+##  3 0            2         2                1             0          50 to 70 high         1         3
+##  4 0            2         2                1             0          50 to 70 high         1         4
+##  5 0            1         1                2             0          70 plus  high         1         5
+##  6 0            2         3                1             0          50 to 70 high         0         6
+##  7 0            3         1                1             0          50 to 70 high         0         7
+##  8 0            2         2                1             0          50 to 70 high         0         8
+##  9 0            3         1                1             0          70 plus  medium_or_l… 0         9
+## 10 0            3         2                3             0          50 to 70 high         1        10
 ## # ℹ 225 more rows</code></pre>
 <p>It would be silly though to do this with SRS - why?</p>
 <p>Once you’ve performed the allocation, you can find the demographic tables, imbalance and marginal imbalance as before (with <code>alloc_full</code>, or whatever your is called, as the data frame)</p>
 </div>
 </details>
 </div>
-<div id="minimisation" class="section level3 hasAnchor" number="12.2.5">
+<div id="minimisation" class="section level3 hasAnchor" number="13.2.5">
 <h3><span class="header-section-number">A.2.5</span> Minimisation<a href="cp1allocation.html#minimisation" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>If we want to try to achieve balance for all prognostic factors, minimisation is a more suitable method. The function <code>Minirand</code> in the package <code>Minirand</code> implements the minimisation algorithm.</p>
 <p>Much like we did in lectures (and like we would in a real trial), the function <code>Minirand</code> works from the point of view of having already allocated <span class="math inline">\(j-1\)</span> particpants, and being presented with a <span class="math inline">\(j^{th}\)</span>.</p>
 <p>This example code is copied from the function’s help file, but with some extra comments to help you to follow it. It first creates a participant data frame, then allocates the particpants to treatment groups using Minimisation.</p>
-<div class="sourceCode" id="cb172"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb172-1"><a href="cp1allocation.html#cb172-1" tabindex="-1"></a><span class="do">## Information about the treatment</span></span>
-<span id="cb172-2"><a href="cp1allocation.html#cb172-2" tabindex="-1"></a>ntrt <span class="ot">&lt;-</span> <span class="dv">3</span> <span class="co"># There will three treatment groups</span></span>
-<span id="cb172-3"><a href="cp1allocation.html#cb172-3" tabindex="-1"></a>trtseq <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>) <span class="co"># the treatment groups are indexed 1, 2, 3</span></span>
-<span id="cb172-4"><a href="cp1allocation.html#cb172-4" tabindex="-1"></a>ratio <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>)  <span class="co"># the treatment groups will be allocated in a 2:2:1 ratio</span></span>
-<span id="cb172-5"><a href="cp1allocation.html#cb172-5" tabindex="-1"></a></span>
-<span id="cb172-6"><a href="cp1allocation.html#cb172-6" tabindex="-1"></a><span class="do">## The next few rows generate the participant data frame</span></span>
-<span id="cb172-7"><a href="cp1allocation.html#cb172-7" tabindex="-1"></a>nsample <span class="ot">&lt;-</span> <span class="dv">120</span> <span class="co"># we will have 120 participants</span></span>
-<span id="cb172-8"><a href="cp1allocation.html#cb172-8" tabindex="-1"></a>c1 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.4</span>, <span class="fl">0.6</span>)) </span>
-<span id="cb172-9"><a href="cp1allocation.html#cb172-9" tabindex="-1"></a>c2 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.3</span>, <span class="fl">0.7</span>))</span>
-<span id="cb172-10"><a href="cp1allocation.html#cb172-10" tabindex="-1"></a>c3 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.33</span>, <span class="fl">0.2</span>, <span class="fl">0.5</span>)) </span>
-<span id="cb172-11"><a href="cp1allocation.html#cb172-11" tabindex="-1"></a>c4 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.33</span>, <span class="fl">0.67</span>)) </span>
-<span id="cb172-12"><a href="cp1allocation.html#cb172-12" tabindex="-1"></a>covmat <span class="ot">&lt;-</span> <span class="fu">cbind</span>(c1, c2, c3, c4) <span class="co"># generate the matrix of covariate factors for the subjects</span></span>
-<span id="cb172-13"><a href="cp1allocation.html#cb172-13" tabindex="-1"></a><span class="co"># label of the covariates </span></span>
-<span id="cb172-14"><a href="cp1allocation.html#cb172-14" tabindex="-1"></a><span class="fu">colnames</span>(covmat) <span class="ot">=</span> <span class="fu">c</span>(<span class="st">&quot;Gender&quot;</span>, <span class="st">&quot;Age&quot;</span>, <span class="st">&quot;Hypertension&quot;</span>, <span class="st">&quot;Use of Antibiotics&quot;</span>) </span>
-<span id="cb172-15"><a href="cp1allocation.html#cb172-15" tabindex="-1"></a>covwt <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>) <span class="co"># equal weights/importance applied to each factor</span></span>
-<span id="cb172-16"><a href="cp1allocation.html#cb172-16" tabindex="-1"></a></span>
-<span id="cb172-17"><a href="cp1allocation.html#cb172-17" tabindex="-1"></a><span class="do">## Applying the algorithm - start here if you already have participant data!</span></span>
-<span id="cb172-18"><a href="cp1allocation.html#cb172-18" tabindex="-1"></a></span>
-<span id="cb172-19"><a href="cp1allocation.html#cb172-19" tabindex="-1"></a>res <span class="ot">&lt;-</span> <span class="fu">rep</span>(<span class="cn">NA</span>, nsample) <span class="co"># Generate a vector to store the results (the allocations)</span></span>
-<span id="cb172-20"><a href="cp1allocation.html#cb172-20" tabindex="-1"></a><span class="co"># generate treatment assignment for the 1st subject</span></span>
-<span id="cb172-21"><a href="cp1allocation.html#cb172-21" tabindex="-1"></a>res[<span class="dv">1</span>] <span class="ot">=</span> <span class="fu">sample</span>(trtseq, <span class="dv">1</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> ratio<span class="sc">/</span><span class="fu">sum</span>(ratio)) </span>
-<span id="cb172-22"><a href="cp1allocation.html#cb172-22" tabindex="-1"></a><span class="co"># work through the remaining patients sequentially</span></span>
-<span id="cb172-23"><a href="cp1allocation.html#cb172-23" tabindex="-1"></a><span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">2</span><span class="sc">:</span>nsample)</span>
-<span id="cb172-24"><a href="cp1allocation.html#cb172-24" tabindex="-1"></a>  {</span>
-<span id="cb172-25"><a href="cp1allocation.html#cb172-25" tabindex="-1"></a>  <span class="co"># get treatment assignment sequentially for all subjects</span></span>
-<span id="cb172-26"><a href="cp1allocation.html#cb172-26" tabindex="-1"></a>  <span class="co"># The vector res is updated and so all previous allocations are accounted for</span></span>
-<span id="cb172-27"><a href="cp1allocation.html#cb172-27" tabindex="-1"></a>  <span class="co"># covmat is the data frame of participant data</span></span>
-<span id="cb172-28"><a href="cp1allocation.html#cb172-28" tabindex="-1"></a>    res[j] <span class="ot">&lt;-</span> <span class="fu">Minirand</span>(</span>
-<span id="cb172-29"><a href="cp1allocation.html#cb172-29" tabindex="-1"></a>      <span class="at">covmat=</span>covmat, j, <span class="at">covwt=</span>covwt, <span class="at">ratio=</span>ratio, <span class="at">ntrt=</span>ntrt, <span class="at">trtseq=</span>trtseq, <span class="at">method=</span><span class="st">&quot;Range&quot;</span>, <span class="at">result=</span>res, <span class="at">p =</span> <span class="fl">0.9</span></span>
-<span id="cb172-30"><a href="cp1allocation.html#cb172-30" tabindex="-1"></a>      )</span>
-<span id="cb172-31"><a href="cp1allocation.html#cb172-31" tabindex="-1"></a>}</span>
-<span id="cb172-32"><a href="cp1allocation.html#cb172-32" tabindex="-1"></a><span class="do">## Store the allocation vector &#39;res&#39; as &#39;trt1&#39;</span></span>
-<span id="cb172-33"><a href="cp1allocation.html#cb172-33" tabindex="-1"></a>trt1 <span class="ot">&lt;-</span> res</span>
-<span id="cb172-34"><a href="cp1allocation.html#cb172-34" tabindex="-1"></a></span>
-<span id="cb172-35"><a href="cp1allocation.html#cb172-35" tabindex="-1"></a><span class="co"># Display the number of randomized subjects at covariate factors</span></span>
-<span id="cb172-36"><a href="cp1allocation.html#cb172-36" tabindex="-1"></a>balance1 <span class="ot">&lt;-</span> <span class="fu">randbalance</span>(trt1, covmat, ntrt, trtseq) </span>
-<span id="cb172-37"><a href="cp1allocation.html#cb172-37" tabindex="-1"></a>balance1</span></code></pre></div>
+<div class="sourceCode" id="cb291"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb291-1"><a href="cp1allocation.html#cb291-1" tabindex="-1"></a><span class="do">## Information about the treatment</span></span>
+<span id="cb291-2"><a href="cp1allocation.html#cb291-2" tabindex="-1"></a>ntrt <span class="ot">&lt;-</span> <span class="dv">3</span> <span class="co"># There will three treatment groups</span></span>
+<span id="cb291-3"><a href="cp1allocation.html#cb291-3" tabindex="-1"></a>trtseq <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span>, <span class="dv">2</span>, <span class="dv">3</span>) <span class="co"># the treatment groups are indexed 1, 2, 3</span></span>
+<span id="cb291-4"><a href="cp1allocation.html#cb291-4" tabindex="-1"></a>ratio <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">2</span>, <span class="dv">1</span>)  <span class="co"># the treatment groups will be allocated in a 2:2:1 ratio</span></span>
+<span id="cb291-5"><a href="cp1allocation.html#cb291-5" tabindex="-1"></a></span>
+<span id="cb291-6"><a href="cp1allocation.html#cb291-6" tabindex="-1"></a><span class="do">## The next few rows generate the participant data frame</span></span>
+<span id="cb291-7"><a href="cp1allocation.html#cb291-7" tabindex="-1"></a>nsample <span class="ot">&lt;-</span> <span class="dv">120</span> <span class="co"># we will have 120 participants</span></span>
+<span id="cb291-8"><a href="cp1allocation.html#cb291-8" tabindex="-1"></a>c1 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.4</span>, <span class="fl">0.6</span>)) </span>
+<span id="cb291-9"><a href="cp1allocation.html#cb291-9" tabindex="-1"></a>c2 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.3</span>, <span class="fl">0.7</span>))</span>
+<span id="cb291-10"><a href="cp1allocation.html#cb291-10" tabindex="-1"></a>c3 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="dv">2</span>, <span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.33</span>, <span class="fl">0.2</span>, <span class="fl">0.5</span>)) </span>
+<span id="cb291-11"><a href="cp1allocation.html#cb291-11" tabindex="-1"></a>c4 <span class="ot">&lt;-</span> <span class="fu">sample</span>(<span class="fu">seq</span>(<span class="dv">1</span>, <span class="dv">0</span>), nsample, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.33</span>, <span class="fl">0.67</span>)) </span>
+<span id="cb291-12"><a href="cp1allocation.html#cb291-12" tabindex="-1"></a>covmat <span class="ot">&lt;-</span> <span class="fu">cbind</span>(c1, c2, c3, c4) <span class="co"># generate the matrix of covariate factors for the subjects</span></span>
+<span id="cb291-13"><a href="cp1allocation.html#cb291-13" tabindex="-1"></a><span class="co"># label of the covariates </span></span>
+<span id="cb291-14"><a href="cp1allocation.html#cb291-14" tabindex="-1"></a><span class="fu">colnames</span>(covmat) <span class="ot">=</span> <span class="fu">c</span>(<span class="st">&quot;Gender&quot;</span>, <span class="st">&quot;Age&quot;</span>, <span class="st">&quot;Hypertension&quot;</span>, <span class="st">&quot;Use of Antibiotics&quot;</span>) </span>
+<span id="cb291-15"><a href="cp1allocation.html#cb291-15" tabindex="-1"></a>covwt <span class="ot">&lt;-</span> <span class="fu">c</span>(<span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>, <span class="dv">1</span><span class="sc">/</span><span class="dv">4</span>) <span class="co"># equal weights/importance applied to each factor</span></span>
+<span id="cb291-16"><a href="cp1allocation.html#cb291-16" tabindex="-1"></a></span>
+<span id="cb291-17"><a href="cp1allocation.html#cb291-17" tabindex="-1"></a><span class="do">## Applying the algorithm - start here if you already have participant data!</span></span>
+<span id="cb291-18"><a href="cp1allocation.html#cb291-18" tabindex="-1"></a></span>
+<span id="cb291-19"><a href="cp1allocation.html#cb291-19" tabindex="-1"></a>res <span class="ot">&lt;-</span> <span class="fu">rep</span>(<span class="cn">NA</span>, nsample) <span class="co"># Generate a vector to store the results (the allocations)</span></span>
+<span id="cb291-20"><a href="cp1allocation.html#cb291-20" tabindex="-1"></a><span class="co"># generate treatment assignment for the 1st subject</span></span>
+<span id="cb291-21"><a href="cp1allocation.html#cb291-21" tabindex="-1"></a>res[<span class="dv">1</span>] <span class="ot">=</span> <span class="fu">sample</span>(trtseq, <span class="dv">1</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> ratio<span class="sc">/</span><span class="fu">sum</span>(ratio)) </span>
+<span id="cb291-22"><a href="cp1allocation.html#cb291-22" tabindex="-1"></a><span class="co"># work through the remaining patients sequentially</span></span>
+<span id="cb291-23"><a href="cp1allocation.html#cb291-23" tabindex="-1"></a><span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">2</span><span class="sc">:</span>nsample)</span>
+<span id="cb291-24"><a href="cp1allocation.html#cb291-24" tabindex="-1"></a>  {</span>
+<span id="cb291-25"><a href="cp1allocation.html#cb291-25" tabindex="-1"></a>  <span class="co"># get treatment assignment sequentially for all subjects</span></span>
+<span id="cb291-26"><a href="cp1allocation.html#cb291-26" tabindex="-1"></a>  <span class="co"># The vector res is updated and so all previous allocations are accounted for</span></span>
+<span id="cb291-27"><a href="cp1allocation.html#cb291-27" tabindex="-1"></a>  <span class="co"># covmat is the data frame of participant data</span></span>
+<span id="cb291-28"><a href="cp1allocation.html#cb291-28" tabindex="-1"></a>    res[j] <span class="ot">&lt;-</span> <span class="fu">Minirand</span>(</span>
+<span id="cb291-29"><a href="cp1allocation.html#cb291-29" tabindex="-1"></a>      <span class="at">covmat=</span>covmat, j, <span class="at">covwt=</span>covwt, <span class="at">ratio=</span>ratio, <span class="at">ntrt=</span>ntrt, <span class="at">trtseq=</span>trtseq, <span class="at">method=</span><span class="st">&quot;Range&quot;</span>, <span class="at">result=</span>res, <span class="at">p =</span> <span class="fl">0.9</span></span>
+<span id="cb291-30"><a href="cp1allocation.html#cb291-30" tabindex="-1"></a>      )</span>
+<span id="cb291-31"><a href="cp1allocation.html#cb291-31" tabindex="-1"></a>}</span>
+<span id="cb291-32"><a href="cp1allocation.html#cb291-32" tabindex="-1"></a><span class="do">## Store the allocation vector &#39;res&#39; as &#39;trt1&#39;</span></span>
+<span id="cb291-33"><a href="cp1allocation.html#cb291-33" tabindex="-1"></a>trt1 <span class="ot">&lt;-</span> res</span>
+<span id="cb291-34"><a href="cp1allocation.html#cb291-34" tabindex="-1"></a></span>
+<span id="cb291-35"><a href="cp1allocation.html#cb291-35" tabindex="-1"></a><span class="co"># Display the number of randomized subjects at covariate factors</span></span>
+<span id="cb291-36"><a href="cp1allocation.html#cb291-36" tabindex="-1"></a>balance1 <span class="ot">&lt;-</span> <span class="fu">randbalance</span>(trt1, covmat, ntrt, trtseq) </span>
+<span id="cb291-37"><a href="cp1allocation.html#cb291-37" tabindex="-1"></a>balance1</span></code></pre></div>
 <pre><code>## $Gender
 ##    
 ## trt  0  1
-##   1 31 17
-##   2 32 16
-##   3 16  8
+##   1 24 23
+##   2 25 23
+##   3 14 11
 ## 
 ## $Age
 ##    
 ## trt  0  1
-##   1 34 14
+##   1 34 13
 ##   2 34 14
-##   3 17  7
+##   3 17  8
 ## 
 ## $Hypertension
 ##    
 ## trt  0  1  2
-##   1 22 11 15
-##   2 23 11 14
-##   3 12  4  8
+##   1 25  9 13
+##   2 27  9 12
+##   3 14  5  6
 ## 
 ## $`Use of Antibiotics`
 ##    
 ## trt  0  1
-##   1 31 17
-##   2 31 17
-##   3 15  9</code></pre>
-<div class="sourceCode" id="cb174"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb174-1"><a href="cp1allocation.html#cb174-1" tabindex="-1"></a><span class="co"># Calculate the total imbalance of the allocation</span></span>
-<span id="cb174-2"><a href="cp1allocation.html#cb174-2" tabindex="-1"></a><span class="fu">totimbal</span>(<span class="at">trt =</span> trt1, <span class="at">covmat =</span> covmat, <span class="at">covwt =</span> covwt, </span>
-<span id="cb174-3"><a href="cp1allocation.html#cb174-3" tabindex="-1"></a><span class="at">ratio =</span> ratio, <span class="at">ntrt =</span> ntrt, <span class="at">trtseq =</span> trtseq, <span class="at">method =</span> <span class="st">&quot;Range&quot;</span>)</span></code></pre></div>
-<pre><code>## [1] 1.375</code></pre>
+##   1 32 15
+##   2 33 15
+##   3 16  9</code></pre>
+<div class="sourceCode" id="cb293"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb293-1"><a href="cp1allocation.html#cb293-1" tabindex="-1"></a><span class="co"># Calculate the total imbalance of the allocation</span></span>
+<span id="cb293-2"><a href="cp1allocation.html#cb293-2" tabindex="-1"></a><span class="fu">totimbal</span>(<span class="at">trt =</span> trt1, <span class="at">covmat =</span> covmat, <span class="at">covwt =</span> covwt, </span>
+<span id="cb293-3"><a href="cp1allocation.html#cb293-3" tabindex="-1"></a><span class="at">ratio =</span> ratio, <span class="at">ntrt =</span> ntrt, <span class="at">trtseq =</span> trtseq, <span class="at">method =</span> <span class="st">&quot;Range&quot;</span>)</span></code></pre></div>
+<pre><code>## [1] 2.125</code></pre>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-77" class="exercise"><strong>Exercise A.11  </strong></span>Adapt the code above to apply the minimisation algorithm to the licorice gargle data. Investigate how balanced the data set is.</p>
+<p><span id="exr:unlabeled-div-98" class="exercise"><strong>Exercise A.11  </strong></span>Adapt the code above to apply the minimisation algorithm to the licorice gargle data. Investigate how balanced the data set is.</p>
 </div>
 <details>
 <summary>
 Click for solution
 </summary>
 <div class="solution">
-<p><span id="unlabeled-div-78" class="solution"><em>Solution</em>. </span>Notice in the code above that we only need to start about half way down if we already have a dataset (which we do).</p>
-<div class="sourceCode" id="cb176"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb176-1"><a href="cp1allocation.html#cb176-1" tabindex="-1"></a>nsample <span class="ot">=</span> <span class="fu">nrow</span>(lg_df)</span>
-<span id="cb176-2"><a href="cp1allocation.html#cb176-2" tabindex="-1"></a>res <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, nsample)</span>
-<span id="cb176-3"><a href="cp1allocation.html#cb176-3" tabindex="-1"></a>res[<span class="dv">1</span>] <span class="ot">=</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">1</span>), <span class="dv">1</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.5</span>,<span class="fl">0.5</span>)) </span>
-<span id="cb176-4"><a href="cp1allocation.html#cb176-4" tabindex="-1"></a><span class="co"># work through the remaining patients sequentially</span></span>
-<span id="cb176-5"><a href="cp1allocation.html#cb176-5" tabindex="-1"></a><span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">2</span><span class="sc">:</span>nsample){</span>
-<span id="cb176-6"><a href="cp1allocation.html#cb176-6" tabindex="-1"></a>  <span class="co"># get treatment assignment sequentially for all subjects</span></span>
-<span id="cb176-7"><a href="cp1allocation.html#cb176-7" tabindex="-1"></a>  <span class="co"># The vector res is updated and so all previous allocations are accounted for</span></span>
-<span id="cb176-8"><a href="cp1allocation.html#cb176-8" tabindex="-1"></a>  <span class="co"># covmat is the data frame of participant data - including only the covariates</span></span>
-<span id="cb176-9"><a href="cp1allocation.html#cb176-9" tabindex="-1"></a>    res[j] <span class="ot">&lt;-</span> <span class="fu">Minirand</span>(</span>
-<span id="cb176-10"><a href="cp1allocation.html#cb176-10" tabindex="-1"></a>      <span class="at">covmat=</span>lg_df[ ,<span class="dv">1</span><span class="sc">:</span><span class="dv">7</span>], j, <span class="at">covwt=</span><span class="fu">rep</span>(<span class="dv">1</span>,<span class="dv">7</span>)<span class="sc">/</span><span class="dv">7</span>, <span class="at">ratio=</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>), <span class="at">ntrt=</span><span class="dv">2</span>, <span class="at">trtseq=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">1</span>), <span class="at">method=</span><span class="st">&quot;Range&quot;</span>, <span class="at">result=</span>res, <span class="at">p =</span> <span class="fl">0.9</span></span>
-<span id="cb176-11"><a href="cp1allocation.html#cb176-11" tabindex="-1"></a>      )</span>
-<span id="cb176-12"><a href="cp1allocation.html#cb176-12" tabindex="-1"></a>}</span>
-<span id="cb176-13"><a href="cp1allocation.html#cb176-13" tabindex="-1"></a></span>
-<span id="cb176-14"><a href="cp1allocation.html#cb176-14" tabindex="-1"></a>lg_df<span class="sc">$</span>treat <span class="ot">=</span> res</span>
-<span id="cb176-15"><a href="cp1allocation.html#cb176-15" tabindex="-1"></a></span>
-<span id="cb176-16"><a href="cp1allocation.html#cb176-16" tabindex="-1"></a><span class="do">## You can now investigate the balance of the design as usual</span></span></code></pre></div>
+<p><span id="unlabeled-div-99" class="solution"><em>Solution</em>. </span>Notice in the code above that we only need to start about half way down if we already have a dataset (which we do).</p>
+<div class="sourceCode" id="cb295"><pre class="sourceCode r"><code class="sourceCode r"><span id="cb295-1"><a href="cp1allocation.html#cb295-1" tabindex="-1"></a>nsample <span class="ot">=</span> <span class="fu">nrow</span>(lg_df)</span>
+<span id="cb295-2"><a href="cp1allocation.html#cb295-2" tabindex="-1"></a>res <span class="ot">=</span> <span class="fu">rep</span>(<span class="cn">NA</span>, nsample)</span>
+<span id="cb295-3"><a href="cp1allocation.html#cb295-3" tabindex="-1"></a>res[<span class="dv">1</span>] <span class="ot">=</span> <span class="fu">sample</span>(<span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">1</span>), <span class="dv">1</span>, <span class="at">replace =</span> <span class="cn">TRUE</span>, <span class="at">prob =</span> <span class="fu">c</span>(<span class="fl">0.5</span>,<span class="fl">0.5</span>)) </span>
+<span id="cb295-4"><a href="cp1allocation.html#cb295-4" tabindex="-1"></a><span class="co"># work through the remaining patients sequentially</span></span>
+<span id="cb295-5"><a href="cp1allocation.html#cb295-5" tabindex="-1"></a><span class="cf">for</span> (j <span class="cf">in</span> <span class="dv">2</span><span class="sc">:</span>nsample){</span>
+<span id="cb295-6"><a href="cp1allocation.html#cb295-6" tabindex="-1"></a>  <span class="co"># get treatment assignment sequentially for all subjects</span></span>
+<span id="cb295-7"><a href="cp1allocation.html#cb295-7" tabindex="-1"></a>  <span class="co"># The vector res is updated and so all previous allocations are accounted for</span></span>
+<span id="cb295-8"><a href="cp1allocation.html#cb295-8" tabindex="-1"></a>  <span class="co"># covmat is the data frame of participant data - including only the covariates</span></span>
+<span id="cb295-9"><a href="cp1allocation.html#cb295-9" tabindex="-1"></a>    res[j] <span class="ot">&lt;-</span> <span class="fu">Minirand</span>(</span>
+<span id="cb295-10"><a href="cp1allocation.html#cb295-10" tabindex="-1"></a>      <span class="at">covmat=</span>lg_df[ ,<span class="dv">1</span><span class="sc">:</span><span class="dv">7</span>], j, <span class="at">covwt=</span><span class="fu">rep</span>(<span class="dv">1</span>,<span class="dv">7</span>)<span class="sc">/</span><span class="dv">7</span>, <span class="at">ratio=</span><span class="fu">c</span>(<span class="dv">1</span>,<span class="dv">1</span>), <span class="at">ntrt=</span><span class="dv">2</span>, <span class="at">trtseq=</span><span class="fu">c</span>(<span class="dv">0</span>,<span class="dv">1</span>), <span class="at">method=</span><span class="st">&quot;Range&quot;</span>, <span class="at">result=</span>res, <span class="at">p =</span> <span class="fl">0.9</span></span>
+<span id="cb295-11"><a href="cp1allocation.html#cb295-11" tabindex="-1"></a>      )</span>
+<span id="cb295-12"><a href="cp1allocation.html#cb295-12" tabindex="-1"></a>}</span>
+<span id="cb295-13"><a href="cp1allocation.html#cb295-13" tabindex="-1"></a></span>
+<span id="cb295-14"><a href="cp1allocation.html#cb295-14" tabindex="-1"></a>lg_df<span class="sc">$</span>treat <span class="ot">=</span> res</span>
+<span id="cb295-15"><a href="cp1allocation.html#cb295-15" tabindex="-1"></a></span>
+<span id="cb295-16"><a href="cp1allocation.html#cb295-16" tabindex="-1"></a><span class="do">## You can now investigate the balance of the design as usual</span></span></code></pre></div>
 </div>
 </details>
 </div>
-<div id="extension-a-simulation-experiment" class="section level3 hasAnchor" number="12.2.6">
+<div id="extension-a-simulation-experiment" class="section level3 hasAnchor" number="13.2.6">
 <h3><span class="header-section-number">A.2.6</span> Extension: A simulation experiment!<a href="cp1allocation.html#extension-a-simulation-experiment" class="anchor-section" aria-label="Anchor link to header"></a></h3>
 <p>In the allocation section we used each method once and produced summaries like the marginal imbalance. Because they are inherently random, to understand the general behaviour of each method, we’ll conduct a simulation experiment.</p>
 <p>The general process for this is:</p>
@@ -2111,7 +2110,7 @@ Click for solution
 <li><p>Plot (or otherwise summarise) the vector of summaries.</p></li>
 </ol>
 <div class="exercise">
-<p><span id="exr:unlabeled-div-79" class="exercise"><strong>Exercise A.12  </strong></span>Perform the simulation experiment for some of the methods above. Make sure you store the summary vectors by different (and intelligible!) names.</p>
+<p><span id="exr:unlabeled-div-100" class="exercise"><strong>Exercise A.12  </strong></span>Perform the simulation experiment for some of the methods above. Make sure you store the summary vectors by different (and intelligible!) names.</p>
 <p>Based on your results, comment on how plausible it is that <span class="citation">Ruetzler et al. (<a href="#ref-ruetzler2013randomized">2013</a>)</span> used each method in their trial.</p>
 <p><em>Hint: think of the simulated summaries as approximations of probability distributions</em></p>
 </div>
@@ -2121,12 +2120,12 @@ Click for solution
 </div>
 </div>
 <h3>References</h3>
-<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-efron1971forcing" class="csl-entry">
 Efron, Bradley. 1971. <span>“Forcing a Sequential Experiment to Be Balanced.”</span> <em>Biometrika</em> 58 (3): 403–17.
 </div>
 <div id="ref-ruetzler2013randomized" class="csl-entry">
-Ruetzler, Kurt, Michael Fleck, Sabine Nabecker, Kristina Pinter, Gordian Landskron, Andrea Lassnigg, Jing You, and Daniel I Sessler. 2013. <span>“A Randomized, Double-Blind Comparison of Licorice Versus Sugar-Water Gargle for Prevention of Postoperative Sore Throat and Postextubation Coughing.”</span> <em>Anesthesia &amp; Analgesia</em> 117 (3): 614–21.
+Ruetzler, Kurt, Michael Fleck, Sabine Nabecker, et al. 2013. <span>“A Randomized, Double-Blind Comparison of Licorice Versus Sugar-Water Gargle for Prevention of Postoperative Sore Throat and Postextubation Coughing.”</span> <em>Anesthesia &amp; Analgesia</em> 117 (3): 614–21.
 </div>
 </div>
             </section>
@@ -2134,7 +2133,7 @@ Ruetzler, Kurt, Michael Fleck, Sabine Nabecker, Kristina Pinter, Gordian Landskr
           </div>
         </div>
       </div>
-<a href="the-bayesian-approach.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
+<a href="cp-missing.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
 <a href="cp2analysis.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
     </div>
   </div>

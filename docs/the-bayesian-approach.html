@@ -23,7 +23,7 @@
 <meta name="author" content="Rachel Oughton" />
 
 
-<meta name="date" content="2026-03-16" />
+<meta name="date" content="2026-12-14" />
 
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <meta name="apple-mobile-web-app-capable" content="yes" />
@@ -31,7 +31,7 @@
   
   
 <link rel="prev" href="random-effects-for-individuals.html"/>
-<link rel="next" href="cp1allocation.html"/>
+<link rel="next" href="cp-missing.html"/>
 <script src="libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/fuse.js@6.4.6/dist/fuse.min.js"></script>
 <link href="libs/gitbook-2.6.7/css/style.css" rel="stylesheet" />
@@ -136,7 +136,6 @@ code span.wa { color: #8f5902; font-weight: bold; font-style: italic; } /* Warni
 div.csl-bib-body { }
 div.csl-entry {
   clear: both;
-  margin-bottom: 0em;
 }
 .hanging div.csl-entry {
   margin-left:2em;
@@ -374,6 +373,31 @@ div.csl-indent {
 </ul></li>
 <li class="chapter" data-level="11.4" data-path="the-bayesian-approach.html"><a href="the-bayesian-approach.html#more-complex-trials"><i class="fa fa-check"></i><b>11.4</b> More complex trials</a></li>
 </ul></li>
+<li class="chapter" data-level="12" data-path="cp-missing.html"><a href="cp-missing.html"><i class="fa fa-check"></i><b>12</b> Computer Practical 1 - Missing data</a>
+<ul>
+<li class="chapter" data-level="" data-path="cp-missing.html"><a href="cp-missing.html#r-practicalities"><i class="fa fa-check"></i>R practicalities</a></li>
+<li class="chapter" data-level="12.1" data-path="cp-missing.html"><a href="cp-missing.html#missing-data"><i class="fa fa-check"></i><b>12.1</b> Missing data</a>
+<ul>
+<li class="chapter" data-level="12.1.1" data-path="cp-missing.html"><a href="cp-missing.html#datasets"><i class="fa fa-check"></i><b>12.1.1</b> Datasets</a></li>
+</ul></li>
+<li class="chapter" data-level="12.2" data-path="cp-missing.html"><a href="cp-missing.html#understanding-the-patterns-of-missingness"><i class="fa fa-check"></i><b>12.2</b> Understanding the patterns of missingness</a>
+<ul>
+<li class="chapter" data-level="12.2.1" data-path="cp-missing.html"><a href="cp-missing.html#visualising-missingness"><i class="fa fa-check"></i><b>12.2.1</b> Visualising missingness</a></li>
+<li class="chapter" data-level="12.2.2" data-path="cp-missing.html"><a href="cp-missing.html#summary-tables"><i class="fa fa-check"></i><b>12.2.2</b> Summary tables</a></li>
+<li class="chapter" data-level="12.2.3" data-path="cp-missing.html"><a href="cp-missing.html#mechanisms-of-missingness"><i class="fa fa-check"></i><b>12.2.3</b> Mechanisms of missingness</a></li>
+</ul></li>
+<li class="chapter" data-level="12.3" data-path="cp-missing.html"><a href="cp-missing.html#exploring-the-relationship-between-missingness-and-other-variables"><i class="fa fa-check"></i><b>12.3</b> Exploring the relationship between missingness and other variables</a>
+<ul>
+<li class="chapter" data-level="12.3.1" data-path="cp-missing.html"><a href="cp-missing.html#sec-statsum"><i class="fa fa-check"></i><b>12.3.1</b> Statistical summaries of the effect of missingness</a></li>
+<li class="chapter" data-level="12.3.2" data-path="cp-missing.html"><a href="cp-missing.html#modelling-missingness"><i class="fa fa-check"></i><b>12.3.2</b> Modelling missingness</a></li>
+</ul></li>
+<li class="chapter" data-level="12.4" data-path="cp-missing.html"><a href="cp-missing.html#what-to-do-about-missing-data"><i class="fa fa-check"></i><b>12.4</b> What to do about missing data?!</a>
+<ul>
+<li class="chapter" data-level="12.4.1" data-path="cp-missing.html"><a href="cp-missing.html#discarding-some-non-missing-data"><i class="fa fa-check"></i><b>12.4.1</b> Discarding some (non-missing) data</a></li>
+<li class="chapter" data-level="12.4.2" data-path="cp-missing.html"><a href="cp-missing.html#imputing-data"><i class="fa fa-check"></i><b>12.4.2</b> Imputing data</a></li>
+<li class="chapter" data-level="12.4.3" data-path="cp-missing.html"><a href="cp-missing.html#multiple-imputation"><i class="fa fa-check"></i><b>12.4.3</b> Multiple imputation</a></li>
+</ul></li>
+</ul></li>
 <li class="appendix"><span><b>Computer practicals</b></span></li>
 <li class="chapter" data-level="A" data-path="cp1allocation.html"><a href="cp1allocation.html"><i class="fa fa-check"></i><b>A</b> Computer Practical 1 - Allocation</a>
 <ul>
@@ -392,7 +416,7 @@ div.csl-indent {
 <ul>
 <li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#preliminaries"><i class="fa fa-check"></i>Preliminaries</a>
 <ul>
-<li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#r-practicalities"><i class="fa fa-check"></i>R practicalities</a></li>
+<li class="chapter" data-level="" data-path="cp2analysis.html"><a href="cp2analysis.html#r-practicalities-1"><i class="fa fa-check"></i>R practicalities</a></li>
 </ul></li>
 <li class="chapter" data-level="B.1" data-path="cp2analysis.html"><a href="cp2analysis.html#cp1analysis"><i class="fa fa-check"></i><b>B.1</b> Analysis</a>
 <ul>
@@ -423,31 +447,6 @@ div.csl-indent {
 <li class="chapter" data-level="D.3.2" data-path="computer-practical-4---analysis-for-binary-and-survival-data.html"><a href="computer-practical-4---analysis-for-binary-and-survival-data.html#censoring"><i class="fa fa-check"></i><b>D.3.2</b> Censoring</a></li>
 </ul></li>
 </ul></li>
-<li class="chapter" data-level="E" data-path="cp-missing.html"><a href="cp-missing.html"><i class="fa fa-check"></i><b>E</b> Extra Computer Practical - Missing data</a>
-<ul>
-<li class="chapter" data-level="" data-path="cp-missing.html"><a href="cp-missing.html#r-practicalities-1"><i class="fa fa-check"></i>R practicalities</a></li>
-<li class="chapter" data-level="E.1" data-path="cp-missing.html"><a href="cp-missing.html#missing-data"><i class="fa fa-check"></i><b>E.1</b> Missing data</a>
-<ul>
-<li class="chapter" data-level="E.1.1" data-path="cp-missing.html"><a href="cp-missing.html#datasets"><i class="fa fa-check"></i><b>E.1.1</b> Datasets</a></li>
-</ul></li>
-<li class="chapter" data-level="E.2" data-path="cp-missing.html"><a href="cp-missing.html#understanding-the-patterns-of-missingness"><i class="fa fa-check"></i><b>E.2</b> Understanding the patterns of missingness</a>
-<ul>
-<li class="chapter" data-level="E.2.1" data-path="cp-missing.html"><a href="cp-missing.html#visualising-missingness"><i class="fa fa-check"></i><b>E.2.1</b> Visualising missingness</a></li>
-<li class="chapter" data-level="E.2.2" data-path="cp-missing.html"><a href="cp-missing.html#summary-tables-1"><i class="fa fa-check"></i><b>E.2.2</b> Summary tables</a></li>
-<li class="chapter" data-level="E.2.3" data-path="cp-missing.html"><a href="cp-missing.html#mechanisms-of-missingness"><i class="fa fa-check"></i><b>E.2.3</b> Mechanisms of missingness</a></li>
-</ul></li>
-<li class="chapter" data-level="E.3" data-path="cp-missing.html"><a href="cp-missing.html#exploring-the-relationship-between-missingness-and-other-variables"><i class="fa fa-check"></i><b>E.3</b> Exploring the relationship between missingness and other variables</a>
-<ul>
-<li class="chapter" data-level="E.3.1" data-path="cp-missing.html"><a href="cp-missing.html#sec-statsum"><i class="fa fa-check"></i><b>E.3.1</b> Statistical summaries of the effect of missingness</a></li>
-<li class="chapter" data-level="E.3.2" data-path="cp-missing.html"><a href="cp-missing.html#modelling-missingness"><i class="fa fa-check"></i><b>E.3.2</b> Modelling missingness</a></li>
-</ul></li>
-<li class="chapter" data-level="E.4" data-path="cp-missing.html"><a href="cp-missing.html#what-to-do-about-missing-data"><i class="fa fa-check"></i><b>E.4</b> What to do about missing data?!</a>
-<ul>
-<li class="chapter" data-level="E.4.1" data-path="cp-missing.html"><a href="cp-missing.html#discarding-some-non-missing-data"><i class="fa fa-check"></i><b>E.4.1</b> Discarding some (non-missing) data</a></li>
-<li class="chapter" data-level="E.4.2" data-path="cp-missing.html"><a href="cp-missing.html#imputing-data"><i class="fa fa-check"></i><b>E.4.2</b> Imputing data</a></li>
-<li class="chapter" data-level="E.4.3" data-path="cp-missing.html"><a href="cp-missing.html#multiple-imputation"><i class="fa fa-check"></i><b>E.4.3</b> Multiple imputation</a></li>
-</ul></li>
-</ul></li>
 <li class="chapter" data-level="" data-path="references.html"><a href="references.html"><i class="fa fa-check"></i>References</a></li>
 </ul>
 
@@ -469,7 +468,7 @@ div.csl-indent {
 <div id="the-bayesian-approach" class="section level1 hasAnchor" number="11">
 <h1><span class="header-section-number">11</span> The Bayesian Approach<a href="the-bayesian-approach.html#the-bayesian-approach" class="anchor-section" aria-label="Anchor link to header"></a></h1>
 <p>In this course we have taken a consistently frequentist approach. The reason for this is mainly pragmatic rather than ideological: the frequentist approach is by far the most commonly used way to design and analyse clinical trials, and some organisations won’t even allow a Bayesian analysis.</p>
-<p>We aren’t going to cover the whole Bayesian approach in one lecture, but we’ll review some of the key differences, how the Bayesian approach to clinical trials works, and some advantages it has over frequentist methods (I’ll try to keep my least biased hat on). Two excellent sources for this are <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span> (be warned this one is quite long, but the first sections alone are very useful) and <span class="citation">Berry (<a href="#ref-berry2006bayesian">2006</a>)</span>. We’ll also illustrate the theory with some examples.</p>
+<p>We aren’t going to cover the whole Bayesian approach in one lecture, but we’ll review some of the key differences, how the Bayesian approach to clinical trials works, and some advantages it has over frequentist methods (I’ll try to keep my least biased hat on). Two excellent sources for this are <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span> (be warned this one is quite long, but the first sections alone are very useful) and <span class="citation">Berry (<a href="#ref-berry2006bayesian">2006</a>)</span>. We’ll also illustrate the theory with some examples.</p>
 <p>You’ll have come across Bayesian methods at various points so far in other modules, but to varying extents, so we’ll approach things from a fairly elementary level.</p>
 <div id="the-fundamental-difference" class="section level2 hasAnchor" number="11.1">
 <h2><span class="header-section-number">11.1</span> The fundamental difference<a href="the-bayesian-approach.html#the-fundamental-difference" class="anchor-section" aria-label="Anchor link to header"></a></h2>
@@ -512,7 +511,7 @@ p\left(\theta\mid{\mathbf{x}}\right) &amp;= \frac{p\left(\mathbf{x}\mid\theta\ri
 <li>implementing the new treatment would be very expensive in terms of equipment, manufacture, training etc.</li>
 </ul>
 <p>In this case, we might decide that the treatment effect has to be greater than some value <span class="math inline">\(\tau_S\)</span> to be considered clinically superior, and similarly that it has to be less than <span class="math inline">\(\tau_I\)</span> to be considered clinically inferior. This is linked to the idea of the minimum clinically important difference / minimum detectable effect size, except that in the Bayesian paradigm we have much more flexibility to consider other important values too.</p>
-<p>We call the region <span class="math inline">\(\left(\tau_I,\,\tau_S\right)\)</span> the <em>range of equivalence</em>. Figure <a href="the-bayesian-approach.html#fig:spieg-ranges">11.1</a>, taken from <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>, shows the clinically interesting possibilities for the treatment effect (our <span class="math inline">\(\tau\)</span>, but <span class="math inline">\(\delta\)</span> in <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>). Given a posterior distribution for <span class="math inline">\(\tau\)</span>, we can calculate the probability of each of these outcomes. This wouldn’t be possible in a frequentist framework.</p>
+<p>We call the region <span class="math inline">\(\left(\tau_I,\,\tau_S\right)\)</span> the <em>range of equivalence</em>. Figure <a href="the-bayesian-approach.html#fig:spieg-ranges">11.1</a>, taken from <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>, shows the clinically interesting possibilities for the treatment effect (our <span class="math inline">\(\tau\)</span>, but <span class="math inline">\(\delta\)</span> in <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>). Given a posterior distribution for <span class="math inline">\(\tau\)</span>, we can calculate the probability of each of these outcomes. This wouldn’t be possible in a frequentist framework.</p>
 <div class="figure"><span style="display:block;" id="fig:spieg-ranges"></span>
 <img src="images/bayesian_ranges.png" alt="Possible clinically interesting ranges for the treatment effect." width="614" />
 <p class="caption">
@@ -913,22 +912,22 @@ Figure 11.4: Posterior distribution after 100, 500 and 1000 observations (mainti
 <p>One of the biggest barriers is that the choice of the prior distribution is inherently (and obviously) subjective: it represents the current understanding about the parameter(s) of interest (excluding any information from the trial), and different people could have different information. The information used to construct the prior could come from various sources: previous related trials, historical databases, animal data etc., but each of these will need some interpretation before it can be applied to the new trial. This subjectivity can be off-putting to people who are used to considering science and statistics to be objective.</p>
 <p>NOTE: There is a lot of hidden subjectivity in the frequentist approach too (choice of hypotheses, choice of model etc.). <span class="citation">Berger and Berry (<a href="#ref-berger1988statistical">1988</a>)</span> is an excellent (and fairly short) article if you want to consider this more.</p>
 <p>All this means that any prior is inherent to one person (or group of people) and might not be acceptable to anyone else (eg. a regulating body). Whereas in the freqentist approach there are accepted ways of doing things (so that the subjectivity is generally hidden), there is no accepted ‘correct’ prior.</p>
-<p>The usual solution to this is to use a selection or ‘community’ of prior distributions. Four of the main types (outlined by <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>) are….</p>
+<p>The usual solution to this is to use a selection or ‘community’ of prior distributions. Four of the main types (outlined by <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>) are….</p>
 <div id="a-reference-prior" class="section level3 unnumbered hasAnchor">
 <h3>A reference prior<a href="the-bayesian-approach.html#a-reference-prior" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p>The idea of the reference prior is to contribute as little information as possible - you can read about how they are derived in <span class="citation">Berger, Bernardo, and Sun (<a href="#ref-berger2009formal">2009</a>)</span>. Sometimes the formulation leads to the prior being <em>improper</em>, meaning it doesn’t integrate to one.</p>
+<p>The idea of the reference prior is to contribute as little information as possible - you can read about how they are derived in <span class="citation">Berger et al. (<a href="#ref-berger2009formal">2009</a>)</span>. Sometimes the formulation leads to the prior being <em>improper</em>, meaning it doesn’t integrate to one.</p>
 <p>Although this all sounds quite good (apart from the improper bit), you could argue that these are the least realistic prior. Very extreme values of the treatment effect will be [nearly] equally weighted to ones that are realistic, and this almost certainly doesn’t reflect anyone’s actual beliefs. ‘Proper’ Bayesians look down on these priors.</p>
 </div>
 <div id="a-clinical-prior" class="section level3 unnumbered hasAnchor">
 <h3>A clinical prior<a href="the-bayesian-approach.html#a-clinical-prior" class="anchor-section" aria-label="Anchor link to header"></a></h3>
-<p>This type of trial is intended to formally represent the opinion of well-informed individuals, often the trial clinicians themselves. Deriving this type of trial therefore involves a thorough elicitation process, where many specific questions are asked to pin down people’s beliefs, and various sources of information can be considered. Figure <a href="the-bayesian-approach.html#fig:spieg-elicit">11.5</a> (taken from <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>) shows results of prior elicitation with nine clinicians for a trial of CHART, a cancer treatment.</p>
+<p>This type of trial is intended to formally represent the opinion of well-informed individuals, often the trial clinicians themselves. Deriving this type of trial therefore involves a thorough elicitation process, where many specific questions are asked to pin down people’s beliefs, and various sources of information can be considered. Figure <a href="the-bayesian-approach.html#fig:spieg-elicit">11.5</a> (taken from <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>) shows results of prior elicitation with nine clinicians for a trial of CHART, a cancer treatment.</p>
 <div class="figure"><span style="display:block;" id="fig:spieg-elicit"></span>
 <img src="images/spieg_elicit.png" alt="A table showing the results of prior elicitation with 9 clinicians." width="729" />
 <p class="caption">
 Figure 11.5: A table showing the results of prior elicitation with 9 clinicians.
 </p>
 </div>
-<p><span class="citation">Spiegelhalter, Abrams, and Myles (<a href="#ref-spiegelhalter2004bayesian">2004</a>)</span> has a lot of detail about prior elicitation for clinical trials, so this is well worth a read.</p>
+<p><span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter2004bayesian">2004</a>)</span> has a lot of detail about prior elicitation for clinical trials, so this is well worth a read.</p>
 </div>
 <div id="a-sceptical-prior" class="section level3 unnumbered hasAnchor">
 <h3>A sceptical prior<a href="the-bayesian-approach.html#a-sceptical-prior" class="anchor-section" aria-label="Anchor link to header"></a></h3>
@@ -940,7 +939,7 @@ Figure 11.5: A table showing the results of prior elicitation with 9 clinicians.
 <p>An enthusiastic prior is similar to the sceptical prior, but is this time centred on the alternative hypothesis value (usually <span class="math inline">\(\tau_S\)</span>), with <span class="math inline">\(p\left(\tau&lt;0\right) = \gamma\)</span> (remember in this discussion we’re assuming <span class="math inline">\(\tau&gt;0\)</span> is good), for some small value <span class="math inline">\(\gamma\)</span>. The philosophical argument for this prior is that it encourages conservatism in the face of early negative results.</p>
 <p>The more data are observed, the less effect the form of the prior will have on the posterior, but for small trials, or for the early stages of a large trial, the prior distribution is very influential.</p>
 <div class="example">
-<p><span id="exm:unlabeled-div-57" class="example"><strong>Example 11.1  </strong></span>To demonstrate the Bayesian approach to a simple RCT we’ll revisit the Captopril example we used in Chapter <a href="rct-analysis.html#rct-analysis">4</a>, starting with Example <a href="rct-analysis.html#exm:captopril1">4.1</a>, and will apply the very simplest Bayesian model in <span class="citation">Spiegelhalter, Freedman, and Parmar (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>. The dataset summarises a trial of 16 diabetes patients, and focusses on a drug (Captopril) that may reduce blood pressure. The primary outcome of the trial is blood pressure (measured in mmHg) and for the drug to be effective we need to see a decrease in blood pressure in the treatment group, compared to the control (so here, <span class="math inline">\(\tau&lt;0\)</span> is good).</p>
+<p><span id="exm:unlabeled-div-57" class="example"><strong>Example 11.1  </strong></span>To demonstrate the Bayesian approach to a simple RCT we’ll revisit the Captopril example we used in Chapter <a href="rct-analysis.html#rct-analysis">4</a>, starting with Example <a href="rct-analysis.html#exm:captopril1">4.1</a>, and will apply the very simplest Bayesian model in <span class="citation">Spiegelhalter et al. (<a href="#ref-spiegelhalter1994bayesian">1994</a>)</span>. The dataset summarises a trial of 16 diabetes patients, and focusses on a drug (Captopril) that may reduce blood pressure. The primary outcome of the trial is blood pressure (measured in mmHg) and for the drug to be effective we need to see a decrease in blood pressure in the treatment group, compared to the control (so here, <span class="math inline">\(\tau&lt;0\)</span> is good).</p>
 <p>The aim of the trial is to learn about the treatment effect <span class="math inline">\(\tau\)</span>, with <span class="math inline">\(\tau = \mu_T - \mu_C\)</span>, the difference between outcome blood pressure for the two groups. After <span class="math inline">\(m\)</span> observations we will have an observed value <span class="math inline">\(\bar{x}_{diff} = \bar{x}_T - \bar{x}_C\)</span>. Our likelihood for this will be</p>
 <p><span class="math display">\[ \bar{x}_{diff}\mid{\tau} \sim N\left(\tau,\,\frac{\sigma^2}{m}\right).\]</span>
 In this example we consider <span class="math inline">\(\sigma^2\)</span> to be known, and we’ll estimate it using the idea that individual responses are assumed to be normally distributed with variance <span class="math inline">\(\frac{\sigma^2}{2}\)</span>. From example <a href="rct-analysis.html#exm:captopril2">4.2</a> a reasonable value for <span class="math inline">\(\sigma\)</span> would be the pooled SD, 7.82 mmHg, so <span class="math inline">\(\sigma^2 = 61.1524\)</span>.</p>
@@ -981,7 +980,7 @@ Figure 11.6: Priors (dashed lines) and posteriors (solid lines) for the Captopri
 <p>Another big advantage of the Bayesian approach is that it can be used to model much more complicated trials, and we have great flexibility of trial design because we can make use of conditional probability to specify our model. Even if the posterior distribution is analytically intractable, we can make use of sampling schemes like MCMC to sample from it, so that we can understand its shape very well. If you’ve taken Bayesian Computational Modelling III this will probably fall into place more clearly than if you haven’t. Here we will mostly demonstrate this through an example.</p>
 <div class="example">
 <p><span id="exm:cop" class="example"><strong>Example 11.2  </strong></span>This example is about a study I’m involved in at the moment, sponsored by the College of Policing. It’s not actually a randomized trial, because it wasn’t considered ethical or practical to randomize. Instead, all victims within the participating police regions are in the treatment group, and a large number of similar cases from other police areas are used as controls.</p>
-<p><img src="images/smartwater.png" width="635" /></p>
+<p><img src="images/smartwater.png" alt="" width="635" /></p>
 <p>The trial is about a forensic marking device called SmartWater, and about whether it improves outcomes in domestic violence situations where the perpetrator has been ordered to stay away from the victim. Specifically:</p>
 <ul>
 <li>Does it deter perpetrators from reoffending?</li>
@@ -1079,13 +1078,10 @@ Figure 11.12: Posterior densities for the probabilities of callout and arrest, w
 
 </div>
 </div>
-
-
-
 <h3>References</h3>
-<div id="refs" class="references csl-bib-body hanging-indent" entry-spacing="0">
+<div id="refs" class="references csl-bib-body hanging-indent">
 <div id="ref-berger2009formal" class="csl-entry">
-Berger, James O, José M Bernardo, and Dongchu Sun. 2009. <span>“The Formal Definition of Reference Priors.”</span>
+Berger, James O, José M Bernardo, and Dongchu Sun. 2009. <em>The Formal Definition of Reference Priors</em>.
 </div>
 <div id="ref-berger1988statistical" class="csl-entry">
 Berger, James O, and Donald A Berry. 1988. <span>“Statistical Analysis and the Illusion of Objectivity.”</span> <em>American Scientist</em> 76 (2): 159–65.
@@ -1103,7 +1099,7 @@ Spiegelhalter, David J, Keith R Abrams, and Jonathan P Myles. 2004. <em>Bayesian
 Spiegelhalter, David J, Laurence S Freedman, and Mahesh KB Parmar. 1994. <span>“Bayesian Approaches to Randomized Trials.”</span> <em>Journal of the Royal Statistical Society: Series A (Statistics in Society)</em> 157 (3): 357–87.
 </div>
 <div id="ref-rstan" class="csl-entry">
-Stan Development Team. 2024. <span>“<span>RStan</span>: The <span>R</span> Interface to <span>Stan</span>.”</span> <a href="https://mc-stan.org/">https://mc-stan.org/</a>.
+Stan Development Team. 2024. <em><span>RStan</span>: The <span>R</span> Interface to <span>Stan</span></em>. <a href="https://mc-stan.org/">https://mc-stan.org/</a>.
 </div>
 </div>
             </section>
@@ -1112,7 +1108,7 @@ Stan Development Team. 2024. <span>“<span>RStan</span>: The <span>R</span> Int
         </div>
       </div>
 <a href="random-effects-for-individuals.html" class="navigation navigation-prev " aria-label="Previous page"><i class="fa fa-angle-left"></i></a>
-<a href="cp1allocation.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
+<a href="cp-missing.html" class="navigation navigation-next " aria-label="Next page"><i class="fa fa-angle-right"></i></a>
     </div>
   </div>
 <script src="libs/gitbook-2.6.7/js/app.min.js"></script>
