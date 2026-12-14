@@ -135,6 +135,7 @@ $$ N = \frac{\left(1.65 + 1.96\right)^2}{2\left(\arcsin{\left(\sqrt{0.5}\right)}
 that is 281 patients per trial arm.
 :::
 
+We will look at another way to estimate sample size for a binary outcome variable in a future computer practical.
 
 # Analysis for binary outcomes {#binary-analysis}
 
@@ -324,7 +325,7 @@ Not surprisingly, this value is quite close to the one we obtained earlier!
 **An important note: we're treating $\pi_T>\pi_C$ as good here, as we would when the primary outcome is something positive, like a patient being cured. All the methods can easily be adapted to a situation where $\pi_C>\pi_T$ is desirable.**
 
 
-In the above section the question we were interested in was 'is there sufficient evidence to reject $H_0:\,\pi_C = \pi_T$?' and in our streptomycin example the answer was a resounding 'Yes!'. However, if we then ask questions like 'How big is the difference between the effects of each treatment?' or 'What is the treatment effect?', things get a bit less clear. 
+In the above section the question we were interested in was 'is there sufficient evidence to reject $H_0:\,\pi_C = \pi_T$?' and in our streptomycin example the answer was a resounding 'Yes!'. However, a more useful question is 'How big is the difference between the effects of each treatment?' or 'What is the treatment effect?'. 
 
 In the continuous case, it made sense to simply think about the treatment effect as the difference $\mu_T - \mu_C$ between outcomes. However, in the binary case there are a few different ways we can think of the difference between two proportions $\pi_C$ and $\pi_T$, and each of them requires a different approach.
 
@@ -472,7 +473,7 @@ ggplot(data=inv_df, aes(x=x, y=y)) + geom_path() + xlim(-1,1) + ylim(-25,25) +
  
  @altman1998confidence ([available here](https://www.bmj.com/content/bmj/317/7168/1309.full.pdf)) makes a compelling push for the use of confidence intervals for the number needed to treat. You can decide for yourself whether you agree!
  
-#### Problems with the confidence interval for the ARD {-}
+### Problems with the confidence interval for the ARD: The Wilson Interval
 
 You may well remember from the dim and distant past that the method we have been using so far (which in this section we'll be calling the 'standard' method) is not so reliable if the proportion is close to zero or one. @newcombe1998interval compared eleven different methods for finding confidence intervals for the difference in proportions (as we are doing when we work with the ARD) and found the standard method to be the worst! The coverage probability turns out to be much lower than the nominal value, with a so-called 95% confidence interval being closer to 90% or even 85%. A further problem with this method (although it will rarely affect us in practice in this setting) is that the limits of the confidence interval aren't forced to be in $\left[-1,1\right]$.
 
